@@ -1,0 +1,15 @@
+{
+    "Logistic Regression Balanced": {
+        "model__C": 14.528246637516036,
+        "model__solver": "liblinear"
+    },
+    "Gradient Boosting": {
+        "model__subsample": 1.0,
+        "model__n_estimators": 300,
+        "model__min_samples_split": 10,
+        "model__min_samples_leaf": 6,
+        "model__max_features": "sqrt",
+        "model__max_depth": 4,
+        "model__learning_rate": 0.03
+    }
+}

@@ -1,14 +1,14 @@
 Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Number of Referrals,Tenure in Months,Offer,Internet Service,Internet Type,Avg Monthly GB Download,Online Security,Online Backup,Device Protection Plan,Premium Tech Support,Unlimited Data,Contract,Paperless Billing,Payment Method,Monthly Charge,Total Charges,Total Extra Data Charges,Total Revenue,Tenure_Group,Support_Service_Count,Streaming_Service_Count,Extra_Charge_Ratio,Bill_Hike_Ratio,Cost_Per_GB,Is_High_ARPU,Is_Fiber_MonthToMonth,Is_Zero_Support_Fiber,High_Risk_Billing,Is_Toxic_Offer_E
 74,Yes,No,No,0,No,0,43,No Offer,Yes,Fiber Optic,7,No,No,No,No,Yes,Two Year,Yes,Bank Withdrawal,84.85,3645.6,0,4024.43,Established,0,1,0.0,1.001,10.61,Yes,No,Yes,Yes,No
 55,No,Yes,Yes,3,Yes,1,68,No Offer,Yes,Fiber Optic,53,Yes,No,Yes,Yes,Yes,Two Year,Yes,Bank Withdrawal,109.05,7508.55,0,8761.11,Loyal,3,3,0.0,0.988,2.02,Yes,No,No,Yes,No
-60,No,Yes,No,0,Yes,9,59,Offer B,No,No Internet,0,No,No,No,No,No,Two Year,No,Bank Withdrawal,18.4,1057.85,0,2650.2599999999998,Loyal,0,0,0.0,1.026,18.4,No,No,No,No,No
+60,No,Yes,No,0,Yes,9,59,Offer B,No,No Internet,0,No,No,No,No,No,Two Year,No,Bank Withdrawal,18.4,1057.85,0,2650.26,Loyal,0,0,0.0,1.026,18.4,No,No,No,No,No
 62,No,Yes,Yes,2,Yes,8,29,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,26.1,692.55,0,847.6999999999999,Established,0,0,0.0,1.093,26.1,No,No,No,No,No
 61,No,Yes,Yes,1,Yes,7,68,No Offer,Yes,DSL,16,Yes,Yes,Yes,Yes,No,Two Year,Yes,Credit Card,85.0,5607.75,130,6164.79,Loyal,4,3,0.0232,1.031,5.0,Yes,No,No,No,No
 61,No,No,Yes,2,No,0,21,Offer D,Yes,Fiber Optic,24,Yes,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,80.35,1747.2,0,2028.39,Developing,1,0,0.0,0.966,3.21,Yes,Yes,No,No,No
 64,No,No,No,0,No,0,37,Offer C,Yes,Fiber Optic,22,No,No,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,100.05,3810.55,0,4456.57,Established,1,3,0.0,0.971,4.35,Yes,Yes,No,Yes,No
 34,No,No,No,0,No,0,5,Offer E,Yes,Fiber Optic,30,No,Yes,Yes,No,Yes,Month-to-Month,No,Bank Withdrawal,105.3,550.6,0,773.85,Onboarding,2,3,0.0,0.956,3.4,Yes,Yes,No,No,Yes
 22,No,No,No,0,No,0,5,No Offer,Yes,DSL,59,No,Yes,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,65.6,339.9,0,382.9,Onboarding,2,2,0.0,0.965,1.09,No,No,No,Yes,No
-65,Yes,No,No,0,No,0,2,Offer E,Yes,Fiber Optic,22,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,94.0,181.7,0,223.67999999999998,Onboarding,0,3,0.0,1.035,4.09,Yes,Yes,Yes,Yes,Yes
+65,Yes,No,No,0,No,0,2,Offer E,Yes,Fiber Optic,22,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,94.0,181.7,0,223.68,Onboarding,0,3,0.0,1.035,4.09,Yes,Yes,Yes,Yes,Yes
 21,No,Yes,No,0,No,0,51,Offer B,Yes,DSL,42,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,49.65,2553.35,0,2553.35,Loyal,1,3,0.0,0.992,1.15,No,No,No,Yes,No
 26,No,Yes,No,0,Yes,1,36,No Offer,No,No Internet,0,No,No,No,No,No,One Year,No,Bank Withdrawal,20.85,720.05,0,1174.01,Established,0,0,0.0,1.042,20.85,No,No,No,No,No
 77,Yes,Yes,No,0,Yes,5,54,Offer B,Yes,Fiber Optic,16,No,Yes,Yes,Yes,Yes,Two Year,Yes,Bank Withdrawal,110.45,6077.75,0,7835.99,Loyal,3,2,0.0,0.981,6.5,Yes,No,No,Yes,No
@@ -51,9 +51,9 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 68,Yes,No,No,0,No,0,2,No Offer,Yes,Fiber Optic,28,No,No,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,88.55,179.25,0,222.39,Onboarding,1,2,0.0,0.988,3.05,Yes,Yes,No,Yes,No
 29,No,Yes,Yes,3,Yes,9,6,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,19.7,113.5,0,146.62,Onboarding,0,0,0.0,1.041,19.7,No,No,No,No,No
 20,No,Yes,No,0,Yes,1,9,Offer E,Yes,Cable,69,Yes,Yes,Yes,Yes,Yes,Month-to-Month,No,Mailed Check,65.0,663.05,0,720.1999999999999,First-Year,4,0,0.0,0.882,0.93,No,No,No,No,Yes
-21,No,No,No,0,No,0,33,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,20.35,689.75,0,1167.5900000000001,Established,0,0,0.0,0.974,20.35,No,No,No,No,No
+21,No,No,No,0,No,0,33,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,20.35,689.75,0,1167.59,Established,0,0,0.0,0.974,20.35,No,No,No,No,No
 33,No,No,No,0,No,0,63,No Offer,Yes,Fiber Optic,28,No,Yes,No,No,No,One Year,No,Credit Card,90.45,5825.5,100,6505.73,Loyal,1,2,0.0172,0.978,3.12,Yes,No,No,No,No
-54,No,No,No,0,No,0,12,Offer D,Yes,DSL,4,Yes,Yes,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,67.25,832.3,0,1381.8999999999999,First-Year,3,0,0.0,0.97,13.45,No,No,No,Yes,No
+54,No,No,No,0,No,0,12,Offer D,Yes,DSL,4,Yes,Yes,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,67.25,832.3,0,1381.9,First-Year,3,0,0.0,0.97,13.45,No,No,No,Yes,No
 21,No,Yes,No,0,Yes,1,70,Offer A,Yes,Fiber Optic,48,Yes,Yes,Yes,Yes,Yes,Two Year,Yes,Bank Withdrawal,114.2,7723.9,0,8849.96,Loyal,4,3,0.0,1.035,2.33,Yes,No,No,Yes,No
 49,No,Yes,Yes,2,Yes,10,48,No Offer,Yes,Fiber Optic,18,Yes,Yes,Yes,Yes,Yes,Two Year,No,Credit Card,111.8,5443.65,0,6047.009999999999,Established,4,3,0.0,0.986,5.88,Yes,No,No,No,No
 29,No,No,No,0,No,0,6,No Offer,Yes,Cable,48,No,No,No,Yes,Yes,One Year,Yes,Credit Card,49.25,255.6,0,255.6,Onboarding,1,3,0.0,1.156,1.01,No,No,No,No,No
@@ -63,18 +63,18 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 25,No,Yes,No,0,Yes,1,2,No Offer,Yes,Fiber Optic,26,No,Yes,Yes,No,Yes,Month-to-Month,No,Bank Withdrawal,79.7,165.0,0,222.72,Onboarding,2,0,0.0,0.966,2.95,Yes,Yes,No,No,No
 77,Yes,Yes,No,0,Yes,2,63,No Offer,Yes,Fiber Optic,2,No,Yes,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,103.5,6479.4,0,7622.219999999999,Loyal,2,3,0.0,1.006,34.5,Yes,Yes,No,Yes,No
 73,Yes,Yes,No,0,Yes,10,4,No Offer,Yes,Fiber Optic,14,No,No,No,No,Yes,One Year,Yes,Bank Withdrawal,83.25,308.05,0,325.48,Onboarding,0,1,0.0,1.081,5.55,Yes,No,Yes,Yes,No
-48,No,No,No,0,No,0,22,No Offer,Yes,Fiber Optic,17,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,79.35,1730.35,0,2152.5299999999997,Developing,1,0,0.0,1.009,4.41,Yes,Yes,No,Yes,No
-33,No,No,No,0,No,0,4,No Offer,Yes,Fiber Optic,3,No,No,Yes,Yes,Yes,Month-to-Month,Yes,Mailed Check,87.1,341.45,0,471.28999999999996,Onboarding,2,0,0.0,1.02,21.78,Yes,Yes,No,No,No
+48,No,No,No,0,No,0,22,No Offer,Yes,Fiber Optic,17,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,79.35,1730.35,0,2152.53,Developing,1,0,0.0,1.009,4.41,Yes,Yes,No,Yes,No
+33,No,No,No,0,No,0,4,No Offer,Yes,Fiber Optic,3,No,No,Yes,Yes,Yes,Month-to-Month,Yes,Mailed Check,87.1,341.45,0,471.29,Onboarding,2,0,0.0,1.02,21.78,Yes,Yes,No,No,No
 51,No,No,No,0,No,0,40,No Offer,Yes,Fiber Optic,15,No,Yes,Yes,No,Yes,Month-to-Month,Yes,Credit Card,104.5,4036.85,0,5544.45,Established,2,3,0.0,1.035,6.53,Yes,Yes,No,No,No
 35,No,No,No,0,No,0,4,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,20.35,77.5,0,228.14,Onboarding,0,0,0.0,1.05,20.35,No,No,No,No,No
 52,No,No,No,0,No,0,46,No Offer,Yes,DSL,17,No,No,Yes,Yes,Yes,Two Year,No,Credit Card,54.35,2460.15,0,4539.35,Established,2,0,0.0,1.016,3.02,No,No,No,No,No
-32,No,No,No,0,No,0,2,No Offer,Yes,Fiber Optic,28,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,75.55,166.3,0,249.04000000000002,Onboarding,0,0,0.0,0.909,2.61,Yes,Yes,Yes,Yes,No
+32,No,No,No,0,No,0,2,No Offer,Yes,Fiber Optic,28,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,75.55,166.3,0,249.04,Onboarding,0,0,0.0,0.909,2.61,Yes,Yes,Yes,Yes,No
 29,No,Yes,No,0,Yes,5,17,Offer D,Yes,DSL,52,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,75.4,1322.55,0,1451.75,Developing,1,3,0.0,0.969,1.42,Yes,No,No,Yes,No
 19,No,No,No,0,No,0,14,No Offer,Yes,Cable,59,Yes,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,50.1,709.5,0,1216.58,Developing,1,0,0.0,0.989,0.84,No,No,No,No,No
-74,Yes,Yes,No,0,Yes,1,3,Offer E,Yes,Fiber Optic,9,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,80.4,224.05,0,233.92000000000002,Onboarding,0,1,0.0,1.077,8.04,Yes,Yes,Yes,Yes,Yes
+74,Yes,Yes,No,0,Yes,1,3,Offer E,Yes,Fiber Optic,9,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,80.4,224.05,0,233.92,Onboarding,0,1,0.0,1.077,8.04,Yes,Yes,Yes,Yes,Yes
 20,No,Yes,No,0,Yes,3,50,Offer B,Yes,DSL,73,Yes,No,No,Yes,Yes,One Year,Yes,Bank Withdrawal,44.45,2188.45,0,2188.45,Loyal,2,1,0.0,1.016,0.6,No,No,No,Yes,No
 58,No,No,Yes,3,No,0,40,Offer B,No,No Internet,0,No,No,No,No,No,One Year,Yes,Bank Withdrawal,20.4,854.9,0,1878.75,Established,0,0,0.0,0.954,20.4,No,No,No,Yes,No
-32,No,No,No,0,No,0,33,Offer C,Yes,Fiber Optic,27,No,Yes,No,Yes,Yes,Two Year,No,Bank Withdrawal,80.6,2651.1,0,3801.1499999999996,Established,2,0,0.0,1.003,2.88,Yes,No,No,No,No
+32,No,No,No,0,No,0,33,Offer C,Yes,Fiber Optic,27,No,Yes,No,Yes,Yes,Two Year,No,Bank Withdrawal,80.6,2651.1,0,3801.15,Established,2,0,0.0,1.003,2.88,Yes,No,No,No,No
 27,No,Yes,Yes,1,Yes,1,61,Offer B,Yes,DSL,30,Yes,Yes,No,No,No,Month-to-Month,No,Bank Withdrawal,59.8,3641.5,100,5370.2,Loyal,2,0,0.0275,1.002,1.93,No,No,No,No,No
 80,Yes,Yes,No,0,No,0,1,Offer E,Yes,Fiber Optic,27,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,70.3,70.3,0,109.4,Onboarding,0,0,0.0,1.0,2.51,No,Yes,Yes,Yes,Yes
 52,No,Yes,No,0,Yes,7,59,Offer B,Yes,Fiber Optic,4,Yes,Yes,Yes,No,Yes,One Year,Yes,Credit Card,109.15,6557.75,0,8945.48,Loyal,3,3,0.0,0.982,21.83,Yes,No,No,No,No
@@ -85,7 +85,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 75,Yes,No,No,0,No,0,1,No Offer,Yes,Fiber Optic,15,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,69.5,69.5,80,190.7,Onboarding,0,0,1.1511,1.0,4.34,No,Yes,Yes,Yes,No
 49,No,No,No,0,No,0,49,No Offer,Yes,Fiber Optic,27,No,No,Yes,Yes,Yes,Two Year,No,Credit Card,100.65,4917.75,0,5462.14,Loyal,2,3,0.0,1.003,3.59,Yes,No,No,No,No
 34,No,No,No,0,No,0,52,No Offer,Yes,DSL,30,Yes,Yes,Yes,Yes,Yes,Two Year,Yes,Credit Card,89.25,4652.4,0,5006.0,Loyal,4,3,0.0,0.998,2.88,Yes,No,No,No,No
-55,No,No,No,0,No,0,66,Offer A,Yes,Fiber Optic,8,No,Yes,No,No,No,Month-to-Month,No,Credit Card,89.4,5976.9,40,9200.359999999999,Loyal,1,2,0.0067,0.987,9.93,Yes,Yes,No,No,No
+55,No,No,No,0,No,0,66,Offer A,Yes,Fiber Optic,8,No,Yes,No,No,No,Month-to-Month,No,Credit Card,89.4,5976.9,40,9200.36,Loyal,1,2,0.0067,0.987,9.93,Yes,Yes,No,No,No
 63,No,No,No,0,No,0,1,No Offer,Yes,Cable,9,No,No,Yes,No,Yes,Month-to-Month,No,Bank Withdrawal,76.35,76.35,0,83.61,Onboarding,1,0,0.0,1.0,7.64,Yes,No,No,No,No
 59,No,Yes,No,0,Yes,1,67,No Offer,Yes,Fiber Optic,28,Yes,No,Yes,Yes,Yes,Two Year,Yes,Credit Card,108.75,7156.2,0,9310.25,Loyal,3,3,0.0,1.018,3.75,Yes,No,No,No,No
 44,No,No,No,0,No,0,67,No Offer,Yes,Cable,17,Yes,No,No,Yes,Yes,Two Year,No,Bank Withdrawal,43.9,3097.2,0,3062.75,Loyal,2,1,0.0,0.95,2.44,No,No,No,No,No
@@ -105,8 +105,8 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 69,Yes,Yes,No,0,Yes,1,51,No Offer,Yes,Fiber Optic,9,Yes,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,77.5,3807.35,0,4718.72,Loyal,1,0,0.0,1.038,7.75,Yes,Yes,No,Yes,No
 75,Yes,No,No,0,No,0,6,Offer E,Yes,Fiber Optic,27,No,No,Yes,No,No,Month-to-Month,No,Bank Withdrawal,74.4,434.1,20,507.56,Onboarding,1,0,0.0461,1.028,2.66,No,Yes,No,No,Yes
 50,No,No,Yes,3,No,0,23,Offer D,No,No Internet,0,No,No,No,No,No,One Year,No,Credit Card,19.8,465.45,0,493.05,Developing,0,0,0.0,0.978,19.8,No,No,No,No,No
-22,No,No,No,0,No,0,6,No Offer,Yes,DSL,41,Yes,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,55.7,335.65,0,354.60999999999996,Onboarding,2,0,0.0,0.996,1.33,No,No,No,Yes,No
-21,No,No,Yes,1,No,0,1,Offer E,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Mailed Check,25.4,25.4,0,58.129999999999995,Onboarding,0,0,0.0,1.0,25.4,No,No,No,No,Yes
+22,No,No,No,0,No,0,6,No Offer,Yes,DSL,41,Yes,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,55.7,335.65,0,354.61,Onboarding,2,0,0.0,0.996,1.33,No,No,No,Yes,No
+21,No,No,Yes,1,No,0,1,Offer E,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Mailed Check,25.4,25.4,0,58.13,Onboarding,0,0,0.0,1.0,25.4,No,No,No,No,Yes
 34,No,No,No,0,No,0,60,No Offer,Yes,Fiber Optic,10,No,No,Yes,No,Yes,Two Year,Yes,Bank Withdrawal,89.55,5231.2,0,5657.2,Loyal,1,1,0.0,1.027,8.14,Yes,No,No,Yes,No
 42,No,No,Yes,2,No,0,2,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Mailed Check,20.4,42.9,0,141.96,Onboarding,0,0,0.0,0.951,20.4,No,No,No,No,No
 24,No,Yes,No,0,Yes,5,43,Offer B,Yes,DSL,51,Yes,No,No,Yes,Yes,One Year,Yes,Credit Card,71.9,3173.35,0,5241.65,Established,2,2,0.0,0.974,1.38,No,No,No,No,No
@@ -114,9 +114,9 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 56,No,No,No,0,No,0,7,No Offer,Yes,Fiber Optic,10,No,No,Yes,No,No,Month-to-Month,Yes,Bank Withdrawal,75.15,525.0,10,745.42,First-Year,1,0,0.019,1.002,6.83,Yes,Yes,No,Yes,No
 35,No,Yes,Yes,3,Yes,9,15,Offer D,No,No Internet,0,No,No,No,No,No,One Year,Yes,Credit Card,19.5,239.75,0,980.15,Developing,0,0,0.0,1.22,19.5,No,No,No,No,No
 65,Yes,No,No,0,No,0,46,No Offer,Yes,Fiber Optic,20,Yes,Yes,Yes,No,Yes,One Year,Yes,Bank Withdrawal,110.0,4874.8,0,4983.820000000001,Established,3,3,0.0,1.038,5.24,Yes,No,No,Yes,No
-22,No,Yes,Yes,3,Yes,6,54,No Offer,Yes,Cable,73,Yes,No,No,Yes,Yes,Two Year,No,Bank Withdrawal,60.0,3273.95,0,3734.5699999999997,Loyal,2,0,0.0,0.99,0.81,No,No,No,No,No
+22,No,Yes,Yes,3,Yes,6,54,No Offer,Yes,Cable,73,Yes,No,No,Yes,Yes,Two Year,No,Bank Withdrawal,60.0,3273.95,0,3734.57,Loyal,2,0,0.0,0.99,0.81,No,No,No,No,No
 29,No,No,No,0,No,0,2,Offer E,Yes,Fiber Optic,41,No,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,80.55,184.1,0,251.88,Onboarding,0,2,0.0,0.875,1.92,Yes,Yes,Yes,No,Yes
-34,No,No,No,0,No,0,1,Offer E,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,19.25,19.25,0,28.689999999999998,Onboarding,0,0,0.0,1.0,19.25,No,No,No,Yes,Yes
+34,No,No,No,0,No,0,1,Offer E,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,19.25,19.25,0,28.69,Onboarding,0,0,0.0,1.0,19.25,No,No,No,Yes,Yes
 21,No,Yes,Yes,3,Yes,4,1,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Bank Withdrawal,20.0,20.0,0,26.86,Onboarding,0,0,0.0,1.0,20.0,No,No,No,No,No
 50,No,No,No,0,No,0,2,Offer E,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,24.85,62.0,0,142.5,Onboarding,0,0,0.0,0.802,24.85,No,No,No,No,Yes
 28,No,Yes,Yes,1,Yes,5,1,No Offer,Yes,Fiber Optic,59,No,Yes,No,No,Yes,Month-to-Month,No,Credit Card,74.6,74.6,0,117.59,Onboarding,1,0,0.0,1.0,1.24,No,Yes,No,No,No
@@ -139,15 +139,15 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 35,No,No,No,0,No,0,31,No Offer,Yes,DSL,5,No,No,Yes,No,Yes,One Year,Yes,Bank Withdrawal,50.05,1523.4,0,1523.4,Established,1,3,0.0,1.018,8.34,No,No,No,Yes,No
 51,No,Yes,No,0,Yes,6,58,No Offer,Yes,Fiber Optic,7,Yes,Yes,No,Yes,Yes,Two Year,Yes,Credit Card,109.1,6393.65,0,8548.349999999999,Loyal,3,3,0.0,0.99,13.64,Yes,No,No,No,No
 76,Yes,Yes,No,0,Yes,1,13,Offer D,Yes,Fiber Optic,5,No,Yes,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,89.05,1169.35,0,1188.4599999999998,Developing,2,1,0.0,0.99,14.84,Yes,Yes,No,Yes,No
-33,No,Yes,Yes,1,Yes,7,14,No Offer,Yes,Fiber Optic,19,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,80.9,1152.8,0,1715.8799999999999,Developing,0,2,0.0,0.982,4.04,Yes,Yes,Yes,Yes,No
-59,No,Yes,Yes,1,Yes,9,43,Offer B,No,No Internet,0,No,No,No,No,No,One Year,Yes,Bank Withdrawal,24.45,993.15,0,2157.1099999999997,Established,0,0,0.0,1.059,24.45,No,No,No,Yes,No
-75,Yes,No,No,0,No,0,67,Offer A,Yes,Fiber Optic,19,No,No,No,No,Yes,Month-to-Month,Yes,Mailed Check,75.7,5060.85,0,7733.4800000000005,Loyal,0,0,0.0,1.002,3.78,Yes,Yes,Yes,No,No
+33,No,Yes,Yes,1,Yes,7,14,No Offer,Yes,Fiber Optic,19,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,80.9,1152.8,0,1715.88,Developing,0,2,0.0,0.982,4.04,Yes,Yes,Yes,Yes,No
+59,No,Yes,Yes,1,Yes,9,43,Offer B,No,No Internet,0,No,No,No,No,No,One Year,Yes,Bank Withdrawal,24.45,993.15,0,2157.11,Established,0,0,0.0,1.059,24.45,No,No,No,Yes,No
+75,Yes,No,No,0,No,0,67,Offer A,Yes,Fiber Optic,19,No,No,No,No,Yes,Month-to-Month,Yes,Mailed Check,75.7,5060.85,0,7733.48,Loyal,0,0,0.0,1.002,3.78,Yes,Yes,Yes,No,No
 56,No,No,No,0,No,0,42,No Offer,No,No Internet,0,No,No,No,No,No,One Year,Yes,Credit Card,20.65,958.1,0,1934.6,Established,0,0,0.0,0.905,20.65,No,No,No,No,No
 22,No,Yes,No,0,Yes,2,70,No Offer,Yes,Cable,41,Yes,No,Yes,Yes,Yes,Two Year,No,Credit Card,77.3,5498.2,0,5807.33,Loyal,3,2,0.0,0.984,1.84,Yes,No,No,No,No
 61,No,Yes,Yes,2,Yes,4,41,Offer B,Yes,Cable,20,Yes,Yes,Yes,No,Yes,Month-to-Month,Yes,Credit Card,74.55,3023.55,0,4194.1,Established,3,1,0.0,1.011,3.55,No,No,No,No,No
 30,No,No,No,0,No,0,7,No Offer,Yes,DSL,85,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,66.85,458.1,0,795.22,First-Year,0,3,0.0,1.022,0.78,No,No,No,Yes,No
 79,Yes,Yes,No,0,Yes,1,11,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Mailed Check,19.95,214.75,0,539.69,First-Year,0,0,0.0,1.022,19.95,No,No,No,No,No
-61,No,Yes,Yes,1,Yes,5,68,Offer A,Yes,Fiber Optic,24,Yes,Yes,Yes,Yes,Yes,Two Year,Yes,Bank Withdrawal,114.7,7849.85,0,10065.970000000001,Loyal,4,3,0.0,0.994,4.59,Yes,No,No,Yes,No
+61,No,Yes,Yes,1,Yes,5,68,Offer A,Yes,Fiber Optic,24,Yes,Yes,Yes,Yes,Yes,Two Year,Yes,Bank Withdrawal,114.7,7849.85,0,10065.97,Loyal,4,3,0.0,0.994,4.59,Yes,No,No,Yes,No
 63,No,Yes,No,0,Yes,3,72,No Offer,Yes,DSL,16,No,Yes,Yes,Yes,Yes,Two Year,Yes,Bank Withdrawal,60.0,4264.0,0,4238.33,Loyal,3,3,0.0,1.013,3.53,No,No,No,Yes,No
 31,No,Yes,No,0,Yes,1,71,Offer A,Yes,DSL,29,Yes,Yes,Yes,Yes,Yes,Two Year,No,Bank Withdrawal,90.35,6325.25,0,7633.07,Loyal,4,3,0.0,1.014,3.01,Yes,No,No,No,No
 24,No,No,No,0,No,0,9,No Offer,Yes,DSL,51,Yes,No,Yes,Yes,Yes,Month-to-Month,Yes,Credit Card,69.5,653.25,0,963.12,First-Year,3,2,0.0,0.958,1.34,No,No,No,No,No
@@ -161,14 +161,14 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 51,No,No,No,0,No,0,6,No Offer,Yes,Fiber Optic,27,Yes,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,79.05,434.5,0,552.94,Onboarding,1,0,0.0,1.092,2.82,Yes,Yes,No,Yes,No
 34,No,No,No,0,No,0,13,No Offer,Yes,Fiber Optic,5,Yes,No,No,No,Yes,Month-to-Month,Yes,Credit Card,73.75,956.65,0,1347.4299999999998,Developing,1,0,0.0,1.002,12.29,No,Yes,No,No,No
 38,No,Yes,Yes,3,Yes,4,67,Offer A,Yes,Fiber Optic,53,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,89.55,6373.1,0,6785.150000000001,Loyal,1,2,0.0,0.941,1.66,Yes,Yes,No,Yes,No
-40,No,No,No,0,No,0,29,Offer C,No,No Internet,0,No,No,No,No,No,One Year,No,Credit Card,19.1,529.5,0,1965.5800000000002,Established,0,0,0.0,1.046,19.1,No,No,No,No,No
+40,No,No,No,0,No,0,29,Offer C,No,No Internet,0,No,No,No,No,No,One Year,No,Credit Card,19.1,529.5,0,1965.58,Established,0,0,0.0,1.046,19.1,No,No,No,No,No
 53,No,No,Yes,3,No,0,15,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,24.8,324.15,0,799.4499999999999,Developing,0,0,0.0,1.148,24.8,No,No,No,Yes,No
 21,No,Yes,No,0,Yes,6,71,Offer A,Yes,DSL,27,No,Yes,Yes,Yes,Yes,Two Year,Yes,Credit Card,79.1,5564.85,0,7554.27,Loyal,3,3,0.0,1.009,2.82,Yes,No,No,No,No
 34,No,No,No,0,No,0,8,No Offer,Yes,Fiber Optic,7,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,80.1,679.3,0,970.42,First-Year,0,1,0.0,0.943,10.01,Yes,Yes,Yes,Yes,No
 34,No,No,No,0,No,0,21,Offer D,Yes,DSL,4,Yes,No,No,Yes,Yes,Two Year,No,Credit Card,35.1,770.4,0,770.4,Developing,2,0,0.0,0.957,7.02,No,No,No,No,No
 47,No,No,No,0,No,0,1,Offer E,Yes,DSL,21,No,No,No,No,Yes,Month-to-Month,No,Credit Card,46.2,46.2,0,94.78,Onboarding,0,0,0.0,1.0,2.1,No,No,No,No,Yes
-34,No,No,No,0,No,0,53,Offer B,No,No Internet,0,No,No,No,No,No,One Year,No,Bank Withdrawal,24.05,1301.9,0,3388.5099999999998,Loyal,0,0,0.0,0.979,24.05,No,No,No,No,No
-58,No,No,No,0,No,0,28,Offer C,No,No Internet,0,No,No,No,No,No,One Year,No,Credit Card,18.25,534.7,0,1665.6200000000001,Established,0,0,0.0,0.956,18.25,No,No,No,No,No
+34,No,No,No,0,No,0,53,Offer B,No,No Internet,0,No,No,No,No,No,One Year,No,Bank Withdrawal,24.05,1301.9,0,3388.51,Loyal,0,0,0.0,0.979,24.05,No,No,No,No,No
+58,No,No,No,0,No,0,28,Offer C,No,No Internet,0,No,No,No,No,No,One Year,No,Credit Card,18.25,534.7,0,1665.62,Established,0,0,0.0,0.956,18.25,No,No,No,No,No
 42,No,Yes,No,0,Yes,2,71,Offer A,No,No Internet,0,No,No,No,No,No,Two Year,Yes,Credit Card,25.95,1801.9,0,3556.3100000000004,Loyal,0,0,0.0,1.023,25.95,No,No,No,No,No
 51,No,No,No,0,No,0,1,Offer E,Yes,Fiber Optic,30,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,85.0,85.0,0,115.52,Onboarding,0,2,0.0,1.0,2.74,Yes,Yes,Yes,Yes,Yes
 62,No,No,No,0,No,0,37,No Offer,Yes,Fiber Optic,25,No,No,No,No,Yes,Month-to-Month,Yes,Credit Card,70.35,2552.9,0,3619.98,Established,0,0,0.0,1.02,2.71,No,Yes,Yes,No,No
@@ -176,7 +176,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 74,Yes,No,No,0,No,0,45,Offer B,Yes,Fiber Optic,15,No,No,Yes,No,Yes,One Year,Yes,Bank Withdrawal,102.15,4735.35,0,6270.75,Established,1,2,0.0,0.971,6.38,Yes,No,No,Yes,No
 76,Yes,Yes,No,0,Yes,10,60,Offer B,Yes,Fiber Optic,21,No,Yes,Yes,No,Yes,One Year,Yes,Bank Withdrawal,97.95,5867.0,0,6890.0,Loyal,2,2,0.0,1.002,4.45,Yes,No,No,Yes,No
 31,No,Yes,Yes,3,Yes,4,67,Offer A,Yes,Fiber Optic,76,No,Yes,Yes,Yes,Yes,Two Year,No,Bank Withdrawal,103.15,6895.5,0,7783.92,Loyal,3,3,0.0,1.002,1.34,Yes,No,No,No,No
-40,No,No,No,0,No,0,16,Offer D,Yes,Fiber Optic,28,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,86.25,1340.1,0,1696.8999999999999,Developing,1,2,0.0,1.03,2.97,Yes,Yes,No,Yes,No
+40,No,No,No,0,No,0,16,Offer D,Yes,Fiber Optic,28,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,86.25,1340.1,0,1696.9,Developing,1,2,0.0,1.03,2.97,Yes,Yes,No,Yes,No
 32,No,Yes,Yes,3,Yes,10,67,No Offer,Yes,Fiber Optic,57,Yes,No,No,Yes,Yes,Two Year,No,Bank Withdrawal,104.6,6885.75,0,7643.52,Loyal,2,3,0.0,1.018,1.8,Yes,No,No,No,No
 57,No,Yes,No,0,Yes,8,8,Offer E,Yes,Fiber Optic,18,Yes,No,No,No,Yes,Month-to-Month,Yes,Credit Card,75.0,658.1,0,823.46,First-Year,1,0,0.0,0.912,3.95,Yes,Yes,No,No,Yes
 70,Yes,Yes,No,0,Yes,1,68,No Offer,Yes,Fiber Optic,29,No,Yes,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,105.3,7299.65,0,10507.21,Loyal,2,2,0.0,0.981,3.51,Yes,Yes,No,Yes,No
@@ -184,25 +184,25 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 60,No,No,No,0,No,0,13,No Offer,Yes,Fiber Optic,4,No,Yes,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,84.45,1058.6,0,1343.04,Developing,2,0,0.0,1.037,16.89,Yes,Yes,No,Yes,No
 69,Yes,No,No,0,No,0,10,No Offer,Yes,Fiber Optic,24,No,Yes,No,No,No,Month-to-Month,Yes,Bank Withdrawal,72.85,688.65,30,773.25,First-Year,1,0,0.0436,1.058,2.91,No,Yes,No,Yes,No
 31,No,Yes,No,0,Yes,9,58,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,20.75,1185.95,0,2269.3900000000003,Loyal,0,0,0.0,1.015,20.75,No,No,No,No,No
-50,No,Yes,No,0,Yes,6,35,Offer C,Yes,DSL,13,No,Yes,No,Yes,Yes,One Year,Yes,Bank Withdrawal,69.0,2441.7,0,4050.6499999999996,Established,2,1,0.0,0.989,4.93,No,No,No,Yes,No
+50,No,Yes,No,0,Yes,6,35,Offer C,Yes,DSL,13,No,Yes,No,Yes,Yes,One Year,Yes,Bank Withdrawal,69.0,2441.7,0,4050.65,Established,2,1,0.0,0.989,4.93,No,No,No,Yes,No
 67,Yes,No,No,0,No,0,57,Offer B,Yes,DSL,30,Yes,No,Yes,Yes,Yes,Two Year,No,Bank Withdrawal,69.85,4003.0,0,4643.11,Loyal,3,1,0.0,0.995,2.25,No,No,No,No,No
 63,No,Yes,No,0,Yes,1,30,No Offer,Yes,Fiber Optic,24,No,Yes,No,Yes,Yes,Month-to-Month,Yes,Credit Card,94.1,2804.45,0,3014.75,Established,2,1,0.0,1.007,3.76,Yes,Yes,No,No,No
 27,No,No,No,0,No,0,25,No Offer,Yes,Fiber Optic,48,Yes,No,Yes,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,105.5,2686.05,0,2946.05,Established,3,3,0.0,0.982,2.15,Yes,Yes,No,Yes,No
 44,No,Yes,Yes,2,Yes,6,61,Offer B,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,19.75,1311.6,0,2861.0,Loyal,0,0,0.0,0.919,19.75,No,No,No,No,No
 24,No,No,No,0,No,0,5,No Offer,Yes,DSL,51,Yes,No,Yes,No,Yes,Month-to-Month,Yes,Credit Card,55.8,274.35,0,480.8,Onboarding,2,0,0.0,1.017,1.07,No,No,No,No,No
-46,No,Yes,No,0,Yes,1,62,Offer B,Yes,Cable,28,Yes,Yes,No,Yes,Yes,Two Year,Yes,Bank Withdrawal,84.95,5150.55,0,5437.2699999999995,Loyal,3,3,0.0,1.023,2.93,Yes,No,No,Yes,No
+46,No,Yes,No,0,Yes,1,62,Offer B,Yes,Cable,28,Yes,Yes,No,Yes,Yes,Two Year,Yes,Bank Withdrawal,84.95,5150.55,0,5437.27,Loyal,3,3,0.0,1.023,2.93,Yes,No,No,Yes,No
 57,No,No,No,0,No,0,12,Offer D,Yes,Fiber Optic,6,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,89.75,1052.4,0,1224.96,First-Year,1,1,0.0,1.023,12.82,Yes,Yes,No,Yes,No
 46,No,No,No,0,No,0,41,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,20.15,802.35,0,2279.56,Established,0,0,0.0,1.03,20.15,No,No,No,No,No
 58,No,Yes,Yes,2,Yes,9,71,Offer A,Yes,Fiber Optic,12,No,Yes,Yes,No,Yes,Two Year,Yes,Credit Card,95.75,6849.4,0,8784.86,Loyal,2,2,0.0,0.993,7.37,Yes,No,No,No,No
-44,No,Yes,No,0,Yes,6,53,No Offer,Yes,Fiber Optic,17,No,Yes,No,Yes,Yes,One Year,No,Bank Withdrawal,97.75,5043.2,0,6789.0199999999995,Loyal,2,2,0.0,1.027,5.43,Yes,No,No,No,No
+44,No,Yes,No,0,Yes,6,53,No Offer,Yes,Fiber Optic,17,No,Yes,No,Yes,Yes,One Year,No,Bank Withdrawal,97.75,5043.2,0,6789.02,Loyal,2,2,0.0,1.027,5.43,Yes,No,No,No,No
 23,No,Yes,No,0,Yes,4,10,No Offer,No,No Internet,0,No,No,No,No,No,One Year,No,Credit Card,20.1,184.4,0,324.79999999999995,First-Year,0,0,0.0,1.09,20.1,No,No,No,No,No
-58,No,No,No,0,No,0,2,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,19.75,39.3,0,43.239999999999995,Onboarding,0,0,0.0,1.005,19.75,No,No,No,No,No
-44,No,Yes,No,0,Yes,7,44,No Offer,No,No Internet,0,No,No,No,No,No,One Year,No,Bank Withdrawal,24.85,1013.6,0,2431.2799999999997,Established,0,0,0.0,1.079,24.85,No,No,No,No,No
+58,No,No,No,0,No,0,2,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,19.75,39.3,0,43.24,Onboarding,0,0,0.0,1.005,19.75,No,No,No,No,No
+44,No,Yes,No,0,Yes,7,44,No Offer,No,No Internet,0,No,No,No,No,No,One Year,No,Bank Withdrawal,24.85,1013.6,0,2431.28,Established,0,0,0.0,1.079,24.85,No,No,No,No,No
 63,No,No,Yes,2,No,0,1,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,19.85,19.85,0,48.95,Onboarding,0,0,0.0,1.0,19.85,No,No,No,No,No
 25,No,Yes,Yes,3,Yes,8,58,Offer B,Yes,DSL,59,Yes,No,Yes,Yes,Yes,Two Year,No,Credit Card,59.75,3624.35,0,3624.35,Loyal,3,3,0.0,0.956,1.0,No,No,No,No,No
 32,No,No,No,0,No,0,7,No Offer,Yes,DSL,17,Yes,No,No,No,Yes,One Year,Yes,Bank Withdrawal,59.1,369.25,0,417.06,First-Year,1,2,0.0,1.12,3.28,No,No,No,Yes,No
 64,No,Yes,No,0,Yes,1,31,Offer C,Yes,Fiber Optic,9,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,83.85,2674.15,0,3035.71,Established,1,2,0.0,0.972,8.38,Yes,Yes,No,Yes,No
-62,No,No,No,0,No,0,27,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,Yes,Mailed Check,19.6,561.15,0,964.1499999999999,Established,0,0,0.0,0.943,19.6,No,No,No,No,No
+62,No,No,No,0,No,0,27,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,Yes,Mailed Check,19.6,561.15,0,964.15,Established,0,0,0.0,0.943,19.6,No,No,No,No,No
 19,No,No,No,0,No,0,34,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,20.35,673.2,0,1922.7,Established,0,0,0.0,1.028,20.35,No,No,No,No,No
 21,No,No,Yes,1,No,0,2,No Offer,Yes,DSL,27,No,Yes,No,No,Yes,Month-to-Month,No,Credit Card,51.55,106.2,0,143.42000000000002,Onboarding,1,0,0.0,0.971,1.84,No,No,No,No,No
 33,No,Yes,No,0,Yes,3,3,Offer E,Yes,Cable,25,Yes,No,No,Yes,Yes,Month-to-Month,No,Credit Card,35.1,101.1,0,101.1,Onboarding,2,0,0.0,1.042,1.35,No,No,No,No,Yes
@@ -211,7 +211,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 51,No,Yes,Yes,3,Yes,1,9,No Offer,Yes,DSL,22,No,Yes,No,No,Yes,Month-to-Month,Yes,Credit Card,55.3,501.2,0,711.44,First-Year,1,0,0.0,0.993,2.4,No,No,No,No,No
 22,No,No,No,0,No,0,1,No Offer,Yes,DSL,73,No,No,No,No,Yes,Month-to-Month,Yes,Mailed Check,53.5,53.5,0,68.08,Onboarding,0,1,0.0,1.0,0.72,No,No,No,No,No
 62,No,Yes,Yes,2,Yes,10,23,No Offer,Yes,DSL,12,Yes,No,Yes,Yes,Yes,Two Year,Yes,Bank Withdrawal,77.15,1759.4,0,2518.86,Developing,3,1,0.0,1.009,5.93,Yes,No,No,Yes,No
-55,No,Yes,No,0,Yes,1,5,No Offer,Yes,Fiber Optic,7,No,Yes,No,No,No,Month-to-Month,Yes,Bank Withdrawal,78.75,412.1,10,427.90000000000003,Onboarding,1,0,0.0243,0.955,9.84,Yes,Yes,No,Yes,No
+55,No,Yes,No,0,Yes,1,5,No Offer,Yes,Fiber Optic,7,No,Yes,No,No,No,Month-to-Month,Yes,Bank Withdrawal,78.75,412.1,10,427.9,Onboarding,1,0,0.0243,0.955,9.84,Yes,Yes,No,Yes,No
 36,No,No,No,0,No,0,30,Offer C,Yes,Fiber Optic,29,Yes,Yes,Yes,Yes,Yes,Month-to-Month,Yes,Credit Card,95.0,2852.4,0,2938.5,Established,4,0,0.0,0.999,3.17,Yes,Yes,No,No,No
 72,Yes,Yes,No,0,Yes,9,60,Offer B,Yes,Cable,16,Yes,Yes,Yes,Yes,Yes,One Year,Yes,Credit Card,74.85,4456.35,0,7390.35,Loyal,4,1,0.0,1.008,4.4,No,No,No,No,No
 35,No,Yes,No,0,Yes,10,49,No Offer,Yes,Fiber Optic,12,Yes,Yes,Yes,Yes,Yes,Two Year,No,Credit Card,106.65,5174.35,0,7167.18,Loyal,4,2,0.0,1.01,8.2,Yes,No,No,No,No
@@ -220,7 +220,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 22,No,Yes,No,0,Yes,1,4,Offer E,Yes,Fiber Optic,59,No,No,No,No,No,Month-to-Month,No,Bank Withdrawal,80.85,302.75,40,519.87,Onboarding,0,2,0.1321,1.068,1.35,Yes,Yes,Yes,No,Yes
 64,No,No,No,0,No,0,4,Offer E,Yes,Fiber Optic,20,No,Yes,No,No,Yes,Month-to-Month,No,Credit Card,89.6,365.65,0,512.6899999999999,Onboarding,1,1,0.0,0.98,4.27,Yes,Yes,No,No,Yes
 36,No,No,No,0,No,0,50,No Offer,Yes,Fiber Optic,9,No,Yes,No,Yes,Yes,Two Year,Yes,Credit Card,100.2,5038.45,0,5793.45,Loyal,2,3,0.0,0.994,10.02,Yes,No,No,No,No
-30,No,Yes,Yes,2,Yes,1,4,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,19.95,82.9,0,197.10000000000002,Onboarding,0,0,0.0,0.963,19.95,No,No,No,Yes,No
+30,No,Yes,Yes,2,Yes,1,4,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,19.95,82.9,0,197.1,Onboarding,0,0,0.0,0.963,19.95,No,No,No,Yes,No
 24,No,No,No,0,No,0,26,No Offer,Yes,DSL,76,Yes,No,No,Yes,Yes,One Year,No,Bank Withdrawal,75.0,1908.35,0,3198.21,Established,2,3,0.0,1.022,0.97,Yes,No,No,No,No
 41,No,No,No,0,No,0,63,Offer B,Yes,Fiber Optic,8,No,No,Yes,Yes,Yes,One Year,Yes,Credit Card,90.05,5817.0,0,8358.42,Loyal,2,1,0.0,0.975,10.01,Yes,No,No,No,No
 42,No,Yes,No,0,Yes,10,26,Offer C,No,No Internet,0,No,No,No,No,No,One Year,No,Credit Card,19.2,459.6,0,505.1,Established,0,0,0.0,1.086,19.2,No,No,No,No,No
@@ -233,12 +233,12 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 23,No,Yes,No,0,Yes,1,66,Offer A,Yes,Fiber Optic,85,No,Yes,No,Yes,Yes,One Year,Yes,Bank Withdrawal,104.05,6890.0,0,8214.62,Loyal,2,3,0.0,0.997,1.21,Yes,No,No,Yes,No
 44,No,Yes,No,0,Yes,2,57,No Offer,Yes,DSL,14,Yes,No,Yes,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,49.9,2782.4,0,2782.4,Loyal,3,2,0.0,1.022,3.33,No,No,No,Yes,No
 62,No,Yes,No,0,Yes,8,38,Offer C,No,No Internet,0,No,No,No,No,No,Two Year,No,Bank Withdrawal,20.4,743.5,0,1008.36,Established,0,0,0.0,1.043,20.4,No,No,No,No,No
-23,No,No,No,0,No,0,1,Offer E,Yes,Fiber Optic,47,No,No,Yes,No,No,Month-to-Month,Yes,Mailed Check,74.6,74.6,10,106.75999999999999,Onboarding,1,0,0.134,1.0,1.55,No,Yes,No,No,Yes
+23,No,No,No,0,No,0,1,Offer E,Yes,Fiber Optic,47,No,No,Yes,No,No,Month-to-Month,Yes,Mailed Check,74.6,74.6,10,106.76,Onboarding,1,0,0.134,1.0,1.55,No,Yes,No,No,Yes
 44,No,Yes,No,0,Yes,1,61,No Offer,Yes,Fiber Optic,24,No,Yes,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,105.55,6281.45,0,9069.15,Loyal,2,3,0.0,1.025,4.22,Yes,Yes,No,Yes,No
 44,No,No,No,0,No,0,61,No Offer,Yes,Fiber Optic,11,Yes,No,Yes,Yes,Yes,Two Year,Yes,Credit Card,111.6,6876.05,0,7353.070000000001,Loyal,3,3,0.0,0.99,9.3,Yes,No,No,No,No
 67,Yes,Yes,No,0,Yes,1,23,No Offer,Yes,Fiber Optic,12,Yes,No,No,No,Yes,One Year,Yes,Bank Withdrawal,95.1,2326.05,0,3289.29,Developing,1,3,0.0,0.94,7.32,Yes,No,No,Yes,No
 23,No,No,No,0,No,0,13,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,Yes,Credit Card,20.4,261.3,0,346.58000000000004,Developing,0,0,0.0,1.015,20.4,No,No,No,No,No
-37,No,No,Yes,2,No,0,17,No Offer,Yes,Fiber Optic,19,No,Yes,Yes,Yes,Yes,Month-to-Month,Yes,Credit Card,92.7,1556.85,0,2403.1099999999997,Developing,3,0,0.0,1.012,4.64,Yes,Yes,No,No,No
+37,No,No,Yes,2,No,0,17,No Offer,Yes,Fiber Optic,19,No,Yes,Yes,Yes,Yes,Month-to-Month,Yes,Credit Card,92.7,1556.85,0,2403.11,Developing,3,0,0.0,1.012,4.64,Yes,Yes,No,No,No
 51,No,No,No,0,No,0,15,Offer D,Yes,DSL,26,Yes,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,64.65,994.55,0,1708.1,Developing,1,2,0.0,0.975,2.39,No,No,No,Yes,No
 26,No,No,No,0,No,0,38,No Offer,Yes,Fiber Optic,41,No,Yes,Yes,Yes,Yes,Month-to-Month,Yes,Credit Card,84.25,3264.5,0,3935.58,Established,3,1,0.0,0.981,2.01,Yes,Yes,No,No,No
 22,No,No,No,0,No,0,51,No Offer,Yes,Cable,59,Yes,Yes,Yes,Yes,Yes,One Year,Yes,Credit Card,81.15,4126.2,0,5898.45,Loyal,4,1,0.0,1.003,1.35,Yes,No,No,No,No
@@ -246,11 +246,11 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 25,No,No,No,0,No,0,5,No Offer,Yes,Cable,85,No,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,47.15,223.15,0,333.20000000000005,Onboarding,0,1,0.0,1.056,0.55,No,No,No,No,No
 30,No,No,No,0,No,0,1,Offer E,Yes,Fiber Optic,51,No,No,No,No,No,Month-to-Month,No,Bank Withdrawal,90.55,90.55,60,165.99,Onboarding,0,3,0.6626,1.0,1.74,Yes,Yes,Yes,No,Yes
 56,No,No,No,0,No,0,1,No Offer,Yes,Fiber Optic,11,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,74.35,74.35,0,79.14999999999999,Onboarding,1,0,0.0,1.0,6.2,No,Yes,No,Yes,No
-44,No,No,Yes,3,No,0,2,No Offer,No,No Internet,0,No,No,No,No,No,One Year,No,Bank Withdrawal,20.5,38.25,0,100.27000000000001,Onboarding,0,0,0.0,1.072,20.5,No,No,No,No,No
+44,No,No,Yes,3,No,0,2,No Offer,No,No Internet,0,No,No,No,No,No,One Year,No,Bank Withdrawal,20.5,38.25,0,100.27,Onboarding,0,0,0.0,1.072,20.5,No,No,No,No,No
 36,No,No,No,0,No,0,43,No Offer,Yes,Fiber Optic,12,No,Yes,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,91.65,3954.1,0,5095.75,Established,2,1,0.0,0.997,7.05,Yes,Yes,No,Yes,No
 28,No,Yes,Yes,1,Yes,1,47,Offer B,Yes,DSL,26,No,Yes,No,No,Yes,Month-to-Month,No,Bank Withdrawal,54.25,2538.2,0,4382.95,Established,1,1,0.0,1.005,2.01,No,No,No,No,No
 30,No,Yes,Yes,3,Yes,9,22,Offer D,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,25.25,555.4,0,1126.96,Developing,0,0,0.0,1.0,25.25,No,No,No,No,No
-43,No,No,No,0,No,0,62,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Bank Withdrawal,23.4,1429.65,0,4463.3099999999995,Loyal,0,0,0.0,1.015,23.4,No,No,No,No,No
+43,No,No,No,0,No,0,62,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Bank Withdrawal,23.4,1429.65,0,4463.31,Loyal,0,0,0.0,1.015,23.4,No,No,No,No,No
 30,No,No,No,0,No,0,57,No Offer,Yes,Fiber Optic,41,Yes,Yes,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,87.55,4884.85,0,6494.41,Loyal,3,0,0.0,1.022,2.08,Yes,Yes,No,Yes,No
 54,No,No,Yes,1,No,0,11,No Offer,Yes,DSL,17,Yes,No,No,Yes,No,One Year,Yes,Credit Card,36.05,402.6,100,502.6,First-Year,2,0,0.2484,0.985,2.0,No,No,No,No,No
 62,No,No,No,0,No,0,1,Offer E,Yes,Fiber Optic,20,No,No,No,No,Yes,Month-to-Month,No,Mailed Check,69.4,69.4,0,107.93,Onboarding,0,0,0.0,1.0,3.3,No,Yes,Yes,No,Yes
@@ -264,7 +264,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 69,Yes,Yes,No,0,No,0,29,No Offer,Yes,Fiber Optic,2,No,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,79.3,2414.55,0,2720.5,Established,1,0,0.0,0.952,26.43,Yes,Yes,No,Yes,No
 28,No,No,No,0,No,0,40,No Offer,Yes,DSL,58,Yes,No,Yes,No,Yes,Month-to-Month,No,Bank Withdrawal,67.45,2731.0,0,4293.0,Established,2,2,0.0,0.988,1.14,No,No,No,No,No
 37,No,No,No,0,No,0,1,No Offer,Yes,Cable,9,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,50.45,50.45,0,78.7,Onboarding,0,0,0.0,1.0,5.04,No,No,No,Yes,No
-62,No,No,No,0,No,0,4,No Offer,Yes,Fiber Optic,29,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,76.05,318.9,0,488.65999999999997,Onboarding,0,0,0.0,0.954,2.53,Yes,Yes,Yes,Yes,No
+62,No,No,No,0,No,0,4,No Offer,Yes,Fiber Optic,29,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,76.05,318.9,0,488.66,Onboarding,0,0,0.0,0.954,2.53,Yes,Yes,Yes,Yes,No
 76,Yes,No,No,0,No,0,16,No Offer,Yes,Fiber Optic,7,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,84.75,1350.15,0,1630.3100000000002,Developing,0,1,0.0,1.004,10.59,Yes,Yes,Yes,Yes,No
 62,No,Yes,Yes,2,Yes,4,72,Offer A,Yes,Fiber Optic,20,No,No,No,No,Yes,Two Year,Yes,Credit Card,84.5,6130.85,0,9298.85,Loyal,0,2,0.0,0.992,4.02,Yes,No,Yes,No,No
 53,No,Yes,Yes,3,Yes,3,72,No Offer,Yes,DSL,53,Yes,No,Yes,Yes,Yes,Two Year,No,Mailed Check,48.9,3527.0,0,3492.56,Loyal,3,1,0.0,0.998,0.91,No,No,No,No,No
@@ -287,13 +287,13 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 23,No,Yes,No,0,Yes,1,3,No Offer,Yes,Cable,51,No,No,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,50.15,168.15,0,208.77,Onboarding,1,0,0.0,0.895,0.96,No,No,No,Yes,No
 63,No,No,No,0,No,0,62,Offer B,Yes,Fiber Optic,21,Yes,Yes,No,Yes,No,One Year,No,Bank Withdrawal,102.0,6529.25,110,7140.21,Loyal,3,2,0.0168,0.969,4.64,Yes,No,No,No,No
 33,No,Yes,No,0,Yes,3,17,Offer D,No,No Internet,0,No,No,No,No,No,One Year,No,Mailed Check,19.35,307.0,0,324.31,Developing,0,0,0.0,1.071,19.35,No,No,No,No,No
-32,No,Yes,No,0,Yes,1,8,No Offer,Yes,Cable,25,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,83.55,680.05,0,938.6099999999999,First-Year,1,1,0.0,0.983,3.21,Yes,No,No,Yes,No
+32,No,Yes,No,0,Yes,1,8,No Offer,Yes,Cable,25,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,83.55,680.05,0,938.61,First-Year,1,1,0.0,0.983,3.21,Yes,No,No,Yes,No
 20,No,No,Yes,3,No,0,72,No Offer,Yes,Cable,71,Yes,Yes,Yes,Yes,Yes,Two Year,No,Credit Card,67.2,4671.7,0,4671.7,Loyal,4,3,0.0,1.036,0.93,No,No,No,No,No
 37,No,Yes,No,0,Yes,1,42,Offer B,Yes,DSL,7,Yes,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,40.15,1626.05,0,1626.05,Established,1,1,0.0,1.037,5.02,No,No,No,Yes,No
-25,No,Yes,No,0,Yes,5,23,No Offer,Yes,DSL,69,Yes,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,59.95,1406.0,140,1603.8600000000001,Developing,1,2,0.0996,0.981,0.86,No,No,No,Yes,No
+25,No,Yes,No,0,Yes,5,23,No Offer,Yes,DSL,69,Yes,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,59.95,1406.0,140,1603.86,Developing,1,2,0.0996,0.981,0.86,No,No,No,Yes,No
 56,No,No,No,0,No,0,9,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,19.85,178.8,0,545.46,First-Year,0,0,0.0,0.999,19.85,No,No,No,No,No
-22,No,Yes,Yes,2,Yes,3,72,Offer A,No,No Internet,0,No,No,No,No,No,Two Year,No,Bank Withdrawal,25.0,1738.9,0,3109.7799999999997,Loyal,0,0,0.0,1.035,25.0,No,No,No,No,No
-44,No,Yes,Yes,1,Yes,1,34,Offer C,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,20.8,635.9,0,2104.1899999999996,Established,0,0,0.0,1.112,20.8,No,No,No,No,No
+22,No,Yes,Yes,2,Yes,3,72,Offer A,No,No Internet,0,No,No,No,No,No,Two Year,No,Bank Withdrawal,25.0,1738.9,0,3109.78,Loyal,0,0,0.0,1.035,25.0,No,No,No,No,No
+44,No,Yes,Yes,1,Yes,1,34,Offer C,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,20.8,635.9,0,2104.19,Established,0,0,0.0,1.112,20.8,No,No,No,No,No
 64,No,No,No,0,No,0,8,Offer E,Yes,Fiber Optic,7,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,74.85,572.45,0,665.09,First-Year,0,0,0.0,1.046,9.36,No,Yes,Yes,Yes,Yes
 46,No,No,No,0,No,0,34,No Offer,Yes,DSL,16,Yes,No,Yes,No,Yes,One Year,No,Mailed Check,56.95,1889.5,0,2470.56,Established,2,0,0.0,1.025,3.35,No,No,No,No,No
 65,Yes,Yes,No,0,Yes,2,15,No Offer,Yes,Fiber Optic,3,No,No,Yes,Yes,No,Month-to-Month,Yes,Bank Withdrawal,83.05,1258.3,110,2030.25,Developing,2,0,0.0874,0.99,20.76,Yes,Yes,No,Yes,No
@@ -314,13 +314,13 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 20,No,Yes,No,0,Yes,7,59,Offer B,Yes,Fiber Optic,48,Yes,Yes,Yes,Yes,No,One Year,Yes,Credit Card,107.0,6152.3,0,8580.15,Loyal,4,2,0.0,1.026,2.18,Yes,No,No,No,No
 45,No,No,No,0,No,0,2,No Offer,Yes,DSL,12,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,46.6,87.9,0,91.64,Onboarding,0,0,0.0,1.06,3.58,No,No,No,Yes,No
 31,No,No,No,0,No,0,2,No Offer,Yes,Fiber Optic,14,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,69.8,146.65,10,179.03,Onboarding,0,0,0.0682,0.952,4.65,No,Yes,Yes,Yes,No
-41,No,No,Yes,1,No,0,12,Offer D,Yes,Cable,29,Yes,No,No,No,Yes,Month-to-Month,Yes,Mailed Check,69.85,837.5,0,1162.3400000000001,First-Year,1,3,0.0,1.001,2.33,No,No,No,No,No
+41,No,No,Yes,1,No,0,12,Offer D,Yes,Cable,29,Yes,No,No,No,Yes,Month-to-Month,Yes,Mailed Check,69.85,837.5,0,1162.34,First-Year,1,3,0.0,1.001,2.33,No,No,No,No,No
 42,No,No,No,0,No,0,45,Offer B,Yes,Fiber Optic,8,No,No,Yes,No,Yes,Month-to-Month,Yes,Credit Card,89.3,4192.15,0,4814.049999999999,Established,1,2,0.0,0.959,9.92,Yes,Yes,No,No,No
 20,No,Yes,No,0,Yes,7,35,No Offer,Yes,DSL,69,No,Yes,No,Yes,Yes,Month-to-Month,No,Bank Withdrawal,56.85,1861.1,0,2588.75,Established,2,0,0.0,1.069,0.81,No,No,No,No,No
 30,No,No,No,0,No,0,5,Offer E,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,21.05,113.85,0,285.15,Onboarding,0,0,0.0,0.924,21.05,No,No,No,No,Yes
 33,No,No,No,0,No,0,2,No Offer,Yes,Fiber Optic,21,No,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,79.0,143.65,0,240.97,Onboarding,0,1,0.0,1.1,3.59,Yes,Yes,Yes,No,No
 51,No,Yes,Yes,3,Yes,6,23,Offer D,Yes,Fiber Optic,75,No,No,Yes,No,Yes,Month-to-Month,Yes,Credit Card,75.3,1702.9,0,2823.69,Developing,1,0,0.0,1.017,0.99,Yes,Yes,No,No,No
-27,No,Yes,Yes,3,Yes,1,62,No Offer,Yes,Fiber Optic,41,Yes,Yes,No,No,Yes,One Year,Yes,Credit Card,81.45,4983.05,0,7428.4400000000005,Loyal,2,0,0.0,1.013,1.94,Yes,No,No,No,No
+27,No,Yes,Yes,3,Yes,1,62,No Offer,Yes,Fiber Optic,41,Yes,Yes,No,No,Yes,One Year,Yes,Credit Card,81.45,4983.05,0,7428.44,Loyal,2,0,0.0,1.013,1.94,Yes,No,No,No,No
 53,No,Yes,No,0,No,0,65,No Offer,Yes,Fiber Optic,7,Yes,No,Yes,Yes,Yes,Two Year,No,Bank Withdrawal,108.65,6937.95,0,9660.15,Loyal,3,3,0.0,1.018,13.58,Yes,No,No,No,No
 40,No,Yes,Yes,2,Yes,9,56,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,Yes,Credit Card,24.95,1468.9,0,3096.26,Loyal,0,0,0.0,0.951,24.95,No,No,No,No,No
 63,No,No,No,0,No,0,38,No Offer,Yes,Fiber Optic,2,No,No,No,No,Yes,Month-to-Month,Yes,Credit Card,69.5,2625.25,0,3936.58,Established,0,0,0.0,1.006,23.17,No,Yes,Yes,No,No
@@ -337,7 +337,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 35,No,No,No,0,No,0,28,No Offer,Yes,Cable,7,Yes,No,Yes,No,Yes,One Year,No,Credit Card,59.0,1654.45,0,2579.85,Established,2,0,0.0,0.999,7.38,No,No,No,No,No
 70,Yes,No,No,0,No,0,31,No Offer,Yes,Fiber Optic,2,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,73.9,2217.15,0,2695.48,Established,0,0,0.0,1.033,24.63,No,Yes,Yes,Yes,No
 43,No,No,Yes,2,No,0,22,Offer D,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,20.15,432.5,0,1182.04,Developing,0,0,0.0,1.025,20.15,No,No,No,No,No
-44,No,No,No,0,No,0,32,No Offer,Yes,Fiber Optic,28,No,Yes,Yes,No,Yes,One Year,Yes,Credit Card,104.05,3416.85,0,3871.5699999999997,Established,2,3,0.0,0.974,3.59,Yes,No,No,No,No
+44,No,No,No,0,No,0,32,No Offer,Yes,Fiber Optic,28,No,Yes,Yes,No,Yes,One Year,Yes,Credit Card,104.05,3416.85,0,3871.57,Established,2,3,0.0,0.974,3.59,Yes,No,No,No,No
 26,No,No,Yes,3,No,0,27,No Offer,No,No Internet,0,No,No,No,No,No,One Year,No,Credit Card,20.05,552.9,0,1020.0,Established,0,0,0.0,0.979,20.05,No,No,No,No,No
 21,No,Yes,No,0,Yes,2,72,Offer A,Yes,Fiber Optic,82,No,Yes,Yes,Yes,Yes,One Year,No,Credit Card,109.15,7789.6,0,8642.800000000001,Loyal,3,3,0.0,1.009,1.32,Yes,No,No,No,No
 78,Yes,Yes,No,0,No,0,32,Offer C,Yes,Fiber Optic,9,No,No,No,No,Yes,Month-to-Month,Yes,Credit Card,85.95,2628.6,0,4195.0,Established,0,1,0.0,1.046,8.6,Yes,Yes,Yes,No,No
@@ -362,7 +362,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 29,No,No,No,0,No,0,1,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,20.15,20.15,0,53.73,Onboarding,0,0,0.0,1.0,20.15,No,No,No,No,No
 57,No,No,No,0,No,0,28,Offer C,Yes,DSL,11,Yes,Yes,No,Yes,Yes,One Year,Yes,Bank Withdrawal,59.9,1654.7,0,1971.66,Established,3,0,0.0,1.014,4.99,No,No,No,Yes,No
 63,No,Yes,Yes,3,Yes,1,25,No Offer,Yes,DSL,53,No,Yes,Yes,No,Yes,One Year,No,Credit Card,53.65,1355.45,0,2259.7,Established,2,0,0.0,0.99,0.99,No,No,No,No,No
-34,No,Yes,No,0,Yes,6,11,No Offer,No,No Internet,0,No,No,No,No,No,One Year,Yes,Credit Card,20.55,184.95,0,472.15999999999997,First-Year,0,0,0.0,1.222,20.55,No,No,No,No,No
+34,No,Yes,No,0,Yes,6,11,No Offer,No,No Internet,0,No,No,No,No,No,One Year,Yes,Credit Card,20.55,184.95,0,472.16,First-Year,0,0,0.0,1.222,20.55,No,No,No,No,No
 21,No,Yes,Yes,1,Yes,4,19,Offer D,Yes,Cable,85,No,No,No,No,Yes,Month-to-Month,Yes,Credit Card,24.85,434.8,0,434.8,Developing,0,0,0.0,1.086,0.29,No,No,No,No,No
 31,No,No,No,0,No,0,1,Offer E,Yes,Fiber Optic,8,No,Yes,No,No,Yes,Month-to-Month,Yes,Credit Card,74.3,74.3,0,113.96,Onboarding,1,0,0.0,1.0,8.26,No,Yes,No,No,Yes
 34,No,Yes,Yes,2,Yes,1,66,Offer A,Yes,Cable,27,No,No,No,Yes,Yes,One Year,Yes,Credit Card,49.4,3251.85,0,6427.11,Loyal,1,0,0.0,1.003,1.76,No,No,No,No,No
@@ -385,7 +385,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 47,No,No,No,0,No,0,35,Offer C,Yes,DSL,26,No,No,Yes,No,Yes,Month-to-Month,No,Bank Withdrawal,49.2,1701.65,0,1701.65,Established,1,3,0.0,1.012,1.82,No,No,No,No,No
 67,Yes,No,No,0,No,0,11,No Offer,Yes,Fiber Optic,22,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,95.15,997.65,0,1037.47,First-Year,0,3,0.0,1.049,4.14,Yes,Yes,Yes,Yes,No
 56,No,Yes,Yes,3,Yes,8,72,No Offer,Yes,Cable,27,Yes,Yes,No,Yes,Yes,Two Year,No,Credit Card,66.75,4760.3,0,6388.9400000000005,Loyal,3,0,0.0,1.01,2.38,No,No,No,No,No
-20,No,No,No,0,No,0,52,Offer B,Yes,Fiber Optic,52,Yes,Yes,No,Yes,Yes,One Year,Yes,Credit Card,111.25,5916.45,0,7667.0599999999995,Loyal,3,3,0.0,0.978,2.1,Yes,No,No,No,No
+20,No,No,No,0,No,0,52,Offer B,Yes,Fiber Optic,52,Yes,Yes,No,Yes,Yes,One Year,Yes,Credit Card,111.25,5916.45,0,7667.059999999999,Loyal,3,3,0.0,0.978,2.1,Yes,No,No,No,No
 27,No,No,No,0,No,0,4,Offer E,Yes,Fiber Optic,46,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,79.9,324.3,0,496.54,Onboarding,0,2,0.0,0.986,1.7,Yes,Yes,Yes,Yes,Yes
 33,No,Yes,Yes,1,Yes,2,2,No Offer,Yes,DSL,19,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,44.5,90.05,0,151.79,Onboarding,0,0,0.0,0.988,2.22,No,No,No,Yes,No
 68,Yes,No,No,0,No,0,16,Offer D,Yes,Fiber Optic,9,No,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,94.45,1511.2,0,1662.08,Developing,1,3,0.0,1.0,9.44,Yes,Yes,No,Yes,No
@@ -404,11 +404,11 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 23,No,Yes,No,0,Yes,3,72,No Offer,Yes,DSL,69,Yes,Yes,Yes,Yes,Yes,Two Year,No,Credit Card,89.8,6510.45,0,9744.69,Loyal,4,3,0.0,0.993,1.28,Yes,No,No,No,No
 62,No,Yes,Yes,1,Yes,1,64,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,Yes,Credit Card,24.8,1514.85,0,3770.85,Loyal,0,0,0.0,1.048,24.8,No,No,No,No,No
 59,No,Yes,No,0,Yes,8,36,No Offer,Yes,Fiber Optic,23,No,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,80.4,2937.65,0,4713.53,Established,0,2,0.0,0.985,3.35,Yes,Yes,Yes,No,No
-48,No,Yes,Yes,2,Yes,6,67,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,Yes,Credit Card,19.4,1284.2,0,1651.3600000000001,Loyal,0,0,0.0,1.012,19.4,No,No,No,No,No
+48,No,Yes,Yes,2,Yes,6,67,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,Yes,Credit Card,19.4,1284.2,0,1651.36,Loyal,0,0,0.0,1.012,19.4,No,No,No,No,No
 69,Yes,No,No,0,No,0,1,No Offer,Yes,Fiber Optic,5,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,69.75,69.75,0,103.59,Onboarding,0,0,0.0,1.0,11.62,No,Yes,Yes,Yes,No
 59,No,No,No,0,No,0,34,No Offer,Yes,Cable,28,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,25.05,852.7,0,852.7,Established,0,0,0.0,0.999,0.86,No,No,No,Yes,No
 22,No,No,No,0,No,0,63,Offer B,Yes,Fiber Optic,59,No,Yes,No,No,Yes,One Year,No,Bank Withdrawal,99.9,6137.0,0,6664.9400000000005,Loyal,1,3,0.0,1.026,1.66,Yes,No,No,No,No
-55,No,No,No,0,No,0,1,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,19.9,19.9,0,22.279999999999998,Onboarding,0,0,0.0,1.0,19.9,No,No,No,No,No
+55,No,No,No,0,No,0,1,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,19.9,19.9,0,22.28,Onboarding,0,0,0.0,1.0,19.9,No,No,No,No,No
 62,No,No,No,0,No,0,7,Offer E,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Mailed Check,20.05,164.85,0,502.39,First-Year,0,0,0.0,0.851,20.05,No,No,No,No,Yes
 26,No,No,No,0,No,0,3,Offer E,Yes,Cable,52,Yes,No,No,Yes,Yes,Month-to-Month,No,Mailed Check,34.25,139.35,0,139.35,Onboarding,2,0,0.0,0.737,0.65,No,No,No,No,Yes
 60,No,Yes,No,0,Yes,3,4,No Offer,Yes,Fiber Optic,13,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,80.35,307.4,0,437.12,Onboarding,0,1,0.0,1.046,5.74,Yes,Yes,Yes,Yes,No
@@ -418,7 +418,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 19,No,Yes,No,0,Yes,8,7,No Offer,Yes,Fiber Optic,73,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,69.2,477.55,0,766.0899999999999,First-Year,0,0,0.0,1.014,0.94,No,Yes,Yes,Yes,No
 57,No,No,No,0,No,0,14,Offer D,Yes,Fiber Optic,29,No,No,No,No,Yes,Month-to-Month,Yes,Credit Card,89.8,1129.1,0,1273.3,Developing,0,3,0.0,1.113,2.99,Yes,Yes,Yes,No,No
 59,No,No,No,0,No,0,18,Offer D,Yes,DSL,26,No,Yes,Yes,No,Yes,Month-to-Month,Yes,Credit Card,33.5,600.0,0,600.0,Developing,2,0,0.0,1.005,1.24,No,No,No,No,No
-48,No,Yes,No,0,Yes,1,1,Offer E,Yes,Cable,3,No,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,80.0,80.0,0,115.71000000000001,Onboarding,0,2,0.0,1.0,20.0,Yes,No,No,No,Yes
+48,No,Yes,No,0,Yes,1,1,Offer E,Yes,Cable,3,No,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,80.0,80.0,0,115.71,Onboarding,0,2,0.0,1.0,20.0,Yes,No,No,No,Yes
 68,Yes,Yes,No,0,Yes,8,65,Offer B,Yes,Fiber Optic,29,Yes,Yes,Yes,No,Yes,One Year,Yes,Credit Card,109.4,7227.45,0,8221.95,Loyal,3,2,0.0,0.984,3.65,Yes,No,No,No,No
 52,No,Yes,Yes,2,Yes,4,65,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,24.75,1715.1,0,4087.6,Loyal,0,0,0.0,0.938,24.75,No,No,No,No,No
 23,No,No,No,0,No,0,22,No Offer,Yes,Fiber Optic,41,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,84.15,1821.95,60,2304.35,Developing,0,1,0.0329,1.016,2.0,Yes,Yes,Yes,Yes,No
@@ -428,13 +428,13 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 27,No,No,No,0,No,0,3,Offer E,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,20.7,57.5,0,172.73,Onboarding,0,0,0.0,1.08,20.7,No,No,No,No,Yes
 50,No,No,No,0,No,0,6,Offer E,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,19.7,129.55,0,315.67,Onboarding,0,0,0.0,0.912,19.7,No,No,No,No,Yes
 75,Yes,Yes,No,0,Yes,5,49,Offer B,Yes,Fiber Optic,16,Yes,Yes,Yes,No,Yes,One Year,Yes,Bank Withdrawal,88.2,4159.45,0,5433.45,Loyal,3,0,0.0,1.039,5.19,Yes,No,No,Yes,No
-56,No,Yes,Yes,6,Yes,6,49,Offer B,Yes,Fiber Optic,53,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,95.4,4613.95,0,5014.7699999999995,Loyal,0,3,0.0,1.013,1.77,Yes,Yes,Yes,Yes,No
+56,No,Yes,Yes,6,Yes,6,49,Offer B,Yes,Fiber Optic,53,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,95.4,4613.95,0,5014.77,Loyal,0,3,0.0,1.013,1.77,Yes,Yes,Yes,Yes,No
 78,Yes,Yes,No,0,Yes,3,4,Offer E,Yes,DSL,5,No,No,Yes,No,Yes,Two Year,Yes,Bank Withdrawal,29.9,118.25,0,118.25,Onboarding,1,0,0.0,1.011,4.98,No,No,No,Yes,Yes
 33,No,Yes,No,0,No,0,31,No Offer,Yes,Cable,21,No,No,No,No,Yes,Month-to-Month,Yes,Credit Card,59.05,1882.8,0,2773.12,Established,0,1,0.0,0.972,2.68,No,No,No,No,No
 40,No,No,No,0,No,0,29,No Offer,Yes,DSL,27,No,Yes,No,Yes,Yes,Month-to-Month,No,Bank Withdrawal,34.3,1004.75,0,1004.75,Established,2,0,0.0,0.99,1.22,No,No,No,No,No
 43,No,No,No,0,No,0,23,No Offer,Yes,DSL,12,Yes,No,Yes,No,Yes,One Year,Yes,Bank Withdrawal,78.55,1843.05,0,2947.66,Developing,2,3,0.0,0.98,6.04,Yes,No,No,Yes,No
 23,No,Yes,No,0,Yes,6,26,Offer C,Yes,DSL,58,No,Yes,Yes,No,No,Two Year,Yes,Credit Card,73.5,1905.7,70,2845.79,Established,2,3,0.0367,1.003,1.25,No,No,No,No,No
-52,No,No,No,0,No,0,1,Offer E,Yes,Fiber Optic,8,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,69.65,69.65,0,118.89000000000001,Onboarding,0,0,0.0,1.0,7.74,No,Yes,Yes,Yes,Yes
+52,No,No,No,0,No,0,1,Offer E,Yes,Fiber Optic,8,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,69.65,69.65,0,118.89,Onboarding,0,0,0.0,1.0,7.74,No,Yes,Yes,Yes,Yes
 67,Yes,Yes,No,0,Yes,8,28,Offer C,Yes,Fiber Optic,15,No,Yes,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,105.8,2998.0,0,3679.8,Established,2,3,0.0,0.988,6.61,Yes,Yes,No,Yes,No
 76,Yes,Yes,No,0,Yes,4,54,Offer B,Yes,DSL,4,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,24.95,1364.75,0,1364.75,Loyal,0,0,0.0,0.987,4.99,No,No,No,Yes,No
 52,No,No,No,0,No,0,41,Offer B,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Bank Withdrawal,20.45,775.6,0,1410.2800000000002,Established,0,0,0.0,1.081,20.45,No,No,No,No,No
@@ -459,29 +459,29 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 74,Yes,No,No,0,No,0,35,No Offer,Yes,Fiber Optic,22,Yes,Yes,Yes,Yes,No,One Year,Yes,Bank Withdrawal,110.8,3836.3,110,5098.5,Established,4,3,0.0287,1.011,4.82,Yes,No,No,Yes,No
 35,No,Yes,Yes,2,Yes,6,65,Offer B,Yes,Fiber Optic,19,Yes,Yes,Yes,Yes,Yes,Two Year,No,Credit Card,94.55,6078.75,0,7348.2,Loyal,4,0,0.0,1.011,4.73,Yes,No,No,No,No
 57,No,Yes,No,0,Yes,2,49,No Offer,Yes,DSL,5,No,Yes,No,No,No,One Year,Yes,Bank Withdrawal,51.8,2541.25,50,2591.25,Loyal,1,3,0.0197,0.999,8.63,No,No,No,Yes,No
-54,No,Yes,Yes,2,Yes,1,56,Offer B,No,No Internet,0,No,No,No,No,No,Two Year,No,Bank Withdrawal,24.15,1402.25,0,3482.3599999999997,Loyal,0,0,0.0,0.964,24.15,No,No,No,No,No
+54,No,Yes,Yes,2,Yes,1,56,Offer B,No,No Internet,0,No,No,No,No,No,Two Year,No,Bank Withdrawal,24.15,1402.25,0,3482.36,Loyal,0,0,0.0,0.964,24.15,No,No,No,No,No
 52,No,No,No,0,No,0,13,Offer D,Yes,DSL,17,Yes,No,No,Yes,Yes,Month-to-Month,Yes,Credit Card,45.55,597.0,0,597.0,Developing,2,1,0.0,0.992,2.53,No,No,No,No,No
 35,No,Yes,Yes,1,Yes,3,71,Offer A,Yes,Fiber Optic,19,Yes,Yes,Yes,Yes,No,One Year,Yes,Credit Card,95.15,6770.85,0,9222.48,Loyal,4,0,0.0,0.998,4.76,Yes,No,No,No,No
 23,No,No,Yes,2,No,0,35,No Offer,Yes,DSL,73,No,No,No,Yes,Yes,One Year,Yes,Credit Card,72.1,2495.15,0,2849.0,Established,1,3,0.0,1.011,0.97,No,No,No,No,No
-59,No,No,No,0,No,0,30,Offer C,Yes,DSL,18,Yes,No,Yes,No,Yes,One Year,Yes,Credit Card,79.3,2427.1,0,2629.2999999999997,Established,2,3,0.0,0.98,4.17,Yes,No,No,No,No
+59,No,No,No,0,No,0,30,Offer C,Yes,DSL,18,Yes,No,Yes,No,Yes,One Year,Yes,Credit Card,79.3,2427.1,0,2629.3,Established,2,3,0.0,0.98,4.17,Yes,No,No,No,No
 23,No,No,No,0,No,0,20,Offer D,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,19.5,413.0,0,632.4,Developing,0,0,0.0,0.944,19.5,No,No,No,Yes,No
 37,No,Yes,No,0,Yes,5,70,No Offer,Yes,DSL,17,Yes,No,No,Yes,Yes,Two Year,Yes,Bank Withdrawal,80.6,5460.2,0,8526.9,Loyal,2,3,0.0,1.033,4.48,Yes,No,No,Yes,No
 77,Yes,No,No,0,No,0,72,Offer A,Yes,Fiber Optic,23,Yes,Yes,No,Yes,Yes,Two Year,Yes,Bank Withdrawal,110.1,7746.7,0,8718.529999999999,Loyal,3,2,0.0,1.023,4.59,Yes,No,No,Yes,No
 47,No,No,No,0,No,0,45,No Offer,No,No Internet,0,No,No,No,No,No,One Year,No,Bank Withdrawal,18.85,867.3,0,2693.8500000000004,Established,0,0,0.0,0.978,18.85,No,No,No,No,No
 49,No,Yes,No,0,Yes,9,68,No Offer,Yes,Cable,14,Yes,No,No,Yes,No,One Year,No,Bank Withdrawal,55.9,3848.8,20,6914.52,Loyal,2,0,0.0052,0.988,3.73,No,No,No,No,No
 19,No,Yes,No,0,Yes,1,34,No Offer,Yes,Cable,71,Yes,Yes,No,Yes,Yes,Month-to-Month,No,Bank Withdrawal,62.65,2274.9,0,3679.78,Established,3,0,0.0,0.936,0.87,No,No,No,No,No
-54,No,No,No,0,No,0,58,Offer B,Yes,Fiber Optic,14,Yes,Yes,No,No,Yes,One Year,No,Bank Withdrawal,99.15,5720.95,0,7615.8099999999995,Loyal,2,3,0.0,1.005,6.61,Yes,No,No,No,No
+54,No,No,No,0,No,0,58,Offer B,Yes,Fiber Optic,14,Yes,Yes,No,No,Yes,One Year,No,Bank Withdrawal,99.15,5720.95,0,7615.809999999999,Loyal,2,3,0.0,1.005,6.61,Yes,No,No,No,No
 67,Yes,Yes,No,0,No,0,54,No Offer,Yes,Fiber Optic,13,No,No,Yes,No,No,Month-to-Month,Yes,Credit Card,99.05,5295.7,40,7413.619999999999,Loyal,1,2,0.0076,1.01,7.08,Yes,Yes,No,No,No
 27,No,No,No,0,No,0,27,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,19.85,470.0,0,1756.55,Established,0,0,0.0,1.14,19.85,No,No,No,No,No
 32,No,No,No,0,No,0,12,No Offer,Yes,Fiber Optic,16,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,81.45,912.0,0,1044.48,First-Year,0,1,0.0,1.072,4.79,Yes,Yes,Yes,Yes,No
-54,No,Yes,No,0,Yes,9,15,Offer D,Yes,Fiber Optic,10,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,68.6,1108.6,90,1561.1499999999999,Developing,0,0,0.0812,0.928,6.24,No,Yes,Yes,Yes,No
+54,No,Yes,No,0,Yes,9,15,Offer D,Yes,Fiber Optic,10,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,68.6,1108.6,90,1561.15,Developing,0,0,0.0812,0.928,6.24,No,Yes,Yes,Yes,No
 56,No,Yes,No,0,Yes,4,51,Offer B,Yes,Cable,12,Yes,Yes,No,Yes,Yes,One Year,Yes,Bank Withdrawal,60.5,3145.15,0,5551.33,Loyal,3,0,0.0,0.981,4.65,No,No,No,Yes,No
 28,No,Yes,Yes,1,Yes,1,6,Offer E,Yes,Cable,82,No,No,No,No,Yes,Month-to-Month,Yes,Credit Card,48.95,273.25,0,422.23,Onboarding,0,0,0.0,1.075,0.59,No,No,No,No,Yes
 69,Yes,Yes,No,0,Yes,1,32,No Offer,Yes,Fiber Optic,23,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,85.0,2642.05,0,2784.16,Established,0,2,0.0,1.03,3.54,Yes,Yes,Yes,Yes,No
 34,No,No,Yes,3,No,0,12,No Offer,Yes,Fiber Optic,56,Yes,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,78.95,927.35,80,1311.43,First-Year,1,0,0.0863,1.022,1.39,Yes,Yes,No,Yes,No
 22,No,No,No,0,No,0,2,Offer E,Yes,DSL,59,No,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,44.45,82.7,0,120.1,Onboarding,0,0,0.0,1.075,0.74,No,No,No,No,Yes
 59,No,Yes,No,0,Yes,3,46,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Bank Withdrawal,19.6,851.2,0,1590.42,Established,0,0,0.0,1.059,19.6,No,No,No,No,No
-30,No,Yes,Yes,3,Yes,5,38,No Offer,Yes,Cable,30,Yes,Yes,No,No,Yes,Month-to-Month,No,Bank Withdrawal,54.5,2076.05,0,3834.3100000000004,Established,2,0,0.0,0.998,1.76,No,No,No,No,No
+30,No,Yes,Yes,3,Yes,5,38,No Offer,Yes,Cable,30,Yes,Yes,No,No,Yes,Month-to-Month,No,Bank Withdrawal,54.5,2076.05,0,3834.31,Established,2,0,0.0,0.998,1.76,No,No,No,No,No
 62,No,Yes,No,0,Yes,1,26,Offer C,Yes,Cable,26,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,83.75,2070.6,0,3004.0,Established,0,1,0.0,1.052,3.1,Yes,No,No,Yes,No
 37,No,No,No,0,No,0,1,Offer E,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,20.8,20.8,0,68.94,Onboarding,0,0,0.0,1.0,20.8,No,No,No,No,Yes
 60,No,No,Yes,3,No,0,49,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,20.45,1024.65,0,2577.95,Loyal,0,0,0.0,0.978,20.45,No,No,No,No,No
@@ -508,7 +508,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 24,No,Yes,No,0,Yes,6,8,Offer E,Yes,DSL,53,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,49.55,393.45,0,412.49,First-Year,1,0,0.0,1.007,0.92,No,No,No,Yes,Yes
 43,No,No,No,0,No,0,59,No Offer,Yes,DSL,7,No,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,51.7,3005.8,0,3005.8,Loyal,1,3,0.0,1.015,6.46,No,No,No,Yes,No
 22,No,Yes,No,0,Yes,1,8,Offer E,Yes,Fiber Optic,76,No,No,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,94.2,777.3,0,1087.94,First-Year,1,3,0.0,0.97,1.22,Yes,Yes,No,Yes,Yes
-61,No,No,No,0,No,0,19,No Offer,Yes,DSL,6,No,Yes,No,Yes,No,One Year,Yes,Bank Withdrawal,65.35,1231.85,60,2085.8599999999997,Developing,2,2,0.0487,1.008,9.34,No,No,No,Yes,No
+61,No,No,No,0,No,0,19,No Offer,Yes,DSL,6,No,Yes,No,Yes,No,One Year,Yes,Bank Withdrawal,65.35,1231.85,60,2085.86,Developing,2,2,0.0487,1.008,9.34,No,No,No,Yes,No
 75,Yes,Yes,No,0,Yes,1,2,Offer E,Yes,DSL,20,No,Yes,No,No,Yes,Month-to-Month,No,Credit Card,50.15,115.1,0,128.82,Onboarding,1,0,0.0,0.871,2.39,No,No,No,No,Yes
 37,No,No,No,0,No,0,33,No Offer,Yes,Fiber Optic,23,No,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,68.25,2171.15,0,3122.87,Established,0,0,0.0,1.037,2.84,No,Yes,Yes,No,No
 76,Yes,Yes,No,0,Yes,4,43,No Offer,Yes,Fiber Optic,22,Yes,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,94.5,4156.8,0,4314.18,Established,2,1,0.0,0.978,4.11,Yes,Yes,No,Yes,No
@@ -518,7 +518,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 51,No,No,No,0,No,0,8,No Offer,Yes,Fiber Optic,3,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,75.25,576.7,0,727.26,First-Year,0,0,0.0,1.044,18.81,Yes,Yes,Yes,Yes,No
 58,No,No,No,0,No,0,12,No Offer,Yes,DSL,12,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,49.05,593.05,0,1101.09,First-Year,1,0,0.0,0.992,3.77,No,No,No,Yes,No
 21,No,No,No,0,No,0,4,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,19.0,73.45,0,106.97,Onboarding,0,0,0.0,1.035,19.0,No,No,No,No,No
-20,No,Yes,No,0,Yes,2,7,Offer E,No,No Internet,0,No,No,No,No,No,One Year,No,Mailed Check,20.65,134.05,0,425.53000000000003,First-Year,0,0,0.0,1.078,20.65,No,No,No,No,Yes
+20,No,Yes,No,0,Yes,2,7,Offer E,No,No Internet,0,No,No,No,No,No,One Year,No,Mailed Check,20.65,134.05,0,425.53,First-Year,0,0,0.0,1.078,20.65,No,No,No,No,Yes
 20,No,Yes,Yes,3,Yes,3,67,No Offer,Yes,Fiber Optic,52,No,Yes,Yes,Yes,Yes,One Year,Yes,Credit Card,112.35,7388.45,0,8755.92,Loyal,3,3,0.0,1.019,2.12,Yes,No,No,No,No
 45,No,Yes,Yes,3,Yes,1,8,No Offer,Yes,DSL,75,No,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,44.65,369.15,0,615.31,First-Year,0,0,0.0,0.968,0.59,No,No,No,No,No
 63,No,No,No,0,No,0,52,No Offer,Yes,DSL,7,Yes,Yes,No,Yes,No,Two Year,No,Credit Card,39.1,1982.1,130,2112.1,Loyal,3,0,0.0656,1.026,4.89,No,No,No,No,No
@@ -528,7 +528,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 20,No,Yes,No,0,Yes,8,72,No Offer,Yes,DSL,48,Yes,Yes,Yes,Yes,No,Two Year,Yes,Bank Withdrawal,92.4,6786.1,150,9632.5,Loyal,4,3,0.0221,0.98,1.89,Yes,No,No,Yes,No
 75,Yes,Yes,No,0,Yes,7,68,Offer A,Yes,Fiber Optic,15,No,No,Yes,No,Yes,One Year,Yes,Credit Card,80.35,5589.3,0,7922.38,Loyal,1,0,0.0,0.978,5.02,Yes,No,No,No,No
 51,No,No,No,0,No,0,11,No Offer,Yes,Fiber Optic,8,No,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,70.2,760.05,0,771.16,First-Year,0,0,0.0,1.016,7.8,No,Yes,Yes,No,No
-54,No,No,No,0,No,0,1,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,20.5,20.5,0,29.060000000000002,Onboarding,0,0,0.0,1.0,20.5,No,No,No,No,No
+54,No,No,No,0,No,0,1,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,20.5,20.5,0,29.06,Onboarding,0,0,0.0,1.0,20.5,No,No,No,No,No
 29,No,Yes,No,0,Yes,6,72,Offer A,Yes,DSL,59,Yes,Yes,Yes,No,Yes,Two Year,No,Credit Card,68.75,4888.2,0,5775.24,Loyal,3,2,0.0,1.013,1.15,No,No,No,No,No
 63,No,No,No,0,No,0,5,Offer E,Yes,DSL,22,Yes,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,64.35,352.65,0,394.25,Onboarding,2,1,0.0,0.912,2.8,No,No,No,Yes,Yes
 31,No,Yes,Yes,3,Yes,1,25,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,25.5,630.6,0,1178.43,Established,0,0,0.0,1.011,25.5,No,No,No,No,No
@@ -543,21 +543,21 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 54,No,Yes,Yes,1,Yes,6,57,Offer B,Yes,Cable,24,Yes,No,Yes,Yes,Yes,One Year,Yes,Credit Card,59.3,3274.35,0,4348.8,Loyal,3,0,0.0,1.032,2.37,No,No,No,No,No
 67,Yes,No,No,0,No,0,5,No Offer,Yes,Fiber Optic,6,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,89.5,477.7,0,706.3,Onboarding,0,2,0.0,0.937,12.79,Yes,Yes,Yes,Yes,No
 61,No,No,No,0,No,0,65,No Offer,Yes,Fiber Optic,10,Yes,No,Yes,Yes,Yes,One Year,Yes,Credit Card,110.0,7138.65,0,9290.8,Loyal,3,3,0.0,1.002,10.0,Yes,No,No,No,No
-31,No,Yes,No,0,Yes,7,17,No Offer,Yes,Fiber Optic,9,No,No,Yes,No,Yes,Month-to-Month,No,Bank Withdrawal,88.25,1460.65,0,1765.1200000000001,Developing,1,1,0.0,1.027,8.82,Yes,Yes,No,No,No
+31,No,Yes,No,0,Yes,7,17,No Offer,Yes,Fiber Optic,9,No,No,Yes,No,Yes,Month-to-Month,No,Bank Withdrawal,88.25,1460.65,0,1765.12,Developing,1,1,0.0,1.027,8.82,Yes,Yes,No,No,No
 37,No,Yes,Yes,2,No,0,67,Offer A,Yes,Fiber Optic,16,No,Yes,Yes,No,Yes,One Year,Yes,Bank Withdrawal,105.4,6989.45,0,9601.11,Loyal,2,3,0.0,1.01,6.2,Yes,No,No,Yes,No
-25,No,Yes,Yes,2,Yes,4,71,Offer A,Yes,Fiber Optic,59,Yes,No,Yes,Yes,Yes,Two Year,No,Bank Withdrawal,100.45,7159.7,0,9426.939999999999,Loyal,3,2,0.0,0.996,1.67,Yes,No,No,No,No
+25,No,Yes,Yes,2,Yes,4,71,Offer A,Yes,Fiber Optic,59,Yes,No,Yes,Yes,Yes,Two Year,No,Bank Withdrawal,100.45,7159.7,0,9426.94,Loyal,3,2,0.0,0.996,1.67,Yes,No,No,No,No
 38,No,Yes,Yes,1,Yes,6,48,No Offer,Yes,DSL,16,No,No,No,Yes,Yes,Month-to-Month,Yes,Credit Card,29.5,1423.05,0,1423.05,Established,1,0,0.0,0.995,1.74,No,No,No,No,No
 31,No,No,Yes,1,No,0,64,Offer B,Yes,Fiber Optic,24,No,Yes,No,Yes,Yes,Month-to-Month,Yes,Credit Card,99.15,6171.2,0,7605.44,Loyal,2,3,0.0,1.028,3.97,Yes,Yes,No,No,No
 48,No,Yes,Yes,1,No,0,72,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,24.1,1734.65,0,3148.73,Loyal,0,0,0.0,1.0,24.1,No,No,No,No,No
 51,No,No,No,0,No,0,17,No Offer,Yes,Fiber Optic,17,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,70.0,1144.5,80,1354.72,Developing,0,0,0.0699,1.04,3.89,No,Yes,Yes,Yes,No
-56,No,No,No,0,No,0,8,No Offer,Yes,DSL,16,No,No,No,No,Yes,Month-to-Month,No,Credit Card,44.45,369.3,0,456.58000000000004,First-Year,0,0,0.0,0.963,2.61,No,No,No,No,No
+56,No,No,No,0,No,0,8,No Offer,Yes,DSL,16,No,No,No,No,Yes,Month-to-Month,No,Credit Card,44.45,369.3,0,456.58,First-Year,0,0,0.0,0.963,2.61,No,No,No,No,No
 34,No,No,No,0,No,0,64,No Offer,Yes,Fiber Optic,12,Yes,Yes,No,No,Yes,One Year,Yes,Credit Card,84.3,5289.05,0,7226.33,Loyal,2,0,0.0,1.02,6.48,Yes,No,No,No,No
 34,No,No,Yes,2,No,0,9,Offer E,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,20.4,184.1,0,596.5699999999999,First-Year,0,0,0.0,0.997,20.4,No,No,No,No,Yes
 75,Yes,No,No,0,No,0,72,No Offer,Yes,Fiber Optic,26,Yes,Yes,Yes,Yes,Yes,Two Year,No,Bank Withdrawal,113.8,7845.8,0,9622.04,Loyal,4,2,0.0,1.044,4.21,Yes,No,No,No,No
 60,No,No,No,0,No,0,45,Offer B,Yes,DSL,15,Yes,No,No,Yes,Yes,Two Year,No,Credit Card,73.55,3349.1,0,5342.15,Established,2,2,0.0,0.988,4.6,No,No,No,No,No
 46,No,Yes,No,0,Yes,1,9,Offer E,Yes,Fiber Optic,25,No,No,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,75.75,655.9,0,941.65,First-Year,1,0,0.0,1.039,2.91,Yes,Yes,No,Yes,Yes
 66,Yes,Yes,No,0,Yes,1,18,Offer D,Yes,Fiber Optic,18,No,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,78.55,1422.65,0,1512.2900000000002,Developing,0,1,0.0,0.994,4.13,Yes,Yes,Yes,No,No
-48,No,Yes,No,0,Yes,4,45,Offer B,No,No Internet,0,No,No,No,No,No,One Year,Yes,Credit Card,25.9,1216.6,0,2228.6499999999996,Established,0,0,0.0,0.958,25.9,No,No,No,No,No
+48,No,Yes,No,0,Yes,4,45,Offer B,No,No Internet,0,No,No,No,No,No,One Year,Yes,Credit Card,25.9,1216.6,0,2228.65,Established,0,0,0.0,0.958,25.9,No,No,No,No,No
 24,No,Yes,Yes,2,Yes,4,70,Offer A,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,24.05,1764.75,0,2063.65,Loyal,0,0,0.0,0.954,24.05,No,No,No,No,No
 72,Yes,No,Yes,1,No,0,11,No Offer,Yes,Cable,23,No,Yes,No,Yes,Yes,Two Year,Yes,Bank Withdrawal,54.55,601.25,0,731.71,First-Year,2,0,0.0,0.998,2.27,No,No,No,Yes,No
 62,No,Yes,No,0,Yes,1,7,No Offer,Yes,Fiber Optic,11,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,86.5,582.5,20,760.77,First-Year,0,1,0.0343,1.039,7.21,Yes,Yes,Yes,Yes,No
@@ -565,31 +565,31 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 27,No,No,No,0,No,0,14,Offer D,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,19.9,283.75,0,892.75,Developing,0,0,0.0,0.982,19.9,No,No,No,No,No
 66,Yes,No,No,0,No,0,42,No Offer,Yes,Cable,30,No,No,Yes,No,Yes,Month-to-Month,No,Bank Withdrawal,55.65,2421.75,0,3555.75,Established,1,0,0.0,0.965,1.8,No,No,No,No,No
 75,Yes,No,No,0,No,0,71,Offer A,Yes,Fiber Optic,16,No,No,Yes,No,Yes,Two Year,No,Bank Withdrawal,104.05,7413.55,0,10811.61,Loyal,1,2,0.0,0.996,6.12,Yes,No,No,No,No
-64,No,No,No,0,No,0,1,No Offer,Yes,Fiber Optic,24,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,79.15,79.15,0,103.63000000000001,Onboarding,1,0,0.0,1.0,3.17,Yes,Yes,No,Yes,No
+64,No,No,No,0,No,0,1,No Offer,Yes,Fiber Optic,24,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,79.15,79.15,0,103.63,Onboarding,1,0,0.0,1.0,3.17,Yes,Yes,No,Yes,No
 65,Yes,No,No,0,No,0,4,Offer E,Yes,Fiber Optic,23,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,94.3,424.45,0,622.45,Onboarding,0,3,0.0,0.889,3.93,Yes,Yes,Yes,Yes,Yes
 36,No,No,No,0,No,0,17,No Offer,Yes,Fiber Optic,13,Yes,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,93.85,1625.65,0,1702.3200000000002,Developing,1,3,0.0,0.981,6.7,Yes,Yes,No,No,No
 50,No,Yes,No,0,Yes,1,63,No Offer,Yes,Fiber Optic,21,No,Yes,Yes,No,No,One Year,Yes,Bank Withdrawal,107.5,6873.75,60,7055.34,Loyal,2,3,0.0087,0.985,4.89,Yes,No,No,Yes,No
 76,Yes,Yes,No,0,Yes,7,11,Offer D,Yes,Fiber Optic,29,No,No,No,No,Yes,Two Year,Yes,Bank Withdrawal,70.2,834.7,0,1103.3200000000002,First-Year,0,0,0.0,0.925,2.34,No,No,Yes,Yes,No
-42,No,Yes,Yes,1,Yes,1,4,No Offer,Yes,Fiber Optic,23,No,No,No,No,Yes,Month-to-Month,Yes,Credit Card,69.55,284.9,0,433.81999999999994,Onboarding,0,0,0.0,0.976,2.9,No,Yes,Yes,No,No
+42,No,Yes,Yes,1,Yes,1,4,No Offer,Yes,Fiber Optic,23,No,No,No,No,Yes,Month-to-Month,Yes,Credit Card,69.55,284.9,0,433.82,Onboarding,0,0,0.0,0.976,2.9,No,Yes,Yes,No,No
 79,Yes,No,No,0,No,0,5,No Offer,Yes,Fiber Optic,11,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,91.4,449.75,0,472.7,Onboarding,0,2,0.0,1.016,7.62,Yes,Yes,Yes,Yes,No
-43,No,No,No,0,No,0,1,Offer E,Yes,Fiber Optic,23,No,No,No,No,Yes,Month-to-Month,No,Mailed Check,70.9,70.9,0,110.71000000000001,Onboarding,0,0,0.0,1.0,2.95,No,Yes,Yes,No,Yes
+43,No,No,No,0,No,0,1,Offer E,Yes,Fiber Optic,23,No,No,No,No,Yes,Month-to-Month,No,Mailed Check,70.9,70.9,0,110.71,Onboarding,0,0,0.0,1.0,2.95,No,Yes,Yes,No,Yes
 48,No,No,No,0,No,0,7,No Offer,Yes,Fiber Optic,23,Yes,No,No,No,Yes,Month-to-Month,No,Credit Card,74.35,533.6,0,545.2900000000001,First-Year,1,0,0.0,0.975,3.1,No,Yes,No,No,No
 54,No,No,No,0,No,0,36,No Offer,Yes,Fiber Optic,7,No,Yes,No,No,No,Month-to-Month,Yes,Bank Withdrawal,99.15,3615.6,30,4126.2,Established,1,3,0.0083,0.987,12.39,Yes,Yes,No,Yes,No
 59,No,No,No,0,No,0,40,No Offer,Yes,Fiber Optic,27,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,84.9,3369.05,0,4082.25,Established,0,1,0.0,1.008,3.03,Yes,Yes,Yes,Yes,No
 69,Yes,Yes,No,0,Yes,8,72,Offer A,Yes,Fiber Optic,20,Yes,Yes,No,No,No,One Year,Yes,Bank Withdrawal,106.85,7677.4,100,8342.6,Loyal,2,3,0.013,1.002,5.09,Yes,No,No,Yes,No
-43,No,No,No,0,No,0,27,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Credit Card,19.4,460.25,0,500.59000000000003,Established,0,0,0.0,1.138,19.4,No,No,No,No,No
+43,No,No,No,0,No,0,27,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Credit Card,19.4,460.25,0,500.59,Established,0,0,0.0,1.138,19.4,No,No,No,No,No
 62,No,Yes,Yes,2,Yes,5,35,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,19.7,730.4,0,1269.75,Established,0,0,0.0,0.944,19.7,No,No,No,No,No
 54,No,Yes,Yes,2,Yes,7,13,No Offer,No,No Internet,0,No,No,No,No,No,One Year,No,Credit Card,20.0,218.55,0,273.93,Developing,0,0,0.0,1.19,20.0,No,No,No,No,No
 47,No,Yes,Yes,2,Yes,1,5,No Offer,Yes,Fiber Optic,16,No,No,No,No,Yes,Month-to-Month,No,Credit Card,69.95,320.4,0,327.29999999999995,Onboarding,0,0,0.0,1.092,4.11,No,Yes,Yes,No,No
-38,No,No,No,0,No,0,20,Offer D,Yes,Fiber Optic,27,No,No,Yes,No,Yes,Month-to-Month,Yes,Credit Card,90.7,1781.35,0,2289.5499999999997,Developing,1,1,0.0,1.018,3.24,Yes,Yes,No,No,No
+38,No,No,No,0,No,0,20,Offer D,Yes,Fiber Optic,27,No,No,Yes,No,Yes,Month-to-Month,Yes,Credit Card,90.7,1781.35,0,2289.55,Developing,1,1,0.0,1.018,3.24,Yes,Yes,No,No,No
 63,No,No,No,0,No,0,2,No Offer,Yes,Cable,26,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,59.0,114.15,0,168.19,Onboarding,1,1,0.0,1.034,2.19,No,No,No,Yes,No
 54,No,No,No,0,No,0,12,Offer D,Yes,DSL,17,No,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,43.8,540.95,0,619.6700000000001,First-Year,0,0,0.0,0.972,2.43,No,No,No,No,No
-20,No,No,No,0,No,0,31,Offer C,Yes,Fiber Optic,76,No,Yes,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,101.4,3143.65,0,3744.4300000000003,Established,2,3,0.0,1.0,1.32,Yes,Yes,No,Yes,No
+20,No,No,No,0,No,0,31,Offer C,Yes,Fiber Optic,76,No,Yes,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,101.4,3143.65,0,3744.43,Established,2,3,0.0,1.0,1.32,Yes,Yes,No,Yes,No
 33,No,Yes,No,0,Yes,1,3,No Offer,Yes,Fiber Optic,29,No,No,No,No,Yes,Month-to-Month,Yes,Credit Card,75.15,216.75,0,261.81,Onboarding,0,0,0.0,1.04,2.51,Yes,Yes,Yes,No,No
 23,No,Yes,No,0,Yes,1,37,No Offer,Yes,DSL,27,Yes,No,No,Yes,Yes,Two Year,No,Bank Withdrawal,45.4,1593.1,0,1548.9699999999998,Established,2,1,0.0,1.054,1.62,No,No,No,No,No
 62,No,No,No,0,No,0,53,Offer B,No,No Internet,0,No,No,No,No,No,Two Year,No,Mailed Check,18.7,1005.7,0,1552.66,Loyal,0,0,0.0,0.985,18.7,No,No,No,No,No
 74,Yes,Yes,No,0,Yes,1,68,No Offer,Yes,Cable,24,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,100.2,6851.65,0,8302.09,Loyal,1,3,0.0,0.994,4.01,Yes,No,No,Yes,No
-22,No,No,No,0,No,0,10,No Offer,Yes,Fiber Optic,26,No,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,75.05,786.3,0,966.0999999999999,First-Year,0,0,0.0,0.954,2.78,Yes,Yes,Yes,No,No
+22,No,No,No,0,No,0,10,No Offer,Yes,Fiber Optic,26,No,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,75.05,786.3,0,966.1,First-Year,0,0,0.0,0.954,2.78,Yes,Yes,Yes,No,No
 45,No,No,Yes,2,No,0,39,No Offer,No,No Internet,0,No,No,No,No,No,One Year,No,Bank Withdrawal,25.45,958.45,0,2774.6800000000003,Established,0,0,0.0,1.036,25.45,No,No,No,No,No
 28,No,No,No,0,No,0,11,Offer D,Yes,Fiber Optic,48,Yes,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,79.0,929.3,0,1039.96,First-Year,1,0,0.0,0.935,1.61,Yes,Yes,No,Yes,No
 20,No,No,No,0,No,0,48,No Offer,Yes,Fiber Optic,47,No,Yes,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,107.4,5121.3,0,5370.42,Established,2,3,0.0,1.007,2.24,Yes,Yes,No,Yes,No
@@ -599,7 +599,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 53,No,No,No,0,No,0,18,No Offer,Yes,DSL,30,Yes,No,Yes,No,Yes,Month-to-Month,No,Credit Card,33.6,550.35,0,550.35,Developing,2,0,0.0,1.099,1.08,No,No,No,No,No
 62,No,No,No,0,No,0,7,Offer E,Yes,Fiber Optic,25,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,74.9,541.15,0,868.68,First-Year,0,0,0.0,0.969,2.88,No,Yes,Yes,Yes,Yes
 28,No,Yes,No,0,Yes,1,38,No Offer,Yes,Cable,73,Yes,No,Yes,Yes,Yes,Two Year,No,Credit Card,81.0,3084.9,0,3922.8,Established,3,3,0.0,0.998,1.09,Yes,No,No,No,No
-27,No,No,No,0,No,0,14,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,20.05,299.3,0,427.96000000000004,Developing,0,0,0.0,0.938,20.05,No,No,No,Yes,No
+27,No,No,No,0,No,0,14,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,20.05,299.3,0,427.96,Developing,0,0,0.0,0.938,20.05,No,No,No,Yes,No
 60,No,No,No,0,No,0,35,No Offer,Yes,Cable,14,No,No,No,No,Yes,Month-to-Month,No,Credit Card,55.0,2010.55,0,3723.1,Established,0,1,0.0,0.957,3.67,No,No,No,No,No
 73,Yes,Yes,No,0,Yes,4,71,Offer A,Yes,Fiber Optic,17,Yes,No,No,No,Yes,Two Year,Yes,Credit Card,80.7,5676.0,0,8799.29,Loyal,1,0,0.0,1.009,4.48,Yes,No,No,No,No
 68,Yes,No,No,0,No,0,1,No Offer,Yes,Fiber Optic,2,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,91.3,91.3,0,134.91,Onboarding,0,3,0.0,1.0,30.43,Yes,Yes,Yes,Yes,No
@@ -627,7 +627,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 29,No,No,Yes,3,No,0,1,Offer E,Yes,DSL,52,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,44.4,44.4,0,51.54,Onboarding,0,1,0.0,1.0,0.84,No,No,No,Yes,Yes
 42,No,Yes,Yes,1,Yes,2,28,Offer C,Yes,DSL,19,Yes,No,Yes,Yes,Yes,One Year,No,Credit Card,50.8,1386.8,0,1386.8,Established,3,1,0.0,1.026,2.54,No,No,No,No,No
 48,No,No,No,0,No,0,46,No Offer,Yes,Fiber Optic,3,Yes,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,93.7,4154.8,0,4880.68,Established,2,2,0.0,1.037,23.42,Yes,Yes,No,Yes,No
-78,Yes,No,No,0,No,0,37,Offer C,Yes,Fiber Optic,17,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,76.25,2841.55,0,3838.7000000000003,Established,0,0,0.0,0.993,4.24,Yes,Yes,Yes,Yes,No
+78,Yes,No,No,0,No,0,37,Offer C,Yes,Fiber Optic,17,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,76.25,2841.55,0,3838.7,Established,0,0,0.0,0.993,4.24,Yes,Yes,Yes,Yes,No
 46,No,Yes,No,0,Yes,8,68,Offer A,Yes,Fiber Optic,21,Yes,Yes,Yes,Yes,Yes,Two Year,No,Bank Withdrawal,114.9,7843.55,0,9417.07,Loyal,4,3,0.0,0.996,5.22,Yes,No,No,No,No
 31,No,No,No,0,No,0,1,No Offer,Yes,DSL,26,No,No,No,No,No,Month-to-Month,Yes,Credit Card,45.05,45.05,70,128.89,Onboarding,0,0,1.5538,1.0,1.67,No,No,No,No,No
 77,Yes,Yes,No,0,Yes,2,65,No Offer,Yes,Fiber Optic,25,Yes,Yes,Yes,No,Yes,One Year,No,Bank Withdrawal,94.4,6126.15,0,8616.95,Loyal,3,2,0.0,1.002,3.63,Yes,No,No,No,No
@@ -650,14 +650,14 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 47,No,Yes,No,0,Yes,1,6,No Offer,Yes,Fiber Optic,6,No,Yes,No,No,Yes,Month-to-Month,Yes,Credit Card,83.55,477.55,0,639.01,Onboarding,1,2,0.0,1.05,11.94,Yes,Yes,No,No,No
 66,Yes,No,No,0,No,0,1,Offer E,Yes,Cable,22,Yes,No,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,55.8,55.8,0,82.02,Onboarding,2,0,0.0,1.0,2.43,No,No,No,Yes,Yes
 50,No,Yes,No,0,Yes,3,21,Offer D,Yes,Fiber Optic,29,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,86.5,1808.7,0,2695.32,Developing,0,2,0.0,1.004,2.88,Yes,Yes,Yes,Yes,No
-80,Yes,No,No,0,No,0,72,Offer A,No,No Internet,0,No,No,No,No,No,Two Year,No,Bank Withdrawal,25.4,1809.35,0,3682.0699999999997,Loyal,0,0,0.0,1.011,25.4,No,No,No,No,No
+80,Yes,No,No,0,No,0,72,Offer A,No,No Internet,0,No,No,No,No,No,Two Year,No,Bank Withdrawal,25.4,1809.35,0,3682.07,Loyal,0,0,0.0,1.011,25.4,No,No,No,No,No
 30,No,No,No,0,No,0,38,Offer C,Yes,Fiber Optic,85,No,No,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,99.25,3777.15,0,4965.41,Established,1,3,0.0,0.999,1.15,Yes,Yes,No,Yes,No
 20,No,No,No,0,No,0,5,No Offer,Yes,DSL,59,No,Yes,No,No,Yes,Month-to-Month,Yes,Mailed Check,51.0,305.95,0,305.95,Onboarding,1,3,0.0,0.833,0.85,No,No,No,No,No
 78,Yes,Yes,No,0,Yes,1,2,Offer E,Yes,Fiber Optic,18,No,No,Yes,No,Yes,Month-to-Month,No,Bank Withdrawal,79.2,172.85,0,208.31,Onboarding,1,0,0.0,0.916,4.17,Yes,Yes,No,No,Yes
 75,Yes,Yes,No,0,Yes,2,72,Offer A,Yes,Fiber Optic,24,Yes,Yes,Yes,Yes,No,Two Year,Yes,Credit Card,115.75,8443.7,120,11795.78,Loyal,4,2,0.0142,0.987,4.63,Yes,No,No,No,No
 25,No,Yes,No,0,Yes,7,1,Offer E,Yes,DSL,52,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,45.0,45.0,10,95.63,Onboarding,0,0,0.2222,1.0,0.85,No,No,No,Yes,Yes
 79,Yes,No,No,0,No,0,71,Offer A,No,No Internet,0,No,No,No,No,No,Two Year,Yes,Credit Card,24.65,1766.75,0,2104.0,Loyal,0,0,0.0,0.991,24.65,No,No,No,No,No
-80,Yes,No,No,0,No,0,15,No Offer,Yes,Fiber Optic,16,No,No,No,No,Yes,Two Year,Yes,Bank Withdrawal,91.5,1400.3,0,1945.1899999999998,Developing,0,2,0.0,0.98,5.38,Yes,No,Yes,Yes,No
+80,Yes,No,No,0,No,0,15,No Offer,Yes,Fiber Optic,16,No,No,No,No,Yes,Two Year,Yes,Bank Withdrawal,91.5,1400.3,0,1945.19,Developing,0,2,0.0,0.98,5.38,Yes,No,Yes,Yes,No
 30,No,Yes,No,0,Yes,1,42,Offer B,Yes,Cable,82,Yes,No,No,Yes,Yes,One Year,No,Credit Card,80.45,3375.9,0,4102.92,Established,2,3,0.0,1.001,0.97,Yes,No,No,No,No
 21,No,No,No,0,No,0,5,Offer E,Yes,Fiber Optic,42,No,No,Yes,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,82.75,417.75,0,566.45,Onboarding,2,0,0.0,0.99,1.92,Yes,Yes,No,Yes,Yes
 48,No,Yes,Yes,3,Yes,5,6,Offer E,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,19.55,122.9,0,342.14,Onboarding,0,0,0.0,0.954,19.55,No,No,No,No,Yes
@@ -682,7 +682,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 48,No,Yes,Yes,3,Yes,1,60,No Offer,Yes,Fiber Optic,76,Yes,No,Yes,Yes,No,Two Year,Yes,Bank Withdrawal,110.6,6586.85,80,9052.07,Loyal,3,3,0.0121,1.007,1.44,Yes,No,No,Yes,No
 49,No,Yes,No,0,Yes,5,34,Offer C,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Bank Withdrawal,24.7,780.2,0,1171.88,Established,0,0,0.0,1.076,24.7,No,No,No,No,No
 59,No,No,No,0,No,0,35,Offer C,Yes,Cable,12,No,No,Yes,Yes,No,Month-to-Month,Yes,Credit Card,33.45,1175.85,30,1205.85,Established,2,0,0.0255,0.996,2.57,No,No,No,No,No
-29,No,No,No,0,No,0,7,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,19.45,165.35,0,231.35999999999999,First-Year,0,0,0.0,0.823,19.45,No,No,No,No,No
+29,No,No,No,0,No,0,7,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,19.45,165.35,0,231.36,First-Year,0,0,0.0,0.823,19.45,No,No,No,No,No
 50,No,Yes,No,0,Yes,9,70,No Offer,Yes,Fiber Optic,30,No,No,Yes,Yes,No,Two Year,Yes,Bank Withdrawal,104.3,7188.5,30,7600.7,Loyal,2,3,0.0042,1.016,3.36,Yes,No,No,Yes,No
 59,No,Yes,No,0,Yes,1,19,No Offer,Yes,Fiber Optic,25,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,83.65,1465.75,130,1863.46,Developing,0,2,0.0887,1.084,3.22,Yes,Yes,Yes,Yes,No
 63,No,Yes,Yes,2,Yes,1,59,No Offer,Yes,DSL,19,No,Yes,Yes,Yes,Yes,One Year,No,Credit Card,76.75,4541.9,0,5482.36,Loyal,3,3,0.0,0.997,3.84,Yes,No,No,No,No
@@ -690,7 +690,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 34,No,Yes,No,0,Yes,3,72,Offer A,Yes,Cable,9,Yes,Yes,Yes,Yes,Yes,Two Year,No,Credit Card,79.55,5810.9,0,9054.5,Loyal,4,2,0.0,0.986,7.96,Yes,No,No,No,No
 40,No,No,No,0,No,0,21,Offer D,No,No Internet,0,No,No,No,No,No,Two Year,Yes,Credit Card,20.85,435.25,0,902.03,Developing,0,0,0.0,1.006,20.85,No,No,No,No,No
 47,No,No,No,0,No,0,54,No Offer,Yes,DSL,16,Yes,Yes,No,No,Yes,Two Year,Yes,Bank Withdrawal,65.3,3512.9,0,4524.86,Loyal,2,1,0.0,1.004,3.84,No,No,No,Yes,No
-48,No,No,No,0,No,0,7,Offer E,No,No Internet,0,No,No,No,No,No,One Year,No,Credit Card,19.5,128.6,0,342.65999999999997,First-Year,0,0,0.0,1.061,19.5,No,No,No,No,Yes
+48,No,No,No,0,No,0,7,Offer E,No,No Internet,0,No,No,No,No,No,One Year,No,Credit Card,19.5,128.6,0,342.66,First-Year,0,0,0.0,1.061,19.5,No,No,No,No,Yes
 62,No,Yes,No,0,Yes,1,3,Offer E,Yes,DSL,4,No,Yes,No,No,Yes,Month-to-Month,No,Credit Card,29.8,94.4,0,94.4,Onboarding,1,0,0.0,0.947,5.96,No,No,No,No,Yes
 47,No,Yes,No,0,Yes,1,54,No Offer,Yes,Fiber Optic,23,No,Yes,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,104.3,5278.15,0,7181.54,Loyal,2,3,0.0,1.067,4.35,Yes,Yes,No,Yes,No
 35,No,Yes,Yes,1,Yes,5,72,Offer A,Yes,DSL,14,Yes,Yes,Yes,Yes,Yes,Two Year,Yes,Bank Withdrawal,79.5,5661.7,0,8008.18,Loyal,4,2,0.0,1.011,5.3,Yes,No,No,Yes,No
@@ -717,10 +717,10 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 26,No,Yes,Yes,1,Yes,1,8,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,19.05,201.7,0,543.06,First-Year,0,0,0.0,0.756,19.05,No,No,No,No,No
 56,No,No,No,0,No,0,51,Offer B,No,No Internet,0,No,No,No,No,No,Two Year,No,Bank Withdrawal,24.95,1288.0,0,3549.85,Loyal,0,0,0.0,0.988,24.95,No,No,No,No,No
 33,No,Yes,No,0,Yes,3,33,Offer C,Yes,DSL,4,No,No,Yes,Yes,Yes,One Year,Yes,Mailed Check,73.9,2405.05,0,3504.61,Established,2,3,0.0,1.014,14.78,No,No,No,No,No
-47,No,No,No,0,No,0,19,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,19.9,367.55,0,976.1200000000001,Developing,0,0,0.0,1.029,19.9,No,No,No,No,No
+47,No,No,No,0,No,0,19,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,19.9,367.55,0,976.12,Developing,0,0,0.0,1.029,19.9,No,No,No,No,No
 40,No,Yes,Yes,1,Yes,8,14,Offer D,No,No Internet,0,No,No,No,No,No,Two Year,Yes,Credit Card,19.7,263.65,0,478.27,Developing,0,0,0.0,1.046,19.7,No,No,No,No,No
 57,No,No,No,0,No,0,35,No Offer,Yes,DSL,20,Yes,Yes,Yes,No,Yes,Month-to-Month,No,Bank Withdrawal,60.55,1982.6,0,3550.95,Established,3,0,0.0,1.069,2.88,No,No,No,No,No
-64,No,Yes,No,0,Yes,1,37,No Offer,Yes,DSL,11,Yes,No,Yes,Yes,Yes,One Year,No,Credit Card,68.1,2479.25,0,3602.5699999999997,Established,3,0,0.0,1.016,5.68,No,No,No,No,No
+64,No,Yes,No,0,Yes,1,37,No Offer,Yes,DSL,11,Yes,No,Yes,Yes,Yes,One Year,No,Credit Card,68.1,2479.25,0,3602.57,Established,3,0,0.0,1.016,5.68,No,No,No,No,No
 24,No,No,No,0,No,0,10,Offer D,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,19.75,208.25,0,411.15,First-Year,0,0,0.0,0.948,19.75,No,No,No,No,No
 49,No,Yes,No,0,No,0,2,Offer E,Yes,Fiber Optic,23,Yes,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,80.15,194.55,0,247.71,Onboarding,2,0,0.0,0.824,3.34,Yes,Yes,No,Yes,Yes
 62,No,No,No,0,No,0,19,Offer D,No,No Internet,0,No,No,No,No,No,One Year,No,Credit Card,18.8,279.2,0,605.4300000000001,Developing,0,0,0.0,1.279,18.8,No,No,No,No,No
@@ -733,8 +733,8 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 71,Yes,No,No,0,No,0,1,Offer E,Yes,Cable,14,No,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,45.1,45.1,0,60.38,Onboarding,0,0,0.0,1.0,3.01,No,No,No,No,Yes
 63,No,Yes,No,0,Yes,4,72,Offer A,Yes,DSL,19,Yes,Yes,Yes,Yes,Yes,Two Year,Yes,Credit Card,88.7,6301.7,0,9733.22,Loyal,4,3,0.0,1.013,4.44,Yes,No,No,No,No
 64,No,No,Yes,2,No,0,33,No Offer,Yes,Cable,12,Yes,No,No,Yes,Yes,One Year,No,Credit Card,34.05,1113.95,0,1113.95,Established,2,0,0.0,1.009,2.62,No,No,No,No,No
-19,No,No,No,0,No,0,24,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,25.15,553.0,0,1192.3600000000001,Developing,0,0,0.0,1.092,25.15,No,No,No,No,No
-37,No,No,No,0,No,0,29,No Offer,Yes,Fiber Optic,7,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,78.9,2384.15,0,3669.7200000000003,Established,0,1,0.0,0.96,9.86,Yes,Yes,Yes,Yes,No
+19,No,No,No,0,No,0,24,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,25.15,553.0,0,1192.36,Developing,0,0,0.0,1.092,25.15,No,No,No,No,No
+37,No,No,No,0,No,0,29,No Offer,Yes,Fiber Optic,7,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,78.9,2384.15,0,3669.72,Established,0,1,0.0,0.96,9.86,Yes,Yes,Yes,Yes,No
 31,No,No,No,0,No,0,5,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,19.95,107.05,0,227.85,Onboarding,0,0,0.0,0.932,19.95,No,No,No,No,No
 45,No,Yes,No,0,Yes,1,59,No Offer,Yes,Fiber Optic,26,No,No,Yes,Yes,Yes,Month-to-Month,No,Bank Withdrawal,93.35,5386.5,0,6576.450000000001,Loyal,2,1,0.0,1.022,3.46,Yes,Yes,No,No,No
 48,No,Yes,No,0,Yes,3,14,No Offer,Yes,DSL,11,No,No,No,Yes,Yes,Month-to-Month,Yes,Credit Card,66.6,979.5,0,1289.46,Developing,1,1,0.0,0.952,5.55,No,No,No,No,No
@@ -751,7 +751,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 39,No,No,No,0,No,0,5,No Offer,Yes,DSL,22,No,No,Yes,No,No,One Year,Yes,Credit Card,70.0,347.4,10,583.65,Onboarding,1,3,0.0288,1.007,3.04,No,No,No,No,No
 25,No,Yes,Yes,3,Yes,1,72,No Offer,Yes,Fiber Optic,59,Yes,Yes,No,Yes,Yes,Two Year,Yes,Credit Card,97.75,6991.6,0,8488.48,Loyal,3,2,0.0,1.007,1.63,Yes,No,No,No,No
 45,No,No,No,0,No,0,1,No Offer,Yes,DSL,16,No,No,No,No,Yes,Month-to-Month,No,Credit Card,44.45,44.45,0,67.79,Onboarding,0,0,0.0,1.0,2.61,No,No,No,No,No
-52,No,No,Yes,3,No,0,19,Offer D,Yes,DSL,20,Yes,Yes,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,60.6,1297.8,0,1990.9199999999998,Developing,3,0,0.0,0.887,2.89,No,No,No,Yes,No
+52,No,No,Yes,3,No,0,19,Offer D,Yes,DSL,20,Yes,Yes,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,60.6,1297.8,0,1990.92,Developing,3,0,0.0,0.887,2.89,No,No,No,Yes,No
 39,No,Yes,Yes,1,Yes,2,12,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,19.2,239.0,0,497.5,First-Year,0,0,0.0,0.964,19.2,No,No,No,Yes,No
 44,No,No,No,0,No,0,71,Offer A,Yes,Fiber Optic,10,No,Yes,No,No,Yes,One Year,Yes,Credit Card,79.05,5552.5,0,8487.64,Loyal,1,0,0.0,1.011,7.19,Yes,No,No,No,No
 30,No,No,No,0,No,0,67,Offer A,Yes,Cable,85,Yes,No,Yes,Yes,Yes,One Year,Yes,Bank Withdrawal,49.35,3321.35,0,3321.35,Loyal,3,1,0.0,0.996,0.57,No,No,No,Yes,No
@@ -762,11 +762,11 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 42,No,No,No,0,No,0,40,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,Yes,Bank Withdrawal,20.6,827.3,0,1742.9,Established,0,0,0.0,0.996,20.6,No,No,No,Yes,No
 26,No,Yes,No,0,Yes,9,70,Offer A,Yes,Fiber Optic,59,Yes,Yes,Yes,Yes,Yes,Two Year,No,Credit Card,101.0,7085.5,0,9959.0,Loyal,4,2,0.0,0.998,1.68,Yes,No,No,No,No
 61,No,No,No,0,No,0,13,No Offer,Yes,Fiber Optic,3,No,Yes,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,79.8,973.45,0,1374.89,Developing,2,0,0.0,1.066,19.95,Yes,Yes,No,Yes,No
-48,No,Yes,No,0,Yes,3,71,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,25.6,1888.25,0,2682.0299999999997,Loyal,0,0,0.0,0.963,25.6,No,No,No,No,No
+48,No,Yes,No,0,Yes,3,71,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,25.6,1888.25,0,2682.03,Loyal,0,0,0.0,0.963,25.6,No,No,No,No,No
 49,No,Yes,Yes,2,Yes,10,69,Offer A,No,No Internet,0,No,No,No,No,No,Two Year,No,Bank Withdrawal,19.9,1356.7,0,3301.8100000000004,Loyal,0,0,0.0,1.012,19.9,No,No,No,No,No
-41,No,Yes,No,0,Yes,8,64,Offer B,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,19.45,1208.6,0,2487.3199999999997,Loyal,0,0,0.0,1.03,19.45,No,No,No,No,No
+41,No,Yes,No,0,Yes,8,64,Offer B,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,19.45,1208.6,0,2487.32,Loyal,0,0,0.0,1.03,19.45,No,No,No,No,No
 25,No,No,No,0,No,0,9,No Offer,Yes,Fiber Optic,59,No,No,No,Yes,Yes,Month-to-Month,No,Bank Withdrawal,86.25,770.5,0,1187.56,First-Year,1,1,0.0,1.007,1.44,Yes,Yes,No,No,No
-24,No,No,No,0,No,0,61,Offer B,Yes,Fiber Optic,48,Yes,No,Yes,No,Yes,One Year,No,Bank Withdrawal,104.0,6363.45,0,9150.539999999999,Loyal,2,3,0.0,0.997,2.12,Yes,No,No,No,No
+24,No,No,No,0,No,0,61,Offer B,Yes,Fiber Optic,48,Yes,No,Yes,No,Yes,One Year,No,Bank Withdrawal,104.0,6363.45,0,9150.54,Loyal,2,3,0.0,0.997,2.12,Yes,No,No,No,No
 59,No,Yes,Yes,3,No,0,66,Offer A,Yes,DSL,76,Yes,Yes,Yes,Yes,Yes,One Year,Yes,Bank Withdrawal,75.1,5013.0,0,6960.0,Loyal,4,1,0.0,0.989,0.98,Yes,No,No,Yes,No
 61,No,Yes,No,0,Yes,10,34,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,24.95,894.3,0,1751.44,Established,0,0,0.0,0.949,24.95,No,No,No,No,No
 20,No,Yes,No,0,Yes,10,56,No Offer,Yes,DSL,30,No,No,Yes,Yes,No,One Year,Yes,Bank Withdrawal,54.05,2959.8,40,2999.8,Loyal,2,3,0.0135,1.023,1.74,No,No,No,Yes,No
@@ -778,13 +778,13 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 21,No,Yes,No,0,Yes,4,59,Offer B,Yes,Fiber Optic,48,No,Yes,No,No,Yes,Month-to-Month,No,Bank Withdrawal,101.1,6039.9,0,6584.469999999999,Loyal,1,3,0.0,0.988,2.06,Yes,Yes,No,No,No
 62,No,Yes,Yes,3,Yes,2,45,No Offer,Yes,Fiber Optic,27,No,Yes,Yes,Yes,Yes,Two Year,Yes,Bank Withdrawal,109.75,4900.65,0,5237.25,Established,3,3,0.0,1.008,3.92,Yes,No,No,Yes,No
 49,No,Yes,No,0,Yes,1,47,No Offer,Yes,DSL,11,Yes,No,Yes,No,No,One Year,Yes,Credit Card,66.05,3021.45,40,3369.77,Established,2,1,0.0132,1.027,5.5,No,No,No,No,No
-44,No,No,Yes,2,No,0,62,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Bank Withdrawal,20.0,1250.1,0,2767.8599999999997,Loyal,0,0,0.0,0.992,20.0,No,No,No,No,No
+44,No,No,Yes,2,No,0,62,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Bank Withdrawal,20.0,1250.1,0,2767.86,Loyal,0,0,0.0,0.992,20.0,No,No,No,No,No
 57,No,No,No,0,No,0,15,No Offer,Yes,DSL,11,Yes,No,Yes,Yes,Yes,Month-to-Month,No,Bank Withdrawal,58.95,955.15,0,1413.25,Developing,3,0,0.0,0.926,4.91,No,No,No,No,No
 80,Yes,No,No,0,No,0,45,No Offer,Yes,Fiber Optic,20,Yes,Yes,No,Yes,No,Month-to-Month,Yes,Bank Withdrawal,85.7,3778.1,50,4014.4,Established,3,0,0.0132,1.021,4.08,Yes,Yes,No,Yes,No
 77,Yes,No,No,0,No,0,49,Offer B,Yes,Fiber Optic,21,Yes,Yes,Yes,Yes,Yes,One Year,No,Bank Withdrawal,103.0,5166.2,0,6953.23,Loyal,4,2,0.0,0.977,4.68,Yes,No,No,No,No
 34,No,No,No,0,No,0,4,Offer E,Yes,Fiber Optic,18,No,No,Yes,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,98.1,396.3,0,418.82,Onboarding,2,3,0.0,0.99,5.16,Yes,Yes,No,Yes,Yes
-30,No,Yes,No,0,Yes,10,52,Offer B,No,No Internet,0,No,No,No,No,No,Two Year,Yes,Bank Withdrawal,25.05,1270.25,0,1546.8899999999999,Loyal,0,0,0.0,1.025,25.05,No,No,No,Yes,No
-28,No,No,No,0,No,0,3,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,20.5,76.95,0,187.98000000000002,Onboarding,0,0,0.0,0.799,20.5,No,No,No,Yes,No
+30,No,Yes,No,0,Yes,10,52,Offer B,No,No Internet,0,No,No,No,No,No,Two Year,Yes,Bank Withdrawal,25.05,1270.25,0,1546.89,Loyal,0,0,0.0,1.025,25.05,No,No,No,Yes,No
+28,No,No,No,0,No,0,3,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,20.5,76.95,0,187.98,Onboarding,0,0,0.0,0.799,20.5,No,No,No,Yes,No
 52,No,No,No,0,No,0,13,No Offer,No,No Internet,0,No,No,No,No,No,One Year,No,Mailed Check,20.2,273.25,0,618.6600000000001,Developing,0,0,0.0,0.961,20.2,No,No,No,No,No
 28,No,No,No,0,No,0,37,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,19.85,784.25,0,1764.38,Established,0,0,0.0,0.936,19.85,No,No,No,No,No
 62,No,Yes,No,0,Yes,1,11,Offer D,Yes,DSL,12,No,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,66.35,740.8,0,913.39,First-Year,1,2,0.0,0.985,5.1,No,No,No,Yes,No
@@ -800,7 +800,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 61,No,Yes,Yes,1,Yes,3,52,Offer B,Yes,Fiber Optic,24,No,Yes,Yes,Yes,Yes,Month-to-Month,No,Bank Withdrawal,85.8,4433.3,0,5310.54,Loyal,3,0,0.0,1.006,3.43,Yes,Yes,No,No,No
 56,No,No,No,0,No,0,2,Offer E,Yes,Fiber Optic,27,No,No,No,No,Yes,Month-to-Month,Yes,Credit Card,69.8,134.7,0,210.14,Onboarding,0,0,0.0,1.036,2.49,No,Yes,Yes,No,Yes
 28,No,No,No,0,No,0,18,Offer D,No,No Internet,0,No,No,No,No,No,One Year,No,Credit Card,20.1,401.85,0,1098.99,Developing,0,0,0.0,0.9,20.1,No,No,No,No,No
-23,No,Yes,No,0,Yes,8,37,Offer C,Yes,Fiber Optic,58,No,No,Yes,Yes,Yes,Two Year,No,Credit Card,94.3,3460.95,0,3946.7599999999998,Established,2,1,0.0,1.008,1.6,Yes,No,No,No,No
+23,No,Yes,No,0,Yes,8,37,Offer C,Yes,Fiber Optic,58,No,No,Yes,Yes,Yes,Two Year,No,Credit Card,94.3,3460.95,0,3946.76,Established,2,1,0.0,1.008,1.6,Yes,No,No,No,No
 48,No,Yes,No,0,Yes,8,61,Offer B,Yes,Fiber Optic,7,No,Yes,Yes,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,114.1,7132.15,0,7883.67,Loyal,3,3,0.0,0.976,14.26,Yes,Yes,No,Yes,No
 55,No,No,No,0,No,0,54,No Offer,Yes,Fiber Optic,24,Yes,No,Yes,No,Yes,Month-to-Month,No,Credit Card,89.8,4667.0,0,6134.18,Loyal,2,1,0.0,1.039,3.59,Yes,Yes,No,No,No
 61,No,Yes,No,0,Yes,1,2,Offer E,Yes,Cable,23,No,No,Yes,No,Yes,Month-to-Month,No,Credit Card,69.0,147.8,0,202.62,Onboarding,1,3,0.0,0.934,2.88,No,No,No,No,Yes
@@ -814,12 +814,12 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 46,No,Yes,No,0,Yes,11,72,Offer A,Yes,DSL,17,Yes,Yes,Yes,Yes,Yes,Two Year,No,Credit Card,45.25,3139.8,0,3139.8,Loyal,4,0,0.0,1.038,2.51,No,No,No,No,No
 51,No,Yes,No,0,Yes,1,8,No Offer,Yes,Fiber Optic,23,Yes,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,74.5,609.9,0,993.18,First-Year,1,0,0.0,0.977,3.1,No,Yes,No,Yes,No
 40,No,Yes,Yes,2,Yes,7,66,No Offer,Yes,Fiber Optic,19,Yes,Yes,Yes,No,Yes,One Year,Yes,Bank Withdrawal,103.15,7031.3,0,9635.0,Loyal,3,3,0.0,0.968,5.16,Yes,No,No,Yes,No
-35,No,Yes,Yes,2,Yes,3,57,Offer B,Yes,Fiber Optic,22,No,Yes,No,No,Yes,One Year,Yes,Bank Withdrawal,95.0,5535.8,0,7940.0599999999995,Loyal,1,3,0.0,0.978,4.13,Yes,No,No,Yes,No
-37,No,No,No,0,No,0,13,No Offer,Yes,Fiber Optic,4,No,Yes,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,81.15,952.3,0,1002.2199999999999,Developing,2,0,0.0,1.108,16.23,Yes,Yes,No,Yes,No
+35,No,Yes,Yes,2,Yes,3,57,Offer B,Yes,Fiber Optic,22,No,Yes,No,No,Yes,One Year,Yes,Bank Withdrawal,95.0,5535.8,0,7940.059999999999,Loyal,1,3,0.0,0.978,4.13,Yes,No,No,Yes,No
+37,No,No,No,0,No,0,13,No Offer,Yes,Fiber Optic,4,No,Yes,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,81.15,952.3,0,1002.22,Developing,2,0,0.0,1.108,16.23,Yes,Yes,No,Yes,No
 21,No,Yes,No,0,Yes,3,15,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,20.45,330.8,0,516.95,Developing,0,0,0.0,0.927,20.45,No,No,No,No,No
 77,Yes,Yes,No,0,Yes,1,1,Offer E,Yes,DSL,12,No,Yes,No,No,Yes,Month-to-Month,No,Bank Withdrawal,40.2,40.2,0,40.2,Onboarding,1,1,0.0,1.0,3.09,No,No,No,No,Yes
 43,No,No,No,0,No,0,25,Offer C,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Mailed Check,20.15,536.35,0,977.35,Established,0,0,0.0,0.939,20.15,No,No,No,No,No
-65,Yes,No,No,0,No,0,46,No Offer,Yes,DSL,26,No,No,Yes,Yes,Yes,One Year,Yes,Credit Card,69.1,3255.35,0,3993.1899999999996,Established,2,2,0.0,0.976,2.56,No,No,No,No,No
+65,Yes,No,No,0,No,0,46,No Offer,Yes,DSL,26,No,No,Yes,Yes,Yes,One Year,Yes,Credit Card,69.1,3255.35,0,3993.19,Established,2,2,0.0,0.976,2.56,No,No,No,No,No
 46,No,No,No,0,No,0,17,No Offer,No,No Internet,0,No,No,No,No,No,One Year,Yes,Credit Card,20.1,279.5,0,816.7,Developing,0,0,0.0,1.223,20.1,No,No,No,No,No
 56,No,No,No,0,No,0,68,No Offer,Yes,Fiber Optic,7,Yes,Yes,Yes,No,Yes,One Year,No,Bank Withdrawal,101.35,7110.75,0,7873.71,Loyal,3,1,0.0,0.969,12.67,Yes,No,No,No,No
 33,No,No,Yes,2,No,0,65,No Offer,Yes,DSL,25,No,Yes,No,Yes,Yes,Two Year,No,Credit Card,45.25,2933.95,0,2933.95,Loyal,2,1,0.0,1.002,1.74,No,No,No,No,No
@@ -829,7 +829,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 36,No,No,No,0,No,0,63,No Offer,Yes,Fiber Optic,17,Yes,Yes,Yes,Yes,Yes,Two Year,No,Credit Card,109.2,7049.75,0,7877.57,Loyal,4,3,0.0,0.976,6.07,Yes,No,No,No,No
 47,No,Yes,No,0,Yes,1,57,No Offer,Yes,Fiber Optic,25,No,Yes,Yes,No,Yes,Month-to-Month,Yes,Credit Card,104.5,5921.35,0,8208.76,Loyal,2,3,0.0,1.006,4.02,Yes,Yes,No,No,No
 52,No,Yes,No,0,Yes,1,1,No Offer,Yes,Fiber Optic,9,Yes,No,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,102.45,102.45,0,128.33,Onboarding,2,3,0.0,1.0,10.24,Yes,Yes,No,Yes,No
-55,No,Yes,No,0,Yes,1,5,Offer E,Yes,Fiber Optic,10,No,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,69.95,330.15,0,415.54999999999995,Onboarding,0,0,0.0,1.059,6.36,No,Yes,Yes,No,Yes
+55,No,Yes,No,0,Yes,1,5,Offer E,Yes,Fiber Optic,10,No,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,69.95,330.15,0,415.55,Onboarding,0,0,0.0,1.059,6.36,No,Yes,Yes,No,Yes
 56,No,Yes,Yes,2,Yes,6,28,Offer C,Yes,Fiber Optic,24,No,No,No,No,Yes,One Year,Yes,Bank Withdrawal,70.4,1992.2,0,2354.52,Established,0,0,0.0,0.989,2.82,No,No,Yes,Yes,No
 39,No,Yes,Yes,3,Yes,4,56,Offer B,Yes,Fiber Optic,53,No,Yes,No,Yes,Yes,Month-to-Month,Yes,Credit Card,96.95,5432.2,0,6749.32,Loyal,2,1,0.0,0.999,1.8,Yes,Yes,No,No,No
 44,No,No,No,0,No,0,5,Offer E,Yes,Fiber Optic,19,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,94.85,462.8,0,663.55,Onboarding,0,3,0.0,1.025,4.74,Yes,Yes,Yes,Yes,Yes
@@ -846,7 +846,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 55,No,No,No,0,No,0,9,Offer E,Yes,Fiber Optic,12,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,74.75,706.6,0,854.9200000000001,First-Year,0,0,0.0,0.952,5.75,No,Yes,Yes,Yes,Yes
 46,No,Yes,No,0,Yes,7,71,No Offer,Yes,DSL,30,Yes,Yes,Yes,Yes,Yes,Two Year,No,Bank Withdrawal,87.95,6365.35,0,7008.610000000001,Loyal,4,3,0.0,0.981,2.84,Yes,No,No,No,No
 28,No,No,Yes,1,No,0,60,Offer B,Yes,DSL,85,Yes,No,Yes,Yes,Yes,Two Year,Yes,Bank Withdrawal,84.95,4984.85,0,7982.450000000001,Loyal,3,3,0.0,1.022,0.99,Yes,No,No,Yes,No
-49,No,Yes,No,0,Yes,4,2,No Offer,Yes,Fiber Optic,19,No,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,94.2,167.5,0,205.07999999999998,Onboarding,1,3,0.0,1.125,4.71,Yes,Yes,No,Yes,No
+49,No,Yes,No,0,Yes,4,2,No Offer,Yes,Fiber Optic,19,No,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,94.2,167.5,0,205.08,Onboarding,1,3,0.0,1.125,4.71,Yes,Yes,No,Yes,No
 50,No,Yes,No,0,Yes,4,70,Offer A,Yes,DSL,25,No,Yes,Yes,Yes,No,Two Year,No,Bank Withdrawal,72.95,5265.55,60,8026.15,Loyal,3,1,0.0114,0.97,2.81,No,No,No,No,No
 31,No,No,No,0,No,0,1,No Offer,Yes,Fiber Optic,12,No,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,84.5,84.5,0,91.39,Onboarding,0,1,0.0,1.0,6.5,Yes,Yes,Yes,No,No
 51,No,Yes,Yes,2,Yes,4,40,No Offer,Yes,Fiber Optic,23,No,Yes,Yes,No,Yes,Month-to-Month,Yes,Credit Card,96.35,3915.4,0,5092.200000000001,Established,2,1,0.0,0.984,4.01,Yes,Yes,No,No,No
@@ -869,9 +869,9 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 37,No,Yes,Yes,1,Yes,6,63,Offer B,Yes,DSL,11,Yes,No,No,No,Yes,Two Year,Yes,Bank Withdrawal,50.65,3221.25,0,4779.37,Loyal,1,0,0.0,0.991,4.22,No,No,No,Yes,No
 52,No,Yes,No,0,Yes,9,42,No Offer,Yes,Fiber Optic,11,Yes,No,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,94.4,4014.6,0,5743.32,Established,2,2,0.0,0.988,7.87,Yes,Yes,No,Yes,No
 29,No,No,No,0,No,0,19,No Offer,Yes,Fiber Optic,41,Yes,No,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,84.75,1651.95,0,1819.55,Developing,2,0,0.0,0.975,2.02,Yes,Yes,No,Yes,No
-19,No,Yes,Yes,2,Yes,7,11,No Offer,Yes,DSL,59,Yes,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,65.15,723.35,0,907.1600000000001,First-Year,1,1,0.0,0.991,1.09,No,No,No,Yes,No
-43,No,No,No,0,No,0,39,Offer C,Yes,Fiber Optic,24,No,No,No,No,Yes,Month-to-Month,Yes,Credit Card,73.15,2730.85,0,3069.7599999999998,Established,0,0,0.0,1.045,2.93,No,Yes,Yes,No,No
-76,Yes,No,No,0,No,0,3,No Offer,Yes,DSL,6,No,No,No,No,No,Month-to-Month,No,Bank Withdrawal,45.0,127.1,10,227.51999999999998,Onboarding,0,0,0.0787,1.062,6.43,No,No,No,No,No
+19,No,Yes,Yes,2,Yes,7,11,No Offer,Yes,DSL,59,Yes,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,65.15,723.35,0,907.16,First-Year,1,1,0.0,0.991,1.09,No,No,No,Yes,No
+43,No,No,No,0,No,0,39,Offer C,Yes,Fiber Optic,24,No,No,No,No,Yes,Month-to-Month,Yes,Credit Card,73.15,2730.85,0,3069.76,Established,0,0,0.0,1.045,2.93,No,Yes,Yes,No,No
+76,Yes,No,No,0,No,0,3,No Offer,Yes,DSL,6,No,No,No,No,No,Month-to-Month,No,Bank Withdrawal,45.0,127.1,10,227.52,Onboarding,0,0,0.0787,1.062,6.43,No,No,No,No,No
 62,No,No,No,0,No,0,30,No Offer,No,No Internet,0,No,No,No,No,No,One Year,No,Mailed Check,19.7,625.05,0,1362.15,Established,0,0,0.0,0.946,19.7,No,No,No,No,No
 42,No,No,No,0,No,0,36,No Offer,Yes,Fiber Optic,24,No,No,Yes,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,87.55,3078.1,0,4076.02,Established,2,2,0.0,1.024,3.5,Yes,Yes,No,Yes,No
 42,No,No,No,0,No,0,1,No Offer,Yes,Fiber Optic,8,No,No,No,No,No,Month-to-Month,Yes,Credit Card,70.45,70.45,10,123.32,Onboarding,0,0,0.1419,1.0,7.83,No,Yes,Yes,No,No
@@ -895,7 +895,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 40,No,No,No,0,No,0,35,No Offer,No,No Internet,0,No,No,No,No,No,One Year,No,Bank Withdrawal,26.2,954.9,0,2674.4500000000003,Established,0,0,0.0,0.96,26.2,No,No,No,No,No
 48,No,No,No,0,No,0,23,No Offer,Yes,Cable,13,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,74.95,1710.45,0,2372.85,Developing,0,0,0.0,1.008,5.35,No,No,No,Yes,No
 61,No,Yes,No,0,Yes,1,64,No Offer,Yes,Fiber Optic,8,Yes,Yes,No,Yes,Yes,Two Year,Yes,Credit Card,104.05,6605.55,0,6910.1900000000005,Loyal,3,3,0.0,1.008,11.56,Yes,No,No,No,No
-34,No,No,No,0,No,0,10,No Offer,Yes,DSL,17,No,No,No,No,Yes,Month-to-Month,Yes,Credit Card,44.85,435.4,0,931.1999999999999,First-Year,0,0,0.0,1.03,2.49,No,No,No,No,No
+34,No,No,No,0,No,0,10,No Offer,Yes,DSL,17,No,No,No,No,Yes,Month-to-Month,Yes,Credit Card,44.85,435.4,0,931.2,First-Year,0,0,0.0,1.03,2.49,No,No,No,No,No
 79,Yes,Yes,No,0,Yes,1,72,No Offer,Yes,DSL,23,Yes,Yes,Yes,No,Yes,Two Year,Yes,Credit Card,84.1,5981.65,0,7227.25,Loyal,3,2,0.0,1.012,3.5,Yes,No,No,No,No
 29,No,Yes,No,0,Yes,5,64,No Offer,Yes,Fiber Optic,30,No,Yes,No,Yes,Yes,Two Year,Yes,Bank Withdrawal,105.25,6823.4,0,9371.25,Loyal,2,3,0.0,0.987,3.4,Yes,No,No,Yes,No
 42,No,No,No,0,No,0,18,Offer D,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Bank Withdrawal,19.0,348.8,0,945.6799999999998,Developing,0,0,0.0,0.981,19.0,No,No,No,No,No
@@ -903,12 +903,12 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 64,No,Yes,No,0,Yes,1,7,No Offer,No,No Internet,0,No,No,No,No,No,One Year,No,Mailed Check,20.65,150.0,0,297.63,First-Year,0,0,0.0,0.964,20.65,No,No,No,No,No
 35,No,No,No,0,No,0,22,Offer D,Yes,Fiber Optic,16,No,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,83.05,1799.3,0,2051.42,Developing,0,2,0.0,1.015,4.89,Yes,Yes,Yes,No,No
 43,No,Yes,Yes,1,Yes,3,12,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Credit Card,20.1,232.4,0,528.1999999999999,First-Year,0,0,0.0,1.038,20.1,No,No,No,No,No
-19,No,No,Yes,2,No,0,2,No Offer,Yes,Fiber Optic,51,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,70.7,151.65,0,169.89000000000001,Onboarding,0,0,0.0,0.932,1.36,No,Yes,Yes,Yes,No
+19,No,No,Yes,2,No,0,2,No Offer,Yes,Fiber Optic,51,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,70.7,151.65,0,169.89,Onboarding,0,0,0.0,0.932,1.36,No,Yes,Yes,Yes,No
 41,No,Yes,No,0,Yes,7,48,Offer B,Yes,Cable,8,No,Yes,Yes,No,Yes,One Year,Yes,Credit Card,70.55,3420.5,0,5283.860000000001,Established,2,2,0.0,0.99,7.84,No,No,No,No,No
 26,No,Yes,No,0,Yes,2,31,No Offer,Yes,DSL,41,Yes,No,Yes,Yes,Yes,One Year,Yes,Mailed Check,81.15,2545.75,0,3765.29,Established,3,3,0.0,0.988,1.93,Yes,No,No,No,No
 44,No,Yes,No,0,Yes,1,51,No Offer,Yes,Fiber Optic,9,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,94.65,4812.75,0,5887.83,Loyal,0,3,0.0,1.003,9.46,Yes,Yes,Yes,Yes,No
 56,No,No,No,0,No,0,7,No Offer,Yes,Cable,22,Yes,No,No,No,Yes,Month-to-Month,Yes,Mailed Check,51.0,354.05,0,595.48,First-Year,1,0,0.0,1.008,2.22,No,No,No,No,No
-56,No,Yes,No,0,Yes,2,63,Offer B,No,No Internet,0,No,No,No,No,No,Two Year,Yes,Bank Withdrawal,19.95,1234.8,0,3651.4799999999996,Loyal,0,0,0.0,1.018,19.95,No,No,No,Yes,No
+56,No,Yes,No,0,Yes,2,63,Offer B,No,No Internet,0,No,No,No,No,No,Two Year,Yes,Bank Withdrawal,19.95,1234.8,0,3651.48,Loyal,0,0,0.0,1.018,19.95,No,No,No,Yes,No
 56,No,No,No,0,No,0,28,Offer C,Yes,Fiber Optic,30,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,89.95,2625.55,0,3473.3900000000003,Established,1,2,0.0,0.959,2.9,Yes,Yes,No,Yes,No
 54,No,No,No,0,No,0,5,Offer E,Yes,Cable,2,No,No,No,No,No,Month-to-Month,Yes,Mailed Check,50.6,249.95,20,455.45,Onboarding,0,0,0.08,1.012,16.87,No,No,No,No,Yes
 40,No,Yes,Yes,2,Yes,5,72,Offer A,Yes,Cable,15,Yes,Yes,Yes,Yes,No,Two Year,No,Bank Withdrawal,80.85,5824.75,10,6534.59,Loyal,4,2,0.0017,0.999,5.05,Yes,No,No,No,No
@@ -930,8 +930,8 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 60,No,No,No,0,No,0,57,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Bank Withdrawal,20.65,1125.6,0,1221.9299999999998,Loyal,0,0,0.0,1.046,20.65,No,No,No,No,No
 61,No,Yes,Yes,1,Yes,1,56,No Offer,Yes,DSL,28,No,Yes,Yes,No,No,One Year,Yes,Credit Card,36.1,1971.5,60,2031.5,Loyal,2,0,0.0304,1.025,1.24,No,No,No,No,No
 19,No,No,No,0,No,0,19,No Offer,Yes,Cable,69,No,Yes,No,No,Yes,One Year,No,Bank Withdrawal,58.2,1045.25,0,1507.9,Developing,1,1,0.0,1.058,0.83,No,No,No,No,No
-39,No,No,No,0,No,0,64,No Offer,Yes,Fiber Optic,18,No,No,Yes,No,Yes,One Year,Yes,Credit Card,100.05,6254.2,0,8054.5199999999995,Loyal,1,3,0.0,1.024,5.27,Yes,No,No,No,No
-61,No,No,Yes,1,No,0,8,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,20.35,178.7,0,293.65999999999997,First-Year,0,0,0.0,0.911,20.35,No,No,No,No,No
+39,No,No,No,0,No,0,64,No Offer,Yes,Fiber Optic,18,No,No,Yes,No,Yes,One Year,Yes,Credit Card,100.05,6254.2,0,8054.519999999999,Loyal,1,3,0.0,1.024,5.27,Yes,No,No,No,No
+61,No,No,Yes,1,No,0,8,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,20.35,178.7,0,293.66,First-Year,0,0,0.0,0.911,20.35,No,No,No,No,No
 25,No,Yes,No,0,Yes,1,65,No Offer,Yes,Fiber Optic,52,No,Yes,Yes,Yes,Yes,Two Year,Yes,Bank Withdrawal,107.65,7082.85,0,8882.7,Loyal,3,3,0.0,0.988,2.03,Yes,No,No,Yes,No
 19,No,Yes,Yes,3,Yes,10,52,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,19.2,1054.75,0,3174.27,Loyal,0,0,0.0,0.947,19.2,No,No,No,No,No
 79,Yes,No,No,0,No,0,70,Offer A,Yes,Cable,3,No,Yes,Yes,Yes,Yes,Two Year,Yes,Bank Withdrawal,75.5,5212.65,0,8521.55,Loyal,3,1,0.0,1.014,18.88,Yes,No,No,Yes,No
@@ -941,12 +941,12 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 40,No,No,No,0,No,0,23,No Offer,Yes,Cable,11,Yes,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,54.4,1249.25,0,2367.74,Developing,1,0,0.0,1.002,4.53,No,No,No,No,No
 61,No,No,No,0,No,0,6,Offer E,Yes,Fiber Optic,12,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,84.85,523.5,0,759.4200000000001,Onboarding,1,1,0.0,0.972,6.53,Yes,Yes,No,Yes,Yes
 47,No,Yes,No,0,Yes,8,72,Offer A,Yes,Fiber Optic,19,Yes,Yes,No,Yes,Yes,Two Year,No,Bank Withdrawal,105.5,7611.55,0,9573.55,Loyal,3,3,0.0,0.998,5.28,Yes,No,No,No,No
-61,No,No,No,0,No,0,72,No Offer,Yes,DSL,27,Yes,Yes,Yes,Yes,Yes,Two Year,No,Credit Card,88.55,6362.35,0,9681.550000000001,Loyal,4,3,0.0,1.002,3.16,Yes,No,No,No,No
+61,No,No,No,0,No,0,72,No Offer,Yes,DSL,27,Yes,Yes,Yes,Yes,Yes,Two Year,No,Credit Card,88.55,6362.35,0,9681.55,Loyal,4,3,0.0,1.002,3.16,Yes,No,No,No,No
 44,No,Yes,Yes,3,Yes,10,15,Offer D,No,No Internet,0,No,No,No,No,No,One Year,No,Credit Card,20.35,335.95,0,1035.55,Developing,0,0,0.0,0.909,20.35,No,No,No,No,No
 31,No,No,No,0,No,0,26,Offer C,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,20.9,518.3,0,1343.28,Established,0,0,0.0,1.048,20.9,No,No,No,No,No
 61,No,Yes,No,0,Yes,10,24,Offer C,Yes,Cable,30,Yes,No,No,Yes,Yes,One Year,No,Bank Withdrawal,74.4,1712.9,0,2501.54,Developing,2,3,0.0,1.042,2.4,No,No,No,No,No
 47,No,No,No,0,No,0,7,No Offer,Yes,DSL,14,Yes,No,Yes,No,Yes,One Year,No,Credit Card,35.3,264.8,0,264.8,First-Year,2,0,0.0,0.933,2.35,No,No,No,No,No
-56,No,No,No,0,No,0,2,No Offer,No,No Internet,0,No,No,No,No,No,One Year,No,Credit Card,19.3,28.3,0,59.879999999999995,Onboarding,0,0,0.0,1.364,19.3,No,No,No,No,No
+56,No,No,No,0,No,0,2,No Offer,No,No Internet,0,No,No,No,No,No,One Year,No,Credit Card,19.3,28.3,0,59.88,Onboarding,0,0,0.0,1.364,19.3,No,No,No,No,No
 63,No,No,No,0,No,0,1,Offer E,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Credit Card,20.1,20.1,0,60.93,Onboarding,0,0,0.0,1.0,20.1,No,No,No,No,Yes
 44,No,No,No,0,No,0,6,Offer E,Yes,DSL,22,Yes,Yes,No,No,Yes,Month-to-Month,No,Bank Withdrawal,56.25,389.1,0,492.18,Onboarding,2,0,0.0,0.867,2.45,No,No,No,No,Yes
 27,No,No,No,0,No,0,2,No Offer,Yes,Cable,52,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,49.4,106.55,0,156.20999999999998,Onboarding,0,1,0.0,0.927,0.93,No,No,No,Yes,No
@@ -957,20 +957,20 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 46,No,Yes,No,0,Yes,10,17,Offer D,Yes,Fiber Optic,13,No,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,92.6,1579.7,0,1736.44,Developing,0,3,0.0,0.997,6.61,Yes,Yes,Yes,No,No
 57,No,Yes,Yes,3,No,0,71,Offer A,Yes,DSL,53,Yes,No,Yes,Yes,Yes,One Year,No,Bank Withdrawal,85.45,6300.85,0,7962.96,Loyal,3,3,0.0,0.963,1.58,Yes,No,No,No,No
 71,Yes,Yes,No,0,Yes,8,7,No Offer,Yes,Fiber Optic,11,No,No,No,No,Yes,Two Year,Yes,Bank Withdrawal,89.0,605.45,0,899.24,First-Year,0,3,0.0,1.029,7.42,Yes,No,Yes,Yes,No
-19,No,No,No,0,No,0,1,No Offer,Yes,DSL,58,Yes,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,54.9,54.9,0,99.25999999999999,Onboarding,2,1,0.0,1.0,0.93,No,No,No,Yes,No
+19,No,No,No,0,No,0,1,No Offer,Yes,DSL,58,Yes,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,54.9,54.9,0,99.26,Onboarding,2,1,0.0,1.0,0.93,No,No,No,Yes,No
 60,No,No,No,0,No,0,35,Offer C,Yes,Fiber Optic,26,Yes,No,No,Yes,Yes,One Year,Yes,Bank Withdrawal,89.2,3251.3,0,4987.65,Established,2,2,0.0,0.96,3.3,Yes,No,No,Yes,No
 79,Yes,No,No,0,No,0,6,No Offer,Yes,Fiber Optic,29,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,98.25,560.6,0,844.7,Onboarding,1,3,0.0,1.052,3.28,Yes,Yes,No,Yes,No
 39,No,Yes,No,0,Yes,9,59,No Offer,Yes,Cable,24,No,No,Yes,Yes,Yes,Two Year,Yes,Bank Withdrawal,72.1,4194.85,0,5658.64,Loyal,2,1,0.0,1.014,2.88,No,No,No,Yes,No
 71,Yes,Yes,Yes,1,Yes,3,1,No Offer,Yes,DSL,19,No,No,No,Yes,Yes,Month-to-Month,Yes,Credit Card,49.25,49.25,0,57.63,Onboarding,1,0,0.0,1.0,2.46,No,No,No,No,No
 29,No,No,No,0,No,0,11,Offer D,Yes,Cable,59,No,Yes,No,No,Yes,One Year,Yes,Bank Withdrawal,61.25,729.95,0,1036.19,First-Year,1,1,0.0,0.923,1.02,No,No,No,Yes,No
-34,No,Yes,No,0,Yes,9,43,Offer B,Yes,Cable,21,Yes,No,No,Yes,Yes,Month-to-Month,No,Bank Withdrawal,34.0,1505.35,0,1456.1299999999999,Established,2,0,0.0,0.971,1.55,No,No,No,No,No
+34,No,Yes,No,0,Yes,9,43,Offer B,Yes,Cable,21,Yes,No,No,Yes,Yes,Month-to-Month,No,Bank Withdrawal,34.0,1505.35,0,1456.13,Established,2,0,0.0,0.971,1.55,No,No,No,No,No
 45,No,No,No,0,No,0,19,No Offer,No,No Internet,0,No,No,No,No,No,One Year,No,Credit Card,20.25,383.65,0,736.48,Developing,0,0,0.0,1.003,20.25,No,No,No,No,No
 62,No,Yes,Yes,3,Yes,1,2,No Offer,Yes,DSL,53,Yes,No,No,No,Yes,Month-to-Month,No,Credit Card,56.7,113.55,0,124.89,Onboarding,1,0,0.0,0.999,1.05,No,No,No,No,No
 21,No,Yes,Yes,3,Yes,8,64,No Offer,Yes,Fiber Optic,69,No,Yes,Yes,No,Yes,One Year,Yes,Bank Withdrawal,92.85,5980.75,0,8378.83,Loyal,2,2,0.0,0.994,1.33,Yes,No,No,Yes,No
-52,No,Yes,Yes,2,Yes,1,70,Offer A,Yes,Cable,19,No,Yes,Yes,Yes,Yes,One Year,Yes,Bank Withdrawal,58.4,4113.15,0,4080.6199999999994,Loyal,3,3,0.0,0.994,2.92,No,No,No,Yes,No
+52,No,Yes,Yes,2,Yes,1,70,Offer A,Yes,Cable,19,No,Yes,Yes,Yes,Yes,One Year,Yes,Bank Withdrawal,58.4,4113.15,0,4080.62,Loyal,3,3,0.0,0.994,2.92,No,No,No,Yes,No
 72,Yes,Yes,No,0,Yes,7,56,Offer B,Yes,Fiber Optic,29,No,No,No,Yes,No,Month-to-Month,Yes,Bank Withdrawal,76.85,4275.75,120,5939.11,Loyal,1,0,0.0281,1.007,2.56,Yes,Yes,No,Yes,No
 52,No,No,No,0,No,0,68,No Offer,Yes,DSL,13,No,Yes,Yes,No,No,Two Year,Yes,Bank Withdrawal,80.65,5330.2,90,6800.6,Loyal,2,3,0.0169,1.029,5.76,Yes,No,No,Yes,No
-43,No,Yes,Yes,1,Yes,3,19,No Offer,Yes,DSL,17,No,No,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,49.6,962.9,0,1103.8799999999999,Developing,1,0,0.0,0.979,2.76,No,No,No,Yes,No
+43,No,Yes,Yes,1,Yes,3,19,No Offer,Yes,DSL,17,No,No,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,49.6,962.9,0,1103.88,Developing,1,0,0.0,0.979,2.76,No,No,No,Yes,No
 39,No,No,Yes,1,No,0,5,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,20.35,122.0,0,162.05,Onboarding,0,0,0.0,0.834,20.35,No,No,No,No,No
 27,No,No,No,0,No,0,46,Offer B,Yes,Fiber Optic,59,Yes,Yes,Yes,No,Yes,One Year,Yes,Credit Card,95.65,4664.2,0,6071.8,Established,3,1,0.0,0.943,1.59,Yes,No,No,No,No
 36,No,Yes,Yes,3,Yes,6,51,No Offer,Yes,Fiber Optic,51,No,Yes,No,Yes,Yes,One Year,No,Bank Withdrawal,84.2,4299.75,0,4744.57,Loyal,2,0,0.0,0.999,1.62,Yes,No,No,No,No
@@ -987,7 +987,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 50,No,Yes,Yes,2,Yes,8,12,Offer D,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,21.15,306.05,0,712.8499999999999,First-Year,0,0,0.0,0.829,21.15,No,No,No,Yes,No
 27,No,No,No,0,No,0,13,Offer D,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Credit Card,20.3,275.4,0,561.53,Developing,0,0,0.0,0.958,20.3,No,No,No,No,No
 33,No,No,Yes,1,No,0,12,No Offer,Yes,DSL,16,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,44.55,480.6,0,524.3100000000001,First-Year,0,0,0.0,1.112,2.62,No,No,No,Yes,No
-36,No,Yes,No,0,Yes,5,71,Offer A,Yes,DSL,20,Yes,Yes,Yes,Yes,Yes,Two Year,Yes,Credit Card,80.1,5585.4,0,6364.2699999999995,Loyal,4,2,0.0,1.018,3.81,Yes,No,No,No,No
+36,No,Yes,No,0,Yes,5,71,Offer A,Yes,DSL,20,Yes,Yes,Yes,Yes,Yes,Two Year,Yes,Credit Card,80.1,5585.4,0,6364.27,Loyal,4,2,0.0,1.018,3.81,Yes,No,No,No,No
 19,No,No,Yes,1,No,0,5,Offer E,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,20.45,106.9,0,252.65,Onboarding,0,0,0.0,0.957,20.45,No,No,No,No,Yes
 50,No,No,No,0,No,0,53,No Offer,Yes,Fiber Optic,19,Yes,Yes,Yes,No,No,Month-to-Month,No,Bank Withdrawal,90.8,4921.2,60,5114.23,Loyal,3,0,0.0122,0.978,4.54,Yes,Yes,No,No,No
 64,No,Yes,Yes,1,Yes,1,53,Offer B,Yes,Fiber Optic,17,Yes,Yes,Yes,Yes,Yes,Two Year,Yes,Bank Withdrawal,104.05,5566.4,0,7069.48,Loyal,4,2,0.0,0.991,5.78,Yes,No,No,Yes,No
@@ -1001,11 +1001,11 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 26,No,Yes,Yes,2,Yes,6,38,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,20.45,781.25,0,889.93,Established,0,0,0.0,0.995,20.45,No,No,No,No,No
 60,No,No,No,0,No,0,6,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Mailed Check,20.0,109.2,0,393.96,Onboarding,0,0,0.0,1.099,20.0,No,No,No,No,No
 63,No,No,No,0,No,0,4,No Offer,Yes,Fiber Optic,20,No,No,Yes,No,Yes,Month-to-Month,No,Bank Withdrawal,86.05,308.1,0,485.54,Onboarding,1,2,0.0,1.117,4.1,Yes,Yes,No,No,No
-19,No,No,No,0,No,0,49,Offer B,No,No Internet,0,No,No,No,No,No,Two Year,Yes,Credit Card,19.9,1022.6,0,1329.3400000000001,Loyal,0,0,0.0,0.954,19.9,No,No,No,No,No
+19,No,No,No,0,No,0,49,Offer B,No,No Internet,0,No,No,No,No,No,Two Year,Yes,Credit Card,19.9,1022.6,0,1329.34,Loyal,0,0,0.0,0.954,19.9,No,No,No,No,No
 22,No,No,No,0,No,0,53,Offer B,Yes,Fiber Optic,73,No,Yes,Yes,No,Yes,One Year,Yes,Mailed Check,100.3,5200.8,0,5642.29,Loyal,2,3,0.0,1.022,1.36,Yes,No,No,No,No
 48,No,Yes,No,0,Yes,5,68,Offer A,Yes,Fiber Optic,15,No,Yes,Yes,No,No,One Year,No,Credit Card,86.45,5762.95,150,6576.63,Loyal,2,0,0.026,1.02,5.4,Yes,No,No,No,No
 25,No,No,No,0,No,0,15,Offer D,Yes,DSL,48,No,No,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,59.45,892.65,0,1437.75,Developing,1,2,0.0,0.999,1.21,No,No,No,Yes,No
-72,Yes,Yes,No,0,Yes,1,70,No Offer,Yes,Fiber Optic,24,No,Yes,No,Yes,Yes,One Year,Yes,Bank Withdrawal,105.55,7195.35,0,9557.150000000001,Loyal,2,2,0.0,1.027,4.22,Yes,No,No,Yes,No
+72,Yes,Yes,No,0,Yes,1,70,No Offer,Yes,Fiber Optic,24,No,Yes,No,Yes,Yes,One Year,Yes,Bank Withdrawal,105.55,7195.35,0,9557.15,Loyal,2,2,0.0,1.027,4.22,Yes,No,No,Yes,No
 36,No,No,No,0,No,0,12,Offer D,Yes,Fiber Optic,9,No,No,Yes,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,89.4,1095.65,0,1305.17,First-Year,2,2,0.0,0.979,8.94,Yes,Yes,No,Yes,No
 62,No,No,No,0,No,0,48,No Offer,Yes,Cable,23,Yes,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,44.8,2104.55,0,2104.55,Established,2,1,0.0,1.022,1.87,No,No,No,Yes,No
 28,No,No,No,0,No,0,29,No Offer,Yes,DSL,69,No,Yes,No,No,Yes,One Year,Yes,Bank Withdrawal,55.25,1620.2,0,2761.3500000000004,Established,1,0,0.0,0.989,0.79,No,No,No,Yes,No
@@ -1021,13 +1021,13 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 40,No,No,No,0,No,0,14,Offer D,Yes,Cable,27,No,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,89.95,1178.4,0,1579.5,Developing,1,1,0.0,1.069,3.21,Yes,No,No,Yes,No
 35,No,Yes,Yes,3,Yes,3,72,No Offer,Yes,DSL,56,Yes,No,Yes,Yes,Yes,Two Year,Yes,Bank Withdrawal,80.45,5886.85,0,6819.97,Loyal,3,3,0.0,0.984,1.41,Yes,No,No,Yes,No
 54,No,Yes,Yes,3,Yes,3,26,No Offer,Yes,Fiber Optic,75,No,No,No,No,Yes,One Year,No,Bank Withdrawal,78.95,2034.25,0,2662.67,Established,0,2,0.0,1.009,1.04,Yes,No,Yes,No,No
-57,No,No,No,0,No,0,28,No Offer,Yes,Cable,3,No,No,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,59.55,1646.45,0,2737.6099999999997,Established,1,1,0.0,1.013,14.89,No,No,No,Yes,No
+57,No,No,No,0,No,0,28,No Offer,Yes,Cable,3,No,No,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,59.55,1646.45,0,2737.61,Established,1,1,0.0,1.013,14.89,No,No,No,Yes,No
 48,No,Yes,Yes,3,Yes,5,69,No Offer,Yes,Cable,53,Yes,Yes,No,Yes,Yes,Two Year,No,Bank Withdrawal,80.65,5542.55,0,8327.39,Loyal,3,3,0.0,1.004,1.49,Yes,No,No,No,No
-50,No,No,No,0,No,0,4,Offer E,Yes,Fiber Optic,30,No,No,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,73.9,280.85,0,415.45000000000005,Onboarding,1,0,0.0,1.053,2.38,No,Yes,No,Yes,Yes
+50,No,No,No,0,No,0,4,Offer E,Yes,Fiber Optic,30,No,No,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,73.9,280.85,0,415.4500000000001,Onboarding,1,0,0.0,1.053,2.38,No,Yes,No,Yes,Yes
 22,No,No,No,0,No,0,3,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,19.85,57.2,0,66.56,Onboarding,0,0,0.0,1.041,19.85,No,No,No,No,No
 40,No,Yes,Yes,3,Yes,3,68,No Offer,Yes,Fiber Optic,57,Yes,No,Yes,Yes,Yes,Two Year,No,Credit Card,111.75,7511.3,0,8470.78,Loyal,3,3,0.0,1.012,1.93,Yes,No,No,No,No
 48,No,No,No,0,No,0,50,No Offer,Yes,DSL,6,No,Yes,Yes,Yes,Yes,Two Year,No,Credit Card,39.7,1932.75,0,1932.75,Loyal,3,0,0.0,1.027,5.67,No,No,No,No,No
-74,Yes,No,No,0,No,0,24,No Offer,Yes,Cable,27,No,Yes,No,No,No,Two Year,No,Credit Card,54.8,1291.3,110,1609.1399999999999,Developing,1,0,0.0852,1.019,1.96,No,No,No,No,No
+74,Yes,No,No,0,No,0,24,No Offer,Yes,Cable,27,No,Yes,No,No,No,Two Year,No,Credit Card,54.8,1291.3,110,1609.14,Developing,1,0,0.0852,1.019,1.96,No,No,No,No,No
 55,No,Yes,Yes,2,Yes,1,4,Offer E,No,No Internet,0,No,No,No,No,No,One Year,No,Credit Card,24.1,73.1,0,139.82,Onboarding,0,0,0.0,1.319,24.1,No,No,No,No,Yes
 20,No,No,Yes,2,No,0,53,Offer B,Yes,Cable,59,Yes,Yes,No,Yes,Yes,One Year,No,Credit Card,62.85,3419.5,0,5953.43,Loyal,3,0,0.0,0.974,1.05,No,No,No,No,No
 39,No,Yes,Yes,2,Yes,7,6,No Offer,Yes,Fiber Optic,19,No,Yes,Yes,No,Yes,Month-to-Month,Yes,Credit Card,94.05,518.75,0,766.49,Onboarding,2,1,0.0,1.088,4.7,Yes,Yes,No,No,No
@@ -1035,7 +1035,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 45,No,No,No,0,No,0,3,No Offer,Yes,DSL,25,No,No,No,Yes,Yes,Month-to-Month,Yes,Mailed Check,50.5,147.75,0,226.89,Onboarding,1,0,0.0,1.025,1.94,No,No,No,No,No
 80,Yes,No,No,0,No,0,1,No Offer,Yes,Fiber Optic,19,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,73.65,73.65,0,113.53,Onboarding,0,0,0.0,1.0,3.68,No,Yes,Yes,Yes,No
 42,No,No,No,0,No,0,56,Offer B,Yes,Fiber Optic,3,No,Yes,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,105.45,5916.95,0,6056.95,Loyal,2,3,0.0,0.998,26.36,Yes,Yes,No,Yes,No
-62,No,No,No,0,No,0,19,Offer D,Yes,Cable,8,No,No,No,Yes,Yes,Month-to-Month,Yes,Credit Card,61.55,1093.2,0,1976.5100000000002,Developing,1,1,0.0,1.07,6.84,No,No,No,No,No
+62,No,No,No,0,No,0,19,Offer D,Yes,Cable,8,No,No,No,Yes,Yes,Month-to-Month,Yes,Credit Card,61.55,1093.2,0,1976.51,Developing,1,1,0.0,1.07,6.84,No,No,No,No,No
 26,No,Yes,No,0,Yes,6,62,No Offer,No,No Internet,0,No,No,No,No,No,One Year,Yes,Credit Card,23.75,1446.8,0,3448.16,Loyal,0,0,0.0,1.018,23.75,No,No,No,No,No
 48,No,No,No,0,No,0,51,No Offer,Yes,DSL,20,No,No,No,Yes,Yes,One Year,No,Credit Card,47.85,2356.75,0,4204.450000000001,Loyal,1,0,0.0,1.035,2.28,No,No,No,No,No
 25,No,Yes,No,0,Yes,6,50,Offer B,Yes,Cable,58,No,No,Yes,Yes,Yes,One Year,Yes,Bank Withdrawal,69.65,3442.15,0,4158.15,Loyal,2,1,0.0,1.012,1.18,No,No,No,Yes,No
@@ -1046,7 +1046,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 64,No,No,No,0,No,0,34,Offer C,Yes,Fiber Optic,13,Yes,Yes,Yes,Yes,Yes,One Year,No,Credit Card,116.25,3899.05,0,4660.99,Established,4,3,0.0,1.014,8.3,Yes,No,No,No,No
 21,No,No,No,0,No,0,1,Offer E,Yes,Fiber Optic,53,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,89.9,89.9,0,122.75,Onboarding,0,3,0.0,1.0,1.66,Yes,Yes,Yes,Yes,Yes
 43,No,Yes,Yes,1,Yes,1,46,Offer B,Yes,Fiber Optic,16,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,80.0,3769.7,0,4023.62,Established,1,0,0.0,0.976,4.71,Yes,Yes,No,Yes,No
-80,Yes,No,No,0,No,0,45,Offer B,Yes,Cable,3,Yes,No,No,Yes,Yes,Two Year,Yes,Bank Withdrawal,70.05,3062.45,0,3893.1499999999996,Established,2,2,0.0,1.029,17.51,No,No,No,Yes,No
+80,Yes,No,No,0,No,0,45,Offer B,Yes,Cable,3,Yes,No,No,Yes,Yes,Two Year,Yes,Bank Withdrawal,70.05,3062.45,0,3893.15,Established,2,2,0.0,1.029,17.51,No,No,No,Yes,No
 26,No,No,No,0,No,0,4,Offer E,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,19.85,63.0,0,90.52,Onboarding,0,0,0.0,1.26,19.85,No,No,No,Yes,Yes
 33,No,Yes,No,0,Yes,1,30,Offer C,Yes,Fiber Optic,22,No,No,No,No,Yes,Month-to-Month,Yes,Credit Card,94.05,2866.45,0,3181.45,Established,0,3,0.0,0.984,4.09,Yes,Yes,Yes,No,No
 57,No,No,No,0,No,0,52,No Offer,Yes,DSL,18,Yes,Yes,Yes,Yes,Yes,Two Year,No,Credit Card,63.9,3334.95,0,3334.95,Loyal,4,3,0.0,0.996,3.36,No,No,No,No,No
@@ -1075,7 +1075,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 37,No,Yes,No,0,Yes,7,36,Offer C,Yes,Cable,23,Yes,No,Yes,No,Yes,One Year,No,Mailed Check,35.35,1317.95,0,1317.95,Established,2,0,0.0,0.966,1.47,No,No,No,No,No
 31,No,Yes,Yes,1,Yes,10,31,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,20.65,702.05,0,954.65,Established,0,0,0.0,0.912,20.65,No,No,No,Yes,No
 52,No,No,No,0,No,0,36,Offer C,Yes,Fiber Optic,4,No,Yes,Yes,No,Yes,One Year,Yes,Bank Withdrawal,104.8,3886.45,0,4909.21,Established,2,3,0.0,0.971,20.96,Yes,No,No,Yes,No
-32,No,Yes,Yes,3,Yes,3,19,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,20.2,387.4,0,989.6999999999999,Developing,0,0,0.0,0.991,20.2,No,No,No,No,No
+32,No,Yes,Yes,3,Yes,3,19,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,20.2,387.4,0,989.7,Developing,0,0,0.0,0.991,20.2,No,No,No,No,No
 31,No,Yes,No,0,Yes,9,9,Offer E,Yes,DSL,30,Yes,No,No,No,Yes,One Year,No,Credit Card,48.6,422.3,0,672.48,First-Year,1,0,0.0,1.036,1.57,No,No,No,No,Yes
 33,No,No,No,0,No,0,28,Offer C,Yes,Fiber Optic,13,No,Yes,Yes,No,No,Month-to-Month,Yes,Bank Withdrawal,105.7,2979.5,80,3912.94,Established,2,3,0.0269,0.993,7.55,Yes,Yes,No,Yes,No
 64,No,No,Yes,1,No,0,23,No Offer,Yes,Cable,27,No,Yes,No,Yes,No,Month-to-Month,No,Bank Withdrawal,54.15,1312.45,40,1545.65,Developing,2,0,0.0305,0.949,1.93,No,No,No,No,No
@@ -1092,20 +1092,20 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 61,No,Yes,No,0,Yes,4,67,Offer A,Yes,Fiber Optic,3,No,Yes,Yes,No,Yes,One Year,No,Bank Withdrawal,104.1,7040.85,0,7588.91,Loyal,2,3,0.0,0.991,26.02,Yes,No,No,No,No
 29,No,No,No,0,No,0,6,Offer E,Yes,Cable,30,Yes,Yes,No,No,No,Month-to-Month,No,Mailed Check,55.15,322.9,0,364.78,Onboarding,2,0,0.0,1.025,1.78,No,No,No,No,Yes
 59,No,Yes,Yes,3,Yes,7,56,No Offer,Yes,Cable,53,Yes,Yes,Yes,No,Yes,Two Year,Yes,Credit Card,61.3,3346.8,0,4410.24,Loyal,3,0,0.0,1.026,1.14,No,No,No,No,No
-21,No,No,No,0,No,0,1,Offer E,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Mailed Check,20.9,20.9,0,36.629999999999995,Onboarding,0,0,0.0,1.0,20.9,No,No,No,No,Yes
+21,No,No,No,0,No,0,1,Offer E,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Mailed Check,20.9,20.9,0,36.63,Onboarding,0,0,0.0,1.0,20.9,No,No,No,No,Yes
 42,No,Yes,Yes,3,No,0,35,Offer C,Yes,DSL,23,Yes,Yes,No,No,Yes,Month-to-Month,Yes,Credit Card,59.45,2136.9,0,3505.75,Established,2,0,0.0,0.974,2.48,No,No,No,No,No
 53,No,Yes,Yes,3,No,0,4,Offer E,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,19.55,68.8,0,185.16,Onboarding,0,0,0.0,1.137,19.55,No,No,No,No,Yes
 36,No,Yes,Yes,1,Yes,10,68,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Mailed Check,25.75,1686.15,0,3510.59,Loyal,0,0,0.0,1.038,25.75,No,No,No,No,No
 24,No,No,No,0,No,0,1,Offer E,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,18.9,18.9,0,68.41,Onboarding,0,0,0.0,1.0,18.9,No,No,No,No,Yes
 61,No,No,No,0,No,0,1,Offer E,Yes,DSL,13,No,No,No,No,Yes,Month-to-Month,Yes,Mailed Check,44.95,44.95,0,58.580000000000005,Onboarding,0,0,0.0,1.0,3.21,No,No,No,No,Yes
 23,No,No,No,0,No,0,3,No Offer,Yes,DSL,82,No,No,No,No,Yes,Month-to-Month,No,Credit Card,53.4,188.7,0,331.74,Onboarding,0,2,0.0,0.849,0.64,No,No,No,No,No
-56,No,No,No,0,No,0,2,Offer E,Yes,Fiber Optic,21,No,No,No,No,Yes,Month-to-Month,Yes,Mailed Check,79.65,152.7,0,210.77999999999997,Onboarding,0,1,0.0,1.043,3.62,Yes,Yes,Yes,No,Yes
+56,No,No,No,0,No,0,2,Offer E,Yes,Fiber Optic,21,No,No,No,No,Yes,Month-to-Month,Yes,Mailed Check,79.65,152.7,0,210.78,Onboarding,0,1,0.0,1.043,3.62,Yes,Yes,Yes,No,Yes
 52,No,No,No,0,No,0,2,Offer E,Yes,Fiber Optic,27,No,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,69.65,145.15,0,160.43,Onboarding,0,0,0.0,0.96,2.49,No,Yes,Yes,No,Yes
 53,No,No,No,0,No,0,71,No Offer,Yes,Fiber Optic,15,No,No,Yes,Yes,Yes,Two Year,Yes,Credit Card,86.4,6172.0,0,6651.25,Loyal,2,0,0.0,0.994,5.4,Yes,No,No,No,No
 43,No,Yes,Yes,3,Yes,5,55,No Offer,No,No Internet,0,No,No,No,No,No,One Year,No,Credit Card,19.5,1026.35,0,3019.0,Loyal,0,0,0.0,1.045,19.5,No,No,No,No,No
 39,No,Yes,Yes,1,Yes,4,36,No Offer,Yes,Fiber Optic,26,Yes,No,Yes,No,Yes,Month-to-Month,Yes,Credit Card,104.5,3684.95,0,5258.15,Established,2,3,0.0,1.021,3.87,Yes,Yes,No,No,No
 76,Yes,Yes,Yes,1,Yes,7,46,Offer B,Yes,Fiber Optic,16,Yes,Yes,No,Yes,Yes,Two Year,Yes,Bank Withdrawal,110.2,4972.1,0,5911.42,Established,3,2,0.0,1.02,6.48,Yes,No,No,Yes,No
-28,No,No,No,0,No,0,9,No Offer,No,No Internet,0,No,No,No,No,No,One Year,Yes,Bank Withdrawal,19.9,164.6,0,200.77999999999997,First-Year,0,0,0.0,1.088,19.9,No,No,No,Yes,No
+28,No,No,No,0,No,0,9,No Offer,No,No Internet,0,No,No,No,No,No,One Year,Yes,Bank Withdrawal,19.9,164.6,0,200.78,First-Year,0,0,0.0,1.088,19.9,No,No,No,Yes,No
 41,No,Yes,No,0,Yes,9,72,Offer A,Yes,Fiber Optic,25,Yes,Yes,No,Yes,Yes,Two Year,Yes,Bank Withdrawal,90.35,6563.4,0,7254.599999999999,Loyal,3,0,0.0,0.991,3.47,Yes,No,No,Yes,No
 43,No,Yes,Yes,3,Yes,3,48,No Offer,Yes,DSL,22,Yes,No,Yes,No,Yes,One Year,No,Credit Card,45.0,2196.3,0,2196.3,Established,2,2,0.0,0.983,1.96,No,No,No,No,No
 25,No,No,No,0,No,0,24,Offer C,Yes,DSL,52,No,Yes,Yes,No,Yes,Month-to-Month,Yes,Credit Card,54.15,1240.25,0,1240.25,Developing,2,3,0.0,1.048,1.02,No,No,No,No,No
@@ -1114,12 +1114,12 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 63,No,No,No,0,No,0,1,Offer E,Yes,DSL,24,Yes,No,No,No,No,Month-to-Month,No,Bank Withdrawal,50.15,50.15,50,138.48000000000002,Onboarding,1,0,0.997,1.0,2.01,No,No,No,No,Yes
 23,No,No,No,0,No,0,24,No Offer,Yes,Fiber Optic,41,No,No,No,No,Yes,Month-to-Month,Yes,Credit Card,79.85,2001.0,0,2848.2,Developing,0,2,0.0,0.958,1.9,Yes,Yes,Yes,No,No
 51,No,No,No,0,No,0,41,No Offer,Yes,DSL,12,No,Yes,Yes,No,Yes,One Year,Yes,Bank Withdrawal,80.55,3263.9,0,3516.46,Established,2,3,0.0,1.012,6.2,Yes,No,No,Yes,No
-79,Yes,Yes,No,0,Yes,8,13,Offer D,Yes,Fiber Optic,6,Yes,Yes,No,No,Yes,Two Year,No,Credit Card,93.8,1261.0,0,1886.9499999999998,Developing,2,2,0.0,0.967,13.4,Yes,No,No,No,No
+79,Yes,Yes,No,0,Yes,8,13,Offer D,Yes,Fiber Optic,6,Yes,Yes,No,No,Yes,Two Year,No,Credit Card,93.8,1261.0,0,1886.95,Developing,2,2,0.0,0.967,13.4,Yes,No,No,No,No
 64,No,No,No,0,No,0,12,No Offer,Yes,Cable,23,Yes,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,98.9,1120.95,0,1539.99,First-Year,2,3,0.0,1.059,4.12,Yes,No,No,Yes,No
 28,No,Yes,No,0,Yes,1,2,No Offer,Yes,Fiber Optic,41,Yes,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,74.4,139.4,0,158.98000000000002,Onboarding,1,0,0.0,1.067,1.77,No,Yes,No,Yes,No
 57,No,No,No,0,No,0,46,No Offer,Yes,Cable,8,No,No,No,No,No,Month-to-Month,No,Bank Withdrawal,96.05,4399.5,80,4763.78,Established,0,3,0.0182,1.004,10.67,Yes,No,No,No,No
 43,No,Yes,Yes,3,Yes,10,71,Offer A,Yes,Cable,20,Yes,Yes,Yes,Yes,Yes,Two Year,Yes,Credit Card,90.55,6239.05,0,9200.46,Loyal,4,3,0.0,1.03,4.31,Yes,No,No,No,No
-54,No,No,No,0,No,0,10,Offer D,Yes,Fiber Optic,3,No,Yes,No,No,No,Month-to-Month,Yes,Bank Withdrawal,80.7,788.8,50,971.0799999999999,First-Year,1,0,0.0634,1.023,20.18,Yes,Yes,No,Yes,No
+54,No,No,No,0,No,0,10,Offer D,Yes,Fiber Optic,3,No,Yes,No,No,No,Month-to-Month,Yes,Bank Withdrawal,80.7,788.8,50,971.08,First-Year,1,0,0.0634,1.023,20.18,Yes,Yes,No,Yes,No
 33,No,Yes,No,0,Yes,1,51,Offer B,Yes,DSL,9,Yes,Yes,Yes,Yes,Yes,Two Year,Yes,Credit Card,83.25,4089.45,0,6146.79,Loyal,4,3,0.0,1.038,8.32,Yes,No,No,No,No
 41,No,Yes,Yes,1,Yes,1,60,Offer B,Yes,Fiber Optic,28,Yes,Yes,Yes,Yes,Yes,Two Year,No,Credit Card,115.25,6758.45,0,9346.4,Loyal,4,3,0.0,1.023,3.97,Yes,No,No,No,No
 56,No,No,No,0,No,0,23,Offer D,No,No Internet,0,No,No,No,No,No,One Year,No,Credit Card,20.45,481.1,0,1543.0100000000002,Developing,0,0,0.0,0.978,20.45,No,No,No,No,No
@@ -1149,8 +1149,8 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 58,No,No,No,0,No,0,71,Offer A,Yes,Fiber Optic,21,Yes,Yes,Yes,Yes,Yes,Two Year,Yes,Bank Withdrawal,118.65,8477.6,0,9748.5,Loyal,4,3,0.0,0.994,5.39,Yes,No,No,Yes,No
 36,No,No,No,0,No,0,1,No Offer,Yes,DSL,5,No,Yes,No,No,Yes,Month-to-Month,No,Bank Withdrawal,50.55,50.55,0,81.50999999999999,Onboarding,1,0,0.0,1.0,8.42,No,No,No,No,No
 26,No,No,No,0,No,0,37,No Offer,Yes,Fiber Optic,82,No,No,No,Yes,Yes,Month-to-Month,No,Credit Card,100.3,3541.4,0,5208.62,Established,1,3,0.0,1.048,1.21,Yes,Yes,No,No,No
-22,No,Yes,No,0,Yes,3,61,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Credit Card,19.4,1182.55,0,4005.0200000000004,Loyal,0,0,0.0,1.001,19.4,No,No,No,No,No
-47,No,Yes,No,0,Yes,1,1,Offer E,Yes,Fiber Optic,12,No,No,No,No,No,Month-to-Month,Yes,Mailed Check,69.4,69.4,10,112.86000000000001,Onboarding,0,0,0.1441,1.0,5.34,No,Yes,Yes,No,Yes
+22,No,Yes,No,0,Yes,3,61,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Credit Card,19.4,1182.55,0,4005.02,Loyal,0,0,0.0,1.001,19.4,No,No,No,No,No
+47,No,Yes,No,0,Yes,1,1,Offer E,Yes,Fiber Optic,12,No,No,No,No,No,Month-to-Month,Yes,Mailed Check,69.4,69.4,10,112.86,Onboarding,0,0,0.1441,1.0,5.34,No,Yes,Yes,No,Yes
 46,No,No,No,0,No,0,2,Offer E,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,20.0,32.7,0,66.76,Onboarding,0,0,0.0,1.223,20.0,No,No,No,No,Yes
 44,No,Yes,Yes,1,Yes,1,33,Offer C,Yes,Cable,30,No,Yes,Yes,Yes,Yes,Two Year,No,Credit Card,82.1,2603.1,0,2656.56,Established,3,3,0.0,1.041,2.65,Yes,No,No,No,No
 21,No,Yes,Yes,3,Yes,6,71,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Mailed Check,19.45,1378.45,0,2180.75,Loyal,0,0,0.0,1.002,19.45,No,No,No,No,No
@@ -1168,18 +1168,18 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 42,No,No,No,0,No,0,50,No Offer,Yes,Fiber Optic,6,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,95.7,4729.75,140,7326.75,Loyal,0,3,0.0296,1.012,13.67,Yes,Yes,Yes,Yes,No
 45,No,Yes,No,0,Yes,1,2,Offer E,Yes,Fiber Optic,22,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,70.35,120.25,20,155.65,Onboarding,0,0,0.1663,1.17,3.06,No,Yes,Yes,Yes,Yes
 29,No,No,No,0,No,0,71,No Offer,Yes,Fiber Optic,53,No,Yes,Yes,Yes,Yes,Two Year,Yes,Bank Withdrawal,111.25,7984.15,0,10960.47,Loyal,3,3,0.0,0.989,2.06,Yes,No,No,Yes,No
-71,Yes,Yes,Yes,1,Yes,7,22,Offer D,Yes,Fiber Optic,27,No,No,No,No,Yes,Two Year,No,Bank Withdrawal,85.35,1961.6,0,2845.7799999999997,Developing,0,1,0.0,0.957,3.05,Yes,No,Yes,No,No
+71,Yes,Yes,Yes,1,Yes,7,22,Offer D,Yes,Fiber Optic,27,No,No,No,No,Yes,Two Year,No,Bank Withdrawal,85.35,1961.6,0,2845.78,Developing,0,1,0.0,0.957,3.05,Yes,No,Yes,No,No
 59,No,Yes,Yes,2,Yes,4,57,Offer B,Yes,Fiber Optic,22,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,74.3,4018.35,70,6935.5,Loyal,0,0,0.0174,1.054,3.23,No,Yes,Yes,Yes,No
 42,No,Yes,No,0,Yes,1,43,No Offer,Yes,DSL,17,Yes,Yes,No,Yes,Yes,Month-to-Month,No,Bank Withdrawal,66.25,2907.35,0,4023.24,Established,3,0,0.0,0.98,3.68,No,No,No,No,No
 61,No,No,No,0,No,0,18,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,20.05,358.5,0,771.96,Developing,0,0,0.0,1.007,20.05,No,No,No,No,No
 64,No,Yes,No,0,Yes,1,1,Offer E,Yes,Fiber Optic,13,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,68.95,68.95,0,90.6,Onboarding,0,0,0.0,1.0,4.92,No,Yes,Yes,Yes,Yes
 44,No,Yes,No,0,Yes,6,34,Offer C,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,20.05,679.0,0,829.28,Established,0,0,0.0,1.004,20.05,No,No,No,No,No
 64,No,No,No,0,No,0,23,No Offer,Yes,Fiber Optic,4,Yes,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,90.05,2169.8,0,2224.07,Developing,1,1,0.0,0.955,18.01,Yes,Yes,No,Yes,No
-30,No,No,No,0,No,0,71,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Bank Withdrawal,24.55,1719.15,0,1908.0100000000002,Loyal,0,0,0.0,1.014,24.55,No,No,No,No,No
+30,No,No,No,0,No,0,71,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Bank Withdrawal,24.55,1719.15,0,1908.01,Loyal,0,0,0.0,1.014,24.55,No,No,No,No,No
 79,Yes,No,No,0,No,0,29,Offer C,Yes,Fiber Optic,21,No,Yes,Yes,No,No,One Year,Yes,Bank Withdrawal,101.45,2948.6,60,3199.71,Established,2,2,0.0203,0.998,4.61,Yes,No,No,Yes,No
 69,Yes,No,No,0,No,0,1,No Offer,Yes,Cable,2,No,No,No,No,Yes,Month-to-Month,No,Credit Card,50.55,50.55,0,73.11,Onboarding,0,0,0.0,1.0,16.85,No,No,No,No,No
 49,No,Yes,No,0,Yes,6,62,Offer B,Yes,Cable,22,Yes,No,Yes,Yes,Yes,Two Year,No,Mailed Check,81.0,4985.9,0,5811.74,Loyal,3,3,0.0,1.007,3.52,Yes,No,No,No,No
-57,No,Yes,Yes,3,Yes,10,1,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,19.2,19.2,0,51.980000000000004,Onboarding,0,0,0.0,1.0,19.2,No,No,No,No,No
+57,No,Yes,Yes,3,Yes,10,1,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,19.2,19.2,0,51.98,Onboarding,0,0,0.0,1.0,19.2,No,No,No,No,No
 70,Yes,No,No,0,No,0,1,No Offer,Yes,Fiber Optic,5,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,69.65,69.65,0,100.78,Onboarding,0,0,0.0,1.0,11.61,No,Yes,Yes,Yes,No
 56,No,Yes,No,0,Yes,1,46,No Offer,No,No Internet,0,No,No,No,No,No,One Year,No,Bank Withdrawal,24.9,1174.8,0,2023.5,Established,0,0,0.0,0.975,24.9,No,No,No,No,No
 75,Yes,Yes,No,0,Yes,3,72,Offer A,Yes,Cable,9,Yes,Yes,Yes,No,Yes,Two Year,No,Credit Card,84.45,5899.85,0,7103.6900000000005,Loyal,3,2,0.0,1.031,8.44,Yes,No,No,No,No
@@ -1210,7 +1210,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 33,No,Yes,No,0,Yes,1,48,Offer B,Yes,Fiber Optic,18,Yes,Yes,Yes,No,Yes,Two Year,Yes,Bank Withdrawal,96.9,4473.45,0,4766.25,Established,3,1,0.0,1.04,5.1,Yes,No,No,Yes,No
 30,No,No,No,0,No,0,69,Offer A,Yes,Fiber Optic,42,No,Yes,Yes,Yes,Yes,Two Year,Yes,Bank Withdrawal,110.5,7455.45,0,9105.93,Loyal,3,3,0.0,1.023,2.57,Yes,No,No,Yes,No
 38,No,Yes,Yes,1,Yes,2,50,No Offer,Yes,Fiber Optic,22,No,Yes,Yes,Yes,Yes,One Year,Yes,Bank Withdrawal,103.4,5236.4,0,7046.9,Loyal,3,3,0.0,0.987,4.5,Yes,No,No,Yes,No
-71,Yes,Yes,No,0,Yes,1,3,No Offer,Yes,Fiber Optic,2,No,Yes,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,105.9,334.65,0,458.54999999999995,Onboarding,2,2,0.0,0.949,35.3,Yes,Yes,No,Yes,No
+71,Yes,Yes,No,0,Yes,1,3,No Offer,Yes,Fiber Optic,2,No,Yes,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,105.9,334.65,0,458.55,Onboarding,2,2,0.0,0.949,35.3,Yes,Yes,No,Yes,No
 26,No,Yes,No,0,Yes,7,25,No Offer,Yes,Fiber Optic,82,No,No,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,74.6,1797.75,0,2725.25,Established,1,0,0.0,1.037,0.9,No,Yes,No,Yes,No
 37,No,Yes,No,0,No,0,42,Offer B,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,20.35,869.9,0,1119.8,Established,0,0,0.0,0.983,20.35,No,No,No,No,No
 42,No,No,No,0,No,0,40,No Offer,Yes,Fiber Optic,29,No,Yes,Yes,No,Yes,Month-to-Month,Yes,Credit Card,102.65,4108.15,0,5419.349999999999,Established,2,3,0.0,0.999,3.42,Yes,Yes,No,No,No
@@ -1239,14 +1239,14 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 69,Yes,No,No,0,No,0,65,No Offer,Yes,Fiber Optic,21,No,Yes,Yes,No,Yes,Two Year,Yes,Bank Withdrawal,95.45,6223.3,0,8329.95,Loyal,2,1,0.0,0.997,4.34,Yes,No,No,Yes,No
 52,No,Yes,No,0,Yes,6,72,No Offer,Yes,DSL,15,Yes,Yes,Yes,Yes,Yes,Two Year,Yes,Bank Withdrawal,90.95,6468.6,0,9538.68,Loyal,4,3,0.0,1.012,5.68,Yes,No,No,Yes,No
 50,No,Yes,Yes,2,Yes,4,19,Offer D,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,25.6,485.9,0,1216.07,Developing,0,0,0.0,1.001,25.6,No,No,No,No,No
-45,No,Yes,No,0,Yes,7,72,No Offer,Yes,DSL,26,Yes,Yes,No,Yes,Yes,Two Year,No,Bank Withdrawal,64.75,4804.75,0,5901.3099999999995,Loyal,3,0,0.0,0.97,2.4,No,No,No,No,No
+45,No,Yes,No,0,Yes,7,72,No Offer,Yes,DSL,26,Yes,Yes,No,Yes,Yes,Two Year,No,Bank Withdrawal,64.75,4804.75,0,5901.31,Loyal,3,0,0.0,0.97,2.4,No,No,No,No,No
 61,No,Yes,Yes,1,Yes,4,66,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,20.0,1374.2,0,1890.98,Loyal,0,0,0.0,0.961,20.0,No,No,No,No,No
 31,No,No,Yes,3,No,0,39,No Offer,Yes,DSL,29,No,No,Yes,Yes,Yes,One Year,No,Bank Withdrawal,54.85,2191.7,0,2191.7,Established,2,3,0.0,0.976,1.83,No,No,No,No,No
 20,No,Yes,No,0,Yes,10,61,Offer B,No,No Internet,0,No,No,No,No,No,Two Year,No,Mailed Check,24.4,1417.9,0,2643.3900000000003,Loyal,0,0,0.0,1.05,24.4,No,No,No,No,No
 57,No,Yes,Yes,1,Yes,5,3,Offer E,Yes,Fiber Optic,17,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,80.7,239.45,0,310.61,Onboarding,0,1,0.0,1.011,4.48,Yes,Yes,Yes,Yes,Yes
 30,No,Yes,No,0,Yes,1,49,Offer B,Yes,Fiber Optic,26,Yes,Yes,No,No,No,Month-to-Month,Yes,Bank Withdrawal,93.85,4733.1,30,7074.43,Loyal,2,1,0.0063,0.972,3.48,Yes,Yes,No,Yes,No
 59,No,Yes,Yes,3,Yes,6,3,Offer E,Yes,Cable,53,No,Yes,No,No,Yes,Month-to-Month,No,Credit Card,40.3,92.5,0,92.5,Onboarding,1,2,0.0,1.307,0.75,No,No,No,No,Yes
-62,No,Yes,No,0,Yes,1,32,Offer C,Yes,Fiber Optic,11,No,No,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,78.9,2447.95,0,3170.1899999999996,Established,1,0,0.0,1.031,6.58,Yes,Yes,No,Yes,No
+62,No,Yes,No,0,Yes,1,32,Offer C,Yes,Fiber Optic,11,No,No,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,78.9,2447.95,0,3170.19,Established,1,0,0.0,1.031,6.58,Yes,Yes,No,Yes,No
 41,No,Yes,Yes,3,Yes,4,35,No Offer,Yes,Fiber Optic,53,No,Yes,No,No,No,Month-to-Month,Yes,Bank Withdrawal,89.65,3161.6,40,4884.4,Established,1,1,0.0127,0.992,1.66,Yes,Yes,No,Yes,No
 39,No,Yes,Yes,3,Yes,7,60,No Offer,Yes,DSL,21,No,Yes,No,Yes,Yes,Two Year,No,Bank Withdrawal,76.95,4543.95,0,6175.95,Loyal,2,3,0.0,1.016,3.5,Yes,No,No,No,No
 27,No,No,No,0,No,0,1,Offer E,Yes,Fiber Optic,59,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,70.25,70.25,0,93.25,Onboarding,0,0,0.0,1.0,1.17,No,Yes,Yes,Yes,Yes
@@ -1259,7 +1259,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 22,No,No,No,0,No,0,32,Offer C,Yes,Fiber Optic,73,Yes,Yes,No,Yes,Yes,Month-to-Month,Yes,Credit Card,108.15,3432.9,0,4318.9800000000005,Established,3,3,0.0,1.008,1.46,Yes,Yes,No,No,No
 32,No,Yes,Yes,1,Yes,4,69,Offer A,Yes,DSL,12,Yes,Yes,Yes,No,Yes,Two Year,Yes,Bank Withdrawal,59.75,4069.9,0,7478.5,Loyal,3,0,0.0,1.013,4.6,No,No,No,Yes,No
 55,No,No,No,0,No,0,3,Offer E,Yes,Cable,29,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,95.1,307.4,0,450.26,Onboarding,1,3,0.0,0.928,3.17,Yes,No,No,Yes,Yes
-66,Yes,No,No,0,No,0,2,No Offer,Yes,Fiber Optic,22,No,No,No,No,Yes,Two Year,No,Credit Card,81.5,162.55,0,212.45000000000002,Onboarding,0,1,0.0,1.003,3.54,Yes,No,Yes,No,No
+66,Yes,No,No,0,No,0,2,No Offer,Yes,Fiber Optic,22,No,No,No,No,Yes,Two Year,No,Credit Card,81.5,162.55,0,212.45,Onboarding,0,1,0.0,1.003,3.54,Yes,No,Yes,No,No
 20,No,Yes,Yes,2,Yes,1,17,No Offer,Yes,DSL,52,Yes,No,Yes,No,Yes,One Year,No,Credit Card,44.45,792.15,0,792.15,Developing,2,1,0.0,0.954,0.84,No,No,No,No,No
 27,No,Yes,Yes,2,Yes,3,1,No Offer,No,No Internet,0,No,No,No,No,No,One Year,No,Credit Card,20.4,20.4,0,47.9,Onboarding,0,0,0.0,1.0,20.4,No,No,No,No,No
 42,No,Yes,Yes,3,Yes,8,72,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,24.25,1784.5,0,5161.9400000000005,Loyal,0,0,0.0,0.978,24.25,No,No,No,No,No
@@ -1305,7 +1305,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 19,No,No,No,0,No,0,43,Offer B,Yes,Fiber Optic,59,Yes,Yes,Yes,Yes,Yes,One Year,Yes,Credit Card,90.65,3882.3,0,5463.84,Established,4,0,0.0,1.004,1.51,Yes,No,No,No,No
 71,Yes,No,No,0,No,0,2,Offer E,Yes,DSL,9,No,No,Yes,No,Yes,Two Year,No,Mailed Check,49.95,107.1,0,183.04,Onboarding,1,0,0.0,0.933,5.0,No,No,No,No,Yes
 55,No,Yes,No,0,Yes,1,61,Offer B,Yes,Fiber Optic,13,No,Yes,No,Yes,Yes,Two Year,Yes,Bank Withdrawal,94.35,5703.0,0,7206.66,Loyal,2,2,0.0,1.009,6.74,Yes,No,No,Yes,No
-52,No,No,No,0,No,0,72,Offer A,Yes,Fiber Optic,12,No,Yes,Yes,No,Yes,Two Year,Yes,Bank Withdrawal,100.9,7459.05,0,9225.210000000001,Loyal,2,3,0.0,0.974,7.76,Yes,No,No,Yes,No
+52,No,No,No,0,No,0,72,Offer A,Yes,Fiber Optic,12,No,Yes,Yes,No,Yes,Two Year,Yes,Bank Withdrawal,100.9,7459.05,0,9225.21,Loyal,2,3,0.0,0.974,7.76,Yes,No,No,Yes,No
 65,Yes,No,No,0,No,0,43,Offer B,Yes,Fiber Optic,26,No,Yes,No,No,Yes,One Year,Yes,Bank Withdrawal,90.25,3838.75,0,4379.6900000000005,Established,1,1,0.0,1.011,3.34,Yes,No,No,Yes,No
 34,No,No,No,0,No,0,1,Offer E,Yes,Fiber Optic,25,No,No,No,Yes,Yes,Month-to-Month,No,Bank Withdrawal,74.0,74.0,0,97.7,Onboarding,1,0,0.0,1.0,2.85,No,Yes,No,No,Yes
 29,No,Yes,No,0,Yes,5,39,Offer C,Yes,Fiber Optic,19,No,Yes,No,No,Yes,Month-to-Month,Yes,Credit Card,86.3,3266.0,0,4835.75,Established,1,1,0.0,1.031,4.31,Yes,Yes,No,No,No
@@ -1313,8 +1313,8 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 47,No,Yes,No,0,No,0,58,No Offer,Yes,DSL,20,Yes,Yes,No,No,No,Month-to-Month,Yes,Credit Card,65.25,3791.6,110,6230.879999999999,Loyal,2,1,0.029,0.998,3.11,No,No,No,No,No
 46,No,No,No,0,No,0,20,Offer D,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Credit Card,18.9,347.65,0,1024.85,Developing,0,0,0.0,1.087,18.9,No,No,No,No,No
 45,No,No,No,0,No,0,17,No Offer,Yes,Cable,22,Yes,Yes,No,Yes,Yes,One Year,No,Credit Card,79.85,1387.35,0,1603.08,Developing,3,3,0.0,0.978,3.47,Yes,No,No,No,No
-53,No,No,No,0,No,0,34,Offer C,Yes,DSL,4,Yes,Yes,No,Yes,Yes,One Year,Yes,Mailed Check,64.4,2088.75,0,3258.6899999999996,Established,3,0,0.0,1.048,12.88,No,No,No,No,No
-51,No,Yes,No,0,Yes,6,72,Offer A,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,20.5,1502.25,0,4663.7699999999995,Loyal,0,0,0.0,0.983,20.5,No,No,No,No,No
+53,No,No,No,0,No,0,34,Offer C,Yes,DSL,4,Yes,Yes,No,Yes,Yes,One Year,Yes,Mailed Check,64.4,2088.75,0,3258.69,Established,3,0,0.0,1.048,12.88,No,No,No,No,No
+51,No,Yes,No,0,Yes,6,72,Offer A,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,20.5,1502.25,0,4663.77,Loyal,0,0,0.0,0.983,20.5,No,No,No,No,No
 49,No,No,No,0,No,0,54,Offer B,Yes,Fiber Optic,4,Yes,Yes,No,Yes,Yes,Two Year,Yes,Credit Card,108.0,5760.65,0,6719.69,Loyal,3,3,0.0,1.012,21.6,Yes,No,No,No,No
 32,No,Yes,Yes,3,Yes,4,62,No Offer,Yes,Fiber Optic,52,Yes,No,No,No,No,Two Year,Yes,Bank Withdrawal,101.15,6638.35,30,8444.03,Loyal,1,3,0.0045,0.945,1.91,Yes,No,No,Yes,No
 57,No,Yes,Yes,1,Yes,1,5,No Offer,Yes,Fiber Optic,19,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,80.15,385.0,0,442.7,Onboarding,1,0,0.0,1.041,4.01,Yes,Yes,No,Yes,No
@@ -1341,7 +1341,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 27,No,No,No,0,No,0,9,No Offer,Yes,Cable,69,No,Yes,No,Yes,No,Month-to-Month,No,Mailed Check,66.25,620.55,10,853.8399999999999,First-Year,2,1,0.0161,0.961,0.95,No,No,No,No,No
 45,No,No,No,0,No,0,48,No Offer,Yes,DSL,10,No,Yes,Yes,Yes,Yes,Two Year,No,Credit Card,78.9,3771.5,0,3943.82,Established,3,3,0.0,1.004,7.17,Yes,No,No,No,No
 46,No,No,No,0,No,0,9,No Offer,Yes,Cable,10,No,No,No,No,No,Month-to-Month,No,Credit Card,59.9,542.4,10,610.28,First-Year,0,2,0.0184,0.994,5.45,No,No,No,No,No
-57,No,No,Yes,1,No,0,24,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Mailed Check,19.75,498.1,0,1319.8600000000001,Developing,0,0,0.0,0.952,19.75,No,No,No,No,No
+57,No,No,Yes,1,No,0,24,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Mailed Check,19.75,498.1,0,1319.86,Developing,0,0,0.0,0.952,19.75,No,No,No,No,No
 41,No,Yes,No,0,Yes,4,70,No Offer,Yes,Fiber Optic,23,No,Yes,Yes,Yes,Yes,Two Year,Yes,Bank Withdrawal,110.5,7752.05,0,9749.85,Loyal,3,3,0.0,0.998,4.6,Yes,No,No,Yes,No
 41,No,No,No,0,No,0,40,No Offer,Yes,DSL,19,No,No,Yes,Yes,Yes,One Year,Yes,Credit Card,80.75,3208.65,0,4561.85,Established,2,3,0.0,1.007,4.04,Yes,No,No,No,No
 27,No,Yes,Yes,2,Yes,7,55,No Offer,Yes,DSL,51,Yes,Yes,No,Yes,Yes,One Year,Yes,Credit Card,75.0,4213.9,0,6056.4,Loyal,3,1,0.0,0.979,1.44,Yes,No,No,No,No
@@ -1356,7 +1356,7 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 36,No,No,Yes,3,No,0,23,No Offer,Yes,DSL,26,Yes,No,Yes,Yes,Yes,Two Year,No,Credit Card,40.1,857.75,0,857.75,Developing,3,0,0.0,1.075,1.49,No,No,No,No,No
 44,No,Yes,No,0,Yes,2,63,Offer B,Yes,Fiber Optic,16,Yes,No,No,No,Yes,One Year,Yes,Credit Card,99.65,6311.2,0,6401.29,Loyal,1,3,0.0,0.995,5.86,Yes,No,No,No,No
 59,No,Yes,Yes,2,No,0,59,Offer B,Yes,DSL,19,Yes,No,Yes,No,Yes,One Year,No,Credit Card,34.8,1980.3,0,1980.3,Loyal,2,0,0.0,1.037,1.74,No,No,No,No,No
-48,No,Yes,Yes,2,Yes,6,2,Offer E,Yes,Fiber Optic,19,No,No,No,No,Yes,Month-to-Month,No,Credit Card,69.95,143.9,0,202.10000000000002,Onboarding,0,0,0.0,0.972,3.5,No,Yes,Yes,No,Yes
+48,No,Yes,Yes,2,Yes,6,2,Offer E,Yes,Fiber Optic,19,No,No,No,No,Yes,Month-to-Month,No,Credit Card,69.95,143.9,0,202.1,Onboarding,0,0,0.0,0.972,3.5,No,Yes,Yes,No,Yes
 48,No,No,No,0,No,0,15,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,26.35,378.6,0,498.0,Developing,0,0,0.0,1.044,26.35,No,No,No,Yes,No
 23,No,Yes,No,0,Yes,3,10,Offer D,No,No Internet,0,No,No,No,No,No,One Year,No,Bank Withdrawal,19.6,189.45,0,582.95,First-Year,0,0,0.0,1.035,19.6,No,No,No,No,No
 63,No,Yes,No,0,Yes,7,54,Offer B,Yes,Fiber Optic,26,Yes,Yes,Yes,Yes,Yes,One Year,Yes,Credit Card,114.65,6049.5,0,6665.1,Loyal,4,3,0.0,1.023,4.25,Yes,No,No,No,No
@@ -1386,16 +1386,16 @@ Age,Senior Citizen,Married,Dependents,Number of Dependents,Referred a Friend,Num
 58,No,No,No,0,No,0,9,No Offer,Yes,Fiber Optic,6,Yes,No,No,No,Yes,Month-to-Month,No,Bank Withdrawal,75.6,661.55,0,851.54,First-Year,1,0,0.0,1.028,10.8,Yes,Yes,No,No,No
 78,Yes,No,No,0,No,0,20,Offer D,Yes,Fiber Optic,22,No,No,No,No,Yes,Month-to-Month,No,Credit Card,71.3,1389.2,0,1503.4,Developing,0,0,0.0,1.026,3.1,No,Yes,Yes,No,No
 54,No,No,No,0,No,0,2,No Offer,Yes,Fiber Optic,8,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,69.7,135.2,0,166.54,Onboarding,0,0,0.0,1.031,7.74,No,Yes,Yes,Yes,No
-46,No,Yes,No,0,No,0,14,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,20.4,292.4,0,496.93999999999994,Developing,0,0,0.0,0.977,20.4,No,No,No,No,No
+46,No,Yes,No,0,No,0,14,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,20.4,292.4,0,496.94,Developing,0,0,0.0,0.977,20.4,No,No,No,No,No
 59,No,Yes,No,0,Yes,1,60,No Offer,Yes,Fiber Optic,16,No,Yes,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,95.75,5742.9,0,7856.099999999999,Loyal,2,1,0.0,1.0,5.63,Yes,Yes,No,Yes,No
 44,No,No,No,0,No,0,33,No Offer,Yes,Fiber Optic,30,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,100.0,3320.6,0,3867.41,Established,1,3,0.0,0.994,3.23,Yes,Yes,No,Yes,No
 50,No,No,No,0,No,0,65,Offer B,Yes,Fiber Optic,16,Yes,No,No,Yes,No,One Year,No,Bank Withdrawal,93.55,6069.25,30,6276.05,Loyal,2,2,0.0049,1.002,5.5,Yes,No,No,No,No
 55,No,No,No,0,No,0,7,No Offer,No,No Internet,0,No,No,No,No,No,Month-to-Month,No,Credit Card,20.65,155.9,0,264.68,First-Year,0,0,0.0,0.927,20.65,No,No,No,No,No
 67,Yes,Yes,No,0,Yes,1,70,Offer A,Yes,DSL,21,Yes,Yes,Yes,Yes,Yes,Two Year,Yes,Bank Withdrawal,92.2,6474.45,0,7781.35,Loyal,4,3,0.0,0.997,4.19,Yes,No,No,Yes,No
 27,No,No,No,0,No,0,18,No Offer,Yes,DSL,85,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,35.0,553.0,70,623.0,Developing,0,2,0.1266,1.139,0.41,No,No,No,Yes,No
-41,No,Yes,Yes,2,Yes,3,68,No Offer,Yes,Fiber Optic,19,Yes,Yes,Yes,No,Yes,Two Year,Yes,Bank Withdrawal,105.25,7173.15,0,9308.349999999999,Loyal,3,3,0.0,0.998,5.26,Yes,No,No,Yes,No
+41,No,Yes,Yes,2,Yes,3,68,No Offer,Yes,Fiber Optic,19,Yes,Yes,Yes,No,Yes,Two Year,Yes,Bank Withdrawal,105.25,7173.15,0,9308.35,Loyal,3,3,0.0,0.998,5.26,Yes,No,No,Yes,No
 19,No,Yes,Yes,3,Yes,8,63,Offer B,No,No Internet,0,No,No,No,No,No,Two Year,No,Credit Card,25.25,1573.05,0,3116.55,Loyal,0,0,0.0,1.011,25.25,No,No,No,No,No
-32,No,No,No,0,No,0,2,No Offer,Yes,DSL,19,Yes,No,No,Yes,Yes,Month-to-Month,Yes,Credit Card,54.45,87.3,0,127.03999999999999,Onboarding,2,0,0.0,1.247,2.72,No,No,No,No,No
+32,No,No,No,0,No,0,2,No Offer,Yes,DSL,19,Yes,No,No,Yes,Yes,Month-to-Month,Yes,Credit Card,54.45,87.3,0,127.04,Onboarding,2,0,0.0,1.247,2.72,No,No,No,No,No
 42,No,Yes,Yes,1,Yes,8,35,No Offer,No,No Internet,0,No,No,No,No,No,Two Year,No,Bank Withdrawal,20.5,759.35,0,2415.9,Established,0,0,0.0,0.945,20.5,No,No,No,No,No
 47,No,Yes,Yes,1,Yes,5,69,Offer A,Yes,DSL,19,No,Yes,Yes,Yes,Yes,One Year,No,Bank Withdrawal,59.1,4134.7,0,5133.82,Loyal,3,0,0.0,0.986,2.96,No,No,No,No,No
 80,Yes,Yes,No,0,Yes,1,1,Offer E,No,No Internet,0,No,No,No,No,No,Month-to-Month,Yes,Credit Card,20.85,20.85,0,43.71,Onboarding,0,0,0.0,1.0,20.85,No,No,No,No,Yes

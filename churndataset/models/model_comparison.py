@@ -5,31 +5,27 @@ from pathlib import Path
 # Fix Matplotlib cache directory for macOS sandbox environment
 os.environ["MPLCONFIGDIR"] = "/tmp/matplotlib"
 
-import pandas as pd
-import numpy as np
 import matplotlib.pyplot as plt
+import pandas as pd
 import seaborn as sns
-
 from sklearn.compose import ColumnTransformer
-from sklearn.preprocessing import OneHotEncoder, StandardScaler
-from sklearn.pipeline import Pipeline
-
+from sklearn.ensemble import GradientBoostingClassifier, RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
-from sklearn.tree import DecisionTreeClassifier
-from sklearn.ensemble import RandomForestClassifier, GradientBoostingClassifier
-from xgboost import XGBClassifier
-
 from sklearn.metrics import (
     accuracy_score,
-    precision_score,
-    recall_score,
-    f1_score,
-    roc_auc_score,
     average_precision_score,
     confusion_matrix,
+    f1_score,
+    precision_recall_curve,
+    precision_score,
+    recall_score,
+    roc_auc_score,
     roc_curve,
-    precision_recall_curve
 )
+from sklearn.pipeline import Pipeline
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
+from sklearn.tree import DecisionTreeClassifier
+from xgboost import XGBClassifier
 
 # --------------------------------------------------
 # 1. PATH RESOLUTION & DATA INGESTION
@@ -58,7 +54,7 @@ print(f"Target Churn Distribution: Train={y_train.mean()*100:.2f}%, Test={y_test
 # --------------------------------------------------
 
 categorical_columns = X_train.select_dtypes(
-    include=["str", "object", "category"]
+    include=["object", "category"]
 ).columns.tolist()
 
 numerical_columns = X_train.select_dtypes(
@@ -193,7 +189,10 @@ display_df = results_df[[
 
 # Format metrics for clean display
 for col in ["Accuracy", "Precision", "Recall", "F1-Score", "ROC-AUC", "PR-AUC"]:
-    display_df[col] = display_df[col].apply(lambda x: f"{x*100:.2f}%" if col != "ROC-AUC" and col != "PR-AUC" else f"{x:.4f}")
+    if col in ("ROC-AUC", "PR-AUC"):
+        display_df[col] = display_df[col].apply(lambda x: f"{x:.4f}")
+    else:
+        display_df[col] = display_df[col].apply(lambda x: f"{x*100:.2f}%")
 
 print(display_df.to_string(index=False))
 
@@ -287,7 +286,7 @@ plt.savefig(plot_save_path_vis, dpi=300, bbox_inches="tight")
 plt.savefig(plot_save_path_models, dpi=300, bbox_inches="tight")
 plt.close()
 
-print(f" Comparison visualization saved to:")
+print(" Comparison visualization saved to:")
 print(f"  1. {plot_save_path_vis}")
 print(f"  2. {plot_save_path_models}")
 
@@ -312,27 +311,27 @@ print(f"  • ROC-AUC Score:                      {best_f1_row['ROC-AUC']:.4f}")
 print(f"  • Precision vs. Recall:               Precision={best_f1_row['Precision']*100:.2f}% | Recall={best_f1_row['Recall']*100:.2f}%")
 print(f"  • Error Profile:                      Missed Churners (FN) = {int(best_f1_row['FN (Missed Churn)'])} | False Alarms (FP) = {int(best_f1_row['FP (False Alarms)'])}")
 print(f"  • Efficiency & Latency:               Train Time = {best_f1_row['Train Time (s)']}s | Inference = {best_f1_row['Inference Time (s)']}s")
-print(f"\n  Why It Wins:")
+print("\n  Why It Wins:")
 print(f"  1. Superior Harmonic Balance: It achieves the optimal trade-off between catching churners and avoiding false alarms (F1 = {best_f1_row['F1-Score']*100:.2f}%).")
 print(f"  2. Highest Discriminative Power: Leads all models with ROC-AUC = {best_f1_row['ROC-AUC']:.4f} and PR-AUC = {best_f1_row['PR-AUC']:.4f}.")
-print(f"  3. Non-Linear Interaction Mastery: Effectively captures complex multi-feature churn risk boundaries without overfitting.")
+print("  3. Non-Linear Interaction Mastery: Effectively captures complex multi-feature churn risk boundaries without overfitting.")
 
 print("\n" + "-" * 75)
 print("SPECIALIZED RUNNER-UP RECOMMENDATIONS (BUSINESS SCENARIOS)")
 print("-" * 75)
-print(f"  A. For Maximum Retention / Customer Save Priority:")
+print("  A. For Maximum Retention / Customer Save Priority:")
 print(f"     -> Recommend: {best_recall_row['Model']}")
 print(f"        Captures {best_recall_row['Recall']*100:.2f}% of all churners (Missed only {int(best_recall_row['FN (Missed Churn)'])} out of 374 churners).")
-print(f"        Best when the cost of losing a customer far exceeds the cost of a retention incentive.")
+print("        Best when the cost of losing a customer far exceeds the cost of a retention incentive.")
 
-print(f"\n  B. For Strict Retention Budget / Minimum Waste Priority:")
+print("\n  B. For Strict Retention Budget / Minimum Waste Priority:")
 print(f"     -> Recommend: {best_prec_row['Model']}")
 print(f"        Achieves {best_prec_row['Precision']*100:.2f}% precision (Only {int(best_prec_row['FP (False Alarms)'])} false alarms out of 1,035 retained customers).")
-print(f"        Best when retention offers (e.g. device subsidies, cash discounts) are very expensive.")
+print("        Best when retention offers (e.g. device subsidies, cash discounts) are very expensive.")
 
-print(f"\n  C. Most Interpretable Linear Model:")
+print("\n  C. Most Interpretable Linear Model:")
 lr_row = results_df[results_df["Model"] == "Logistic Regression (Baseline)"].iloc[0]
-print(f"     -> Recommend: Logistic Regression (Baseline)")
+print("     -> Recommend: Logistic Regression (Baseline)")
 print(f"        F1-Score: {lr_row['F1-Score']*100:.2f}% | Accuracy: {lr_row['Accuracy']*100:.2f}% | ROC-AUC: {lr_row['ROC-AUC']:.4f}")
 print(f"        Fastest execution ({lr_row['Train Time (s)']}s) with transparent odds ratios for marketing stakeholders.")
 

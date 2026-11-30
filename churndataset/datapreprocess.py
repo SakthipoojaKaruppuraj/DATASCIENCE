@@ -1,5 +1,4 @@
 import pandas as pd
-import numpy as np
 
 df = pd.read_csv("/Users/apple/projects/Datascience/churndataset/data/telco.csv")
 
@@ -23,7 +22,7 @@ print("\nDuplicate Rows:", df.duplicated().sum())
 
 for col in df.select_dtypes(include="object").columns:
     print(f"\n{col}:")
-    print(df[col].unique())
+    print(pd.unique(df[col]))
 
 print("\nMissing Value Analysis:")
 

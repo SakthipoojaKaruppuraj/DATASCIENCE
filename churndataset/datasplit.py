@@ -1,4 +1,5 @@
 from pathlib import Path
+
 import pandas as pd
 from sklearn.model_selection import train_test_split
 
@@ -35,11 +36,11 @@ X = df.drop(columns=[target_col] + exclude_from_training)
 y = df[target_col]
 
 # Convert target labels into binary numeric values (No: 0, Yes: 1)
-y_numeric = y.map({"No": 0, "Yes": 1})
+y_numeric = (y == "Yes").astype(int)
 
 # Also save full X_final and y_final for project-wide consistency
 X.to_csv(X_FINAL_PATH, index=False)
-y.to_frame(name=target_col).to_csv(Y_FINAL_PATH, index=False)
+df[[target_col]].to_csv(Y_FINAL_PATH, index=False)
 
 # Stratified Train-Test Split (80% Train, 20% Test)
 X_train, X_test, y_train, y_test = train_test_split(

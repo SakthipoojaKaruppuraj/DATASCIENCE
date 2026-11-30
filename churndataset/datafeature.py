@@ -1,4 +1,6 @@
 
+from typing import cast
+
 import pandas as pd
 
 # ==========================================
@@ -163,7 +165,7 @@ for i in range(len(numerical_features)):
         column1 = numerical_features[i]
         column2 = numerical_features[j]
 
-        correlation = correlation_df.loc[column1, column2]
+        correlation = cast(float, correlation_df.loc[column1, column2])
 
         if abs(correlation) >= 0.80:
 
@@ -177,14 +179,11 @@ for i in range(len(numerical_features)):
 
 print("\n========== TARGET RELATIONSHIP INVESTIGATION ==========")
 
-df["Churn Binary"] = df["Churn Label"].map({
-    "Yes": 1,
-    "No": 0
-})
+df["Churn Binary"] = (df["Churn Label"] == "Yes").astype(int)
 
 for column in numerical_features:
 
-    churn_correlation = df[column].corr(df["Churn Binary"])
+    churn_correlation = cast(float, df[[column, "Churn Binary"]].corr().iloc[0, 1])
 
     print(
         f"{column}: "
@@ -339,7 +338,7 @@ for column in multi_category_features:
 
     print("Categories:")
 
-    print(X_selected[column].unique().tolist())
+    print(pd.unique(X_selected[column]).tolist())
 
 
 print("\nCategorical Encoding Investigation Completed.")
@@ -350,7 +349,7 @@ print("\nCategorical Encoding Investigation Completed.")
 
 print("\n========== NUMERICAL SCALING INVESTIGATION ==========")
 
-from sklearn.preprocessing import StandardScaler, MinMaxScaler
+from sklearn.preprocessing import StandardScaler
 
 # Identify numerical features
 
@@ -444,7 +443,6 @@ print(y_test.value_counts())
 # ==========================================
 
 from sklearn.compose import ColumnTransformer
-from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
 print("\n========== ENCODING AND SCALING ==========")
 

@@ -2,9 +2,10 @@
 # Production Feature Engineering and Noise Reduction Pipeline
 # Strict non-redundant feature engineering without persona synthesis
 
-import pandas as pd
-import numpy as np
 from pathlib import Path
+
+import numpy as np
+import pandas as pd
 
 # --------------------------------------------------
 # 1. PATH SETUP & DATA LOADING

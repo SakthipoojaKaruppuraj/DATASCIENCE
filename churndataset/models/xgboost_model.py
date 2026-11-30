@@ -1,20 +1,19 @@
 from pathlib import Path
+
 import pandas as pd
-
 from sklearn.compose import ColumnTransformer
-from sklearn.preprocessing import OneHotEncoder
-from sklearn.pipeline import Pipeline
-from xgboost import XGBClassifier
-
 from sklearn.metrics import (
     accuracy_score,
+    classification_report,
+    confusion_matrix,
+    f1_score,
     precision_score,
     recall_score,
-    f1_score,
     roc_auc_score,
-    confusion_matrix,
-    classification_report
 )
+from sklearn.pipeline import Pipeline
+from sklearn.preprocessing import OneHotEncoder
+from xgboost import XGBClassifier
 
 # Path resolution to allow execution from any directory
 BASE_DIR = Path(__file__).resolve().parent
@@ -35,7 +34,7 @@ y_test = pd.read_csv(DATA_DIR / "y_test.csv").iloc[:, 0]
 # ==========================================
 
 categorical_columns = X_train.select_dtypes(
-    include=["str", "object", "category"]
+    include=["object", "category"]
 ).columns.tolist()
 
 # ==========================================

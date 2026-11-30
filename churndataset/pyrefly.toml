@@ -1,3 +1,4 @@
+preset = "basic"
 python-interpreter-path = ".venv/bin/python"
 site-packages-path = [
     ".venv/lib/python3.12/site-packages"
@@ -6,3 +7,5 @@ site-packages-path = [
 [errors]
 bad-argument-type = "ignore"
 not-callable = "ignore"
+untyped-import = "ignore"
+missing-type-stubs = "ignore"

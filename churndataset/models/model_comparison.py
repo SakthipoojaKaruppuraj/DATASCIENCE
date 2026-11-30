@@ -294,10 +294,10 @@ print(f"  2. {plot_save_path_models}")
 # 7. BEST MODEL IDENTIFICATION & EXECUTIVE RECOMMENDATION
 # --------------------------------------------------
 
-best_f1_row = results_df.loc[results_df["F1-Score"].idxmax()]
-best_recall_row = results_df.loc[results_df["Recall"].idxmax()]
-best_prec_row = results_df.loc[results_df["Precision"].idxmax()]
-best_auc_row = results_df.loc[results_df["ROC-AUC"].idxmax()]
+best_f1_row = results_df.sort_values(by="F1-Score", ascending=False).iloc[0]
+best_recall_row = results_df.sort_values(by="Recall", ascending=False).iloc[0]
+best_prec_row = results_df.sort_values(by="Precision", ascending=False).iloc[0]
+best_auc_row = results_df.sort_values(by="ROC-AUC", ascending=False).iloc[0]
 
 print("\n" + "=" * 75)
 print("EXECUTIVE DECISION: BEST MODEL EVALUATION & COMPARISON")

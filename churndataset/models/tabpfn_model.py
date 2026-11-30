@@ -2,8 +2,6 @@
 import time
 from pathlib import Path
 
-from pathlib import Path
-
 import pandas as pd
 from sklearn.metrics import (
     accuracy_score,

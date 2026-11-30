@@ -145,7 +145,6 @@ churndataset/
 ├── dataanalysis.py                      # Initial exploratory profiling script
 ├── datapreprocess.py                    # Preprocessing utilities
 ├── feature_engineering_curated.py       # Phase 3: Golden feature engineering & noise removal
-├── featurecreation.py                   # Initial experimental feature creation
 ├── datasplit.py                         # Phase 4: Leakage-free stratified 80/20 train-test split
 ├── finaldataset.py                      # Synchronization utility for X_final and y_final
 ├── modelvalidation.py                   # Pre-modeling integrity & schema assertion suite

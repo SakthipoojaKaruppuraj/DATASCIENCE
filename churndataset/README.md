@@ -148,7 +148,6 @@ churndataset/
 ├── datasplit.py                         # Phase 4: Leakage-free stratified 80/20 train-test split
 ├── finaldataset.py                      # Synchronization utility for X_final and y_final
 ├── modelvalidation.py                   # Pre-modeling integrity & schema assertion suite
-├── datafeature.py                       # Exploratory feature investigation script
 │
 ├── data/                                # Persisted datasets & benchmark metrics
 │   ├── telco.csv                        # Raw IBM Telco dataset (7,043 x 50)
@@ -160,7 +159,14 @@ churndataset/
 │   ├── X_test.csv                       # Testing feature partition (1,409 x 35)
 │   ├── y_train.csv                      # Training target partition (5,634 x 1)
 │   ├── y_test.csv                       # Testing target partition (1,409 x 1)
-│   └── model_comparison_metrics.csv     # Exported metrics leaderboard
+│   ├── model_comparison_metrics.csv     # Exported metrics leaderboard across candidate models
+│   ├── tabpfn_metrics.csv               # TabPFN foundation transformer metrics
+│   ├── cross_validation_results.csv     # 5-fold cross-validation performance & stability
+│   ├── best_hyperparameters.json        # Serialized optimal hyperparameters
+│   ├── hyperparameter_tuning_results.csv# Grid/Randomized search results
+│   ├── threshold_best_results.csv       # Optimal business probability thresholds
+│   ├── final_test_evaluation.csv        # Final test set sign-off metrics (Champion: GBDT @ p=0.32)
+│   └── final_test_predictions.csv       # Customer-level test risk probabilities & predictions
 │
 ├── statistical_eda/                     # Statistical EDA modules & dashboards
 │   ├── univariate_numerical.py          # Numerical distributions & skewness
@@ -185,13 +191,18 @@ churndataset/
 │   ├── run_all_visualizations.py        # Runner executing all domain charts
 │   └── plots/                           # High-res publication-grade figures
 │
-└── models/                              # Model training, validation & comparison
+└── models/                              # Model training, validation, tuning & evaluation
     ├── baseline.py                      # Logistic Regression (Standard & Balanced)
     ├── decisiontree.py                  # Decision Tree Classifier
     ├── randomforest.py                  # Random Forest Classifier
     ├── gradientboosting.py              # Gradient Boosting (GBDT) Classifier
     ├── xgboost_model.py                 # XGBoost Classifier
+    ├── tabpfn_model.py                  # TabPFN Tabular Foundation Transformer
     ├── model_comparison.py              # Benchmarking suite, leaderboard & decision engine
+    ├── cross_validation.py              # 5-Fold Stratified Cross-Validation evaluation
+    ├── hyperparameter_tuning.py         # Grid/Randomized search tuning for top models
+    ├── threshold_analysis.py            # Decision boundary & threshold optimization
+    ├── final_test_evaluation.py         # Final holdout test evaluation & production sign-off
     └── model_comparison_dashboard.png   # 4-panel visual evaluation dashboard
 ```
 
@@ -208,23 +219,35 @@ source .venv/bin/activate
 ```
 
 ### 2. Execute the Full Pipeline End-to-End
-You can run the entire workflow sequentially from raw data to model evaluation:
+You can run the entire workflow sequentially from raw data to final test evaluation:
 
 ```bash
-# Step 1: Clean raw data
+# Step 1: Preprocess and clean raw data
 python datacleaning.py
 
-# Step 2: Feature engineering & curation
+# Step 2: Feature engineering & curation (38 columns)
 python feature_engineering_curated.py
 
-# Step 3: Stratified train-test split (35 clean features)
+# Step 3: Stratified train-test split (35 clean features, zero-leakage)
 python datasplit.py
 
 # Step 4: Validate dataset integrity & zero-leakage assertions
 python modelvalidation.py
 
-# Step 5: Train and benchmark all candidate models
+# Step 5: Train and benchmark candidate models
 python models/model_comparison.py
+
+# Step 6: 5-Fold Stratified Cross-Validation
+python models/cross_validation.py
+
+# Step 7: Hyperparameter Tuning
+python models/hyperparameter_tuning.py
+
+# Step 8: Threshold Optimization
+python models/threshold_analysis.py
+
+# Step 9: Final Test Evaluation & Production Sign-off
+python models/final_test_evaluation.py
 ```
 
 ### 3. Run Individual Models
